@@ -507,7 +507,22 @@ def main() -> None:
         print(f"OK styles:      {design_styles.STYLES_DIR}")
         print(f"OK sites:       {len(dna.list_sites())} registered")
         print(f"OK styles:      {len(design_styles.list_styles())} loaded")
+        try:
+            from lib import cloud_storage
+
+            print(f"OK r2 storage:  {cloud_storage.r2_enabled()}")
+        except Exception:
+            pass
         return
+
+    try:
+        from lib import cloud_storage
+
+        if cloud_storage.r2_enabled():
+            cloud_storage.sync_from_r2()
+            print("Synced studio data from R2")
+    except Exception as exc:
+        print(f"R2 sync skipped: {exc}")
 
     host = os.environ.get("STUDIO_HOST", "127.0.0.1")
     port = int(os.environ.get("STUDIO_PORT", str(args.port)))

@@ -2,3 +2,6 @@
 .env.local
 .cursor/mcp.json
 .DS_Store
+node_modules/
+.wrangler/
+.dev.vars

@@ -1,0 +1,38 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wp-site-factory-studio",
+  "main": "cloudflare/src/index.ts",
+  "compatibility_date": "2025-04-01",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "studio.notifao.com",
+      "custom_domain": true
+    }
+  ],
+  "containers": [
+    {
+      "class_name": "StudioContainer",
+      "image": "./studio/deploy/Dockerfile.cloudflare",
+      "max_instances": 4,
+      "instance_type": "standard"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "STUDIO",
+        "class_name": "StudioContainer"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["StudioContainer"]
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

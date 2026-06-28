@@ -34,6 +34,16 @@ def ensure_templates_dir() -> None:
     TEMPLATES_DIR.mkdir(parents=True, exist_ok=True)
 
 
+def _sync_path(path: Path) -> None:
+    try:
+        from lib import cloud_storage
+
+        if cloud_storage.r2_enabled():
+            cloud_storage.sync_file_to_r2(path)
+    except Exception:
+        pass
+
+
 def list_templates() -> list[dict[str, Any]]:
     ensure_templates_dir()
     rows: list[dict[str, Any]] = []
@@ -66,7 +76,9 @@ def load_meta(template_id: str) -> dict[str, Any]:
 def save_meta(template_id: str, meta: dict[str, Any]) -> None:
     meta["updated_at"] = _now()
     template_dir(template_id).mkdir(parents=True, exist_ok=True)
-    (template_dir(template_id) / "meta.json").write_text(json.dumps(meta, indent=2))
+    path = template_dir(template_id) / "meta.json"
+    path.write_text(json.dumps(meta, indent=2))
+    _sync_path(path)
 
 
 def load_comments(template_id: str) -> list[dict[str, Any]]:
@@ -79,7 +91,9 @@ def load_comments(template_id: str) -> list[dict[str, Any]]:
 
 def save_comments(template_id: str, comments: list[dict[str, Any]]) -> None:
     template_dir(template_id).mkdir(parents=True, exist_ok=True)
-    (template_dir(template_id) / "comments.json").write_text(json.dumps(comments, indent=2))
+    path = template_dir(template_id) / "comments.json"
+    path.write_text(json.dumps(comments, indent=2))
+    _sync_path(path)
 
 
 def add_comment(template_id: str, *, author: str, text: str, section: str | None = None) -> dict[str, Any]:
@@ -143,8 +157,12 @@ def create_template(
         "palette": palette or {},
         "preview_file": "preview.html",
     }
-    (base / "meta.json").write_text(json.dumps(meta, indent=2))
-    (base / "preview.html").write_text(preview_html)
+    path_meta = base / "meta.json"
+    path_meta.write_text(json.dumps(meta, indent=2))
+    path_preview = base / "preview.html"
+    path_preview.write_text(preview_html)
+    _sync_path(path_meta)
+    _sync_path(path_preview)
     save_comments(tid, [])
     meta["id"] = tid
     return meta
@@ -163,7 +181,9 @@ def load_preview_html(template_id: str) -> str:
 
 def save_preview_html(template_id: str, html: str) -> None:
     template_dir(template_id).mkdir(parents=True, exist_ok=True)
-    (template_dir(template_id) / "preview.html").write_text(html)
+    path = template_dir(template_id) / "preview.html"
+    path.write_text(html)
+    _sync_path(path)
 
 
 def delete_template(template_id: str) -> None:
