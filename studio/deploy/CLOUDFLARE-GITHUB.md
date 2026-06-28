@@ -1,63 +1,77 @@
 # Host entirely on Cloudflare from GitHub
 
-No VPS. No Mac running 24/7. Push to GitHub → Cloudflare builds and runs the studio.
+No VPS. No Mac running 24/7. Push to GitHub → Cloudflare runs the studio.
 
 ## Architecture
 
 ```
-GitHub push  →  Cloudflare Workers Builds  →  Worker  →  Container (Python studio)
-                                                    ↓
-                                              R2 (saved shots)
+GitHub push  →  Worker (TypeScript)  →  Container (Python studio)  →  R2 (saved shots)
 ```
-
-| Piece | Role |
-|-------|------|
-| **Workers Builds** | Connects to `tnx-marketing/wp-site-factory`, deploys on every push |
-| **Worker** | Routes `studio.notifao.com` to your container |
-| **Container** | Runs the existing Python Design Studio (Docker) |
-| **R2** | Persists staff shots (container disk is ephemeral) |
-| **Access** (optional) | Staff login before they see the UI |
 
 ---
 
-## One-time setup (~20 minutes)
+## Important: create a Worker, not Pages
 
-### 1. Enable Cloudflare Containers
+If deploy fails with:
 
-Your Cloudflare account needs **Workers Paid** (Containers are billed per use). In the dashboard: **Workers & Pages** → confirm Containers is available.
+`Could not detect a directory containing static files`
 
-### 2. Create R2 bucket (staff shots storage)
+You created a **Pages** (static site) project. Delete it and create a **Worker**:
 
-1. **R2** → **Create bucket** → name: `wp-site-factory-studio`
-2. **Manage R2 API tokens** → Create token with read/write on that bucket
-3. Save: Account ID, Access Key ID, Secret Access Key, bucket name
-
-### 3. Connect GitHub to Cloudflare
-
-1. [Cloudflare dashboard](https://dash.cloudflare.com/) → **Workers & Pages** → **Create**
-2. Choose **Import from GitHub** (Workers Builds)
+1. **Workers & Pages** → **Create** → **Create Worker**
+2. **Import from GitHub** (not Pages)
 3. Repo: `tnx-marketing/wp-site-factory`
-4. **Build settings**:
+
+---
+
+## Cloudflare Workers Builds settings
 
 | Setting | Value |
 |---------|--------|
 | Production branch | `master` |
-| Root directory | `/` (repo root) |
+| Root directory | **leave empty** or `/` (repo root — must contain `wrangler.jsonc`) |
 | Build command | `npm install` |
-| Deploy command | `npx wrangler deploy` |
+| Deploy command | `bash studio/deploy/cloudflare-deploy.sh` |
 
-If clone fails with exit code 128, grant the **Cloudflare Workers and Pages** GitHub app access to the `tnx-marketing` org and `wp-site-factory` repo, then reconnect in Cloudflare Build settings.
+Alternative deploy command: `npm run deploy`
 
-5. Save and deploy (first deploy may take 3–5 minutes while Docker image builds)
+Do **not** use `npx wrangler deploy` alone — it skips `npm install` and may ignore `wrangler.jsonc`.
 
-### 4. Add secrets (required)
+---
 
-In the Worker → **Settings** → **Variables and Secrets** → **Secrets**:
+## Recommended: GitHub Actions (Containers need Docker)
+
+Cloudflare Workers Builds may not have Docker for container image builds. Use the included workflow instead:
+
+1. GitHub repo → **Settings** → **Secrets and variables** → **Actions**
+2. Add:
+   - `CLOUDFLARE_API_TOKEN` — [Create token](https://dash.cloudflare.com/profile/api-tokens) with **Workers Scripts Edit**, **Containers Edit**, **Account Settings Read**
+   - `CLOUDFLARE_ACCOUNT_ID` — from Cloudflare dashboard URL or **Workers & Pages** overview
+3. Push to `master` — workflow `.github/workflows/cloudflare-deploy.yml` runs automatically
+
+You can disable Cloudflare Workers Builds after GitHub Actions works (Settings → Build → disconnect).
+
+---
+
+## One-time setup
+
+### 1. Workers Paid + Containers
+
+Account needs **Workers Paid** for Containers.
+
+### 2. R2 bucket (staff shots)
+
+1. **R2** → create `wp-site-factory-studio`
+2. **Manage R2 API tokens** → read/write on that bucket
+
+### 3. Worker runtime secrets
+
+Worker → **Settings** → **Variables and Secrets** → **Secrets**:
 
 | Secret | Value |
 |--------|--------|
-| `ANTHROPIC_API_KEY` | Your Claude API key |
-| `STUDIO_PUBLISH_KEY` | From local `.env` (owner publish only) |
+| `ANTHROPIC_API_KEY` | Claude API key |
+| `STUDIO_PUBLISH_KEY` | Owner publish key from local `.env` |
 | `THAINEXUS_WP_BASIC_AUTH` | WordPress MCP auth (base64) |
 | `BOOTYCENTER_WP_BASIC_AUTH` | WordPress MCP auth (base64) |
 | `R2_ACCOUNT_ID` | Cloudflare account ID |
@@ -65,77 +79,30 @@ In the Worker → **Settings** → **Variables and Secrets** → **Secrets**:
 | `R2_SECRET_ACCESS_KEY` | R2 token secret |
 | `R2_BUCKET` | `wp-site-factory-studio` |
 
-Secrets are injected into the Python container on each request.
-
-### 5. Custom domain
+### 4. Custom domain
 
 Worker → **Settings** → **Domains & Routes** → add **`studio.notifao.com`**
 
-(`wrangler.jsonc` already declares this route; the dashboard may confirm it after first deploy.)
+### 5. Staff login (optional)
 
-### 6. Staff login (recommended)
-
-Zero Trust → **Access** → **Applications** → **Self-hosted** → `studio.notifao.com` → allow staff emails.
-
----
-
-## After setup
-
-Every `git push` to `master` redeploys the studio automatically.
-
-```bash
-git add .
-git commit -m "Update studio"
-git push origin master
-```
-
-Watch progress: Cloudflare dashboard → Worker → **Deployments**.
-
----
-
-## Local development (optional)
-
-Your Mac is only for testing changes before push:
-
-```bash
-bash studio/deploy/bootstrap.sh local
-# http://127.0.0.1:8765
-```
-
----
-
-## Manual deploy (without waiting for push)
-
-Requires Docker running locally (builds the container image):
-
-```bash
-npm ci
-npx wrangler login
-npx wrangler secret put ANTHROPIC_API_KEY
-# ... repeat for other secrets
-npm run deploy
-```
+Zero Trust → **Access** → protect `studio.notifao.com`
 
 ---
 
 ## Troubleshooting
 
-| Issue | Fix |
+| Error | Fix |
 |-------|-----|
-| First deploy slow / 502 | Containers take a few minutes to provision on first deploy |
-| Shots disappear | Set all `R2_*` secrets; check `/api/health` shows R2 enabled |
-| Build fails on GitHub | Build command must be `npm install` (then `npx wrangler deploy`); fix GitHub app access if clone fails |
-| Publish fails | Set `THAINEXUS_WP_BASIC_AUTH` and `BOOTYCENTER_WP_BASIC_AUTH` secrets |
+| `Could not detect static files` | Create **Worker** not Pages; set deploy to `bash studio/deploy/cloudflare-deploy.sh` |
+| Clone exit 128 | Grant **Cloudflare Workers and Pages** app access to `tnx-marketing/wp-site-factory` |
+| Docker / container build fails on CF Builds | Use **GitHub Actions** workflow instead |
+| Shots disappear | Set all `R2_*` secrets |
+| 502 after deploy | First container deploy takes several minutes |
 
 ---
 
-## What changed in this repo
+## Local dev (optional)
 
-| File | Purpose |
-|------|---------|
-| `wrangler.jsonc` | Worker + Container config |
-| `cloudflare/src/index.ts` | Proxy + pass secrets to Python |
-| `studio/deploy/Dockerfile.cloudflare` | Container image for Cloudflare |
-| `studio/lib/cloud_storage.py` | R2 sync for templates/shots |
-
-No VPS. No `cloudflared` on your Mac. Cloudflare runs everything after GitHub is connected.
+```bash
+bash studio/deploy/bootstrap.sh local
+```

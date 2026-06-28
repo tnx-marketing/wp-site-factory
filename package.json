@@ -2,14 +2,16 @@
   "name": "wp-site-factory-studio",
   "private": true,
   "scripts": {
-    "deploy": "wrangler deploy",
-    "dev": "wrangler dev",
-    "types": "wrangler types"
+    "deploy": "wrangler deploy --config wrangler.jsonc",
+    "dev": "wrangler dev --config wrangler.jsonc",
+    "types": "wrangler types --config wrangler.jsonc"
+  },
+  "dependencies": {
+    "@cloudflare/containers": "^0.0.28",
+    "wrangler": "^4.14.0"
   },
   "devDependencies": {
-    "@cloudflare/containers": "^0.0.28",
     "@cloudflare/workers-types": "^4.20250409.0",
-    "typescript": "^5.8.3",
-    "wrangler": "^4.14.0"
+    "typescript": "^5.8.3"
   }
 }
