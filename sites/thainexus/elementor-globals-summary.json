@@ -1,0 +1,121 @@
+{
+  "site_id": "thainexus",
+  "fetched_at": "2026-06-26T04:26:40Z",
+  "source_tool": "elementor-mcp-get-global-settings",
+  "kit_name": "Default Kit",
+  "site_name": "Thai Nexus",
+  "container_width_px": 1400,
+  "breakpoints": {
+    "mobile": 768,
+    "tablet": 1025,
+    "active": [
+      "viewport_mobile",
+      "viewport_mobile_extra",
+      "viewport_tablet",
+      "viewport_tablet_extra",
+      "viewport_laptop",
+      "viewport_widescreen"
+    ]
+  },
+  "system_colors": [
+    {
+      "id": "primary",
+      "title": "Primary",
+      "hex": "#272262",
+      "global_ref": "globals/colors?id=primary"
+    },
+    {
+      "id": "secondary",
+      "title": "Secondary",
+      "hex": "#BF1E2E",
+      "global_ref": "globals/colors?id=secondary"
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "hex": "#454545",
+      "global_ref": "globals/colors?id=text"
+    },
+    {
+      "id": "accent",
+      "title": "Black",
+      "hex": "#000000",
+      "global_ref": "globals/colors?id=accent"
+    }
+  ],
+  "custom_colors": [
+    {
+      "id": "6664088",
+      "title": "White",
+      "hex": "#FFFFFF",
+      "global_ref": "globals/colors?id=6664088"
+    },
+    {
+      "id": "6e6cdcb",
+      "title": "Light Grey",
+      "hex": "#E7E7E7",
+      "global_ref": "globals/colors?id=6e6cdcb"
+    },
+    {
+      "id": "f386697",
+      "title": "Grey Background",
+      "hex": "#F1F1F1",
+      "global_ref": "globals/colors?id=f386697"
+    },
+    {
+      "id": "742823b",
+      "title": "Lighter Grey",
+      "hex": "#F9F9F9",
+      "global_ref": "globals/colors?id=742823b"
+    }
+  ],
+  "system_typography": [
+    {
+      "id": "primary",
+      "title": "Primary",
+      "font": "Roboto Condensed",
+      "weight": "600",
+      "size_px": "",
+      "global_ref": "globals/typography?id=primary"
+    },
+    {
+      "id": "secondary",
+      "title": "Secondary",
+      "font": "Open Sans",
+      "weight": "400",
+      "size_px": "",
+      "global_ref": "globals/typography?id=secondary"
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "font": "Open Sans",
+      "weight": "400",
+      "size_px": "",
+      "global_ref": "globals/typography?id=text"
+    },
+    {
+      "id": "accent",
+      "title": "Accent",
+      "font": "Roboto Condensed",
+      "weight": "500",
+      "size_px": "",
+      "global_ref": "globals/typography?id=accent"
+    }
+  ],
+  "custom_typography": [],
+  "site_logo": {
+    "url": "https://thainexus.co.th/wp-content/uploads/2025/03/Thai-Nexus-Main-Logo.png",
+    "id": 15,
+    "size": "",
+    "alt": "",
+    "source": "library"
+  },
+  "site_favicon": {
+    "url": "https://thainexus.co.th/wp-content/uploads/2025/06/cropped-Thai-Nexus-Favicon.png",
+    "id": 6934,
+    "size": "",
+    "alt": "",
+    "source": "library"
+  }
+}

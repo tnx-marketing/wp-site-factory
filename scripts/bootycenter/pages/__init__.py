@@ -1,0 +1,1 @@
+"""Booty Center page blueprints."""

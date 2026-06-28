@@ -1,0 +1,49 @@
+{
+  "site_id": "thainexus",
+  "site_name": "Thai Nexus",
+  "site_url": "https://thainexus.co.th",
+  "synced_at": "2026-06-27T18:57:29+00:00",
+  "assets": {
+    "primary": {
+      "filename": "primary.png",
+      "source_url": "https://thainexus.co.th/wp-content/uploads/2025/03/Thai-Nexus-Main-Logo.png",
+      "resolved_url": "https://media.thainexus.co.th/wp-content/uploads/2025/03/Thai-Nexus-Main-Logo.png",
+      "alt": "Thai Nexus",
+      "studio_path": "/assets/sites/thainexus/primary.png",
+      "bytes": 31630
+    },
+    "favicon": {
+      "filename": "favicon.png",
+      "source_url": "https://thainexus.co.th/wp-content/uploads/2025/06/cropped-Thai-Nexus-Favicon.png",
+      "resolved_url": "https://media.thainexus.co.th/wp-content/uploads/2025/06/cropped-Thai-Nexus-Favicon.png",
+      "alt": "Thai Nexus favicon",
+      "studio_path": "/assets/sites/thainexus/favicon.png",
+      "bytes": 18189
+    },
+    "footer": {
+      "filename": "footer.png",
+      "source_url": "https://media.thainexus.co.th/wp-content/uploads/2025/03/Thai-nexus-logo-footer-1536x323.png",
+      "resolved_url": "https://media.thainexus.co.th/wp-content/uploads/2025/03/Thai-nexus-logo-footer-1536x323.png",
+      "alt": "thainexus footer logo",
+      "studio_path": "/assets/sites/thainexus/footer.png",
+      "bytes": 42529
+    }
+  },
+  "trust_labels": [
+    {
+      "name": "Thailand Post",
+      "alt": "Thailand Post international mail",
+      "type": "text"
+    },
+    {
+      "name": "DHL Express",
+      "alt": "DHL Express Thailand",
+      "type": "text"
+    },
+    {
+      "name": "FedEx",
+      "alt": "FedEx international shipping",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "studio_notes": "Removed duplicate hex entries: 'Pink' (#FF0080) duplicated 'primary', 'Main Black' (#111827) duplicated 'secondary', and 'Gray' (#4B5563) duplicated 'text'. Consolidated into single canonical system color definitions. Note: card_surface (#FFFFFF) still matches 'white' by design intent; flag if a unique surface tone is preferred.",
+  "updated_at": "2026-06-27T18:32:26+00:00",
+  "system_colors": [
+    {
+      "id": "primary",
+      "title": "Pink",
+      "hex": "#FF0080"
+    },
+    {
+      "id": "secondary",
+      "title": "Main Black",
+      "hex": "#111827"
+    },
+    {
+      "id": "text",
+      "title": "Gray",
+      "hex": "#4B5563"
+    },
+    {
+      "id": "accent",
+      "title": "Accent",
+      "hex": "#000000"
+    },
+    {
+      "id": "white",
+      "title": "White",
+      "hex": "#FFFFFF"
+    }
+  ],
+  "custom_colors": [
+    {
+      "title": "Gray Light",
+      "hex": "#E5E5E5"
+    }
+  ],
+  "hardcoded_surfaces": {
+    "section_mint": "#F5FDEF",
+    "section_peach_tint": "#FFF4F0",
+    "card_border": "#E5E7EB",
+    "card_surface": "#FFFFFF"
+  }
+}

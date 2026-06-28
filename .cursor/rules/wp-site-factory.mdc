@@ -1,0 +1,70 @@
+---
+description: Multi-site workspace router - pick the correct site rules and MCP server
+alwaysApply: true
+---
+
+# WP Site Factory - Multi-Site Router
+
+This repo builds multiple WordPress sites. **Never mix site rules or MCP connections.**
+
+## Site registry
+
+Read `sites/registry.json` then `sites/{id}/site.json` for the active site.
+
+| Site | MCP server | Rules |
+|------|------------|-------|
+| Thai Nexus | `elementor-mcp` | `thainexus-content-design.mdc`, `thainexus-crawlability-seo.mdc` |
+| Booty Center | `elementor-mcp-bootycenter` | `bootycenter-content-design.mdc`, `bootycenter-crawlability-seo.mdc` |
+
+## Before any page work
+
+1. Confirm which site (domain or site id from registry).
+2. Use the matching **MCP server** only.
+3. Read that site's `design-reference-pages.json` and export references into `sites/{id}/exports/`.
+4. Run SEO via `scripts/set-rankmath-seo.py --site {id}` then **`scripts/seo_publish_gate.py`** before calling a page done.
+5. Shared mu-plugin: `wordpress/fix-rest-auth.php` (install on every site; v1.4+ caps scores at estimated unless `force_score`).
+
+## SEO score targets
+
+| Site | Minimum (gate) | Stretch goal |
+|------|----------------|--------------|
+| Booty Center | 90 | 100 when real signals pass |
+| Thai Nexus | 80 | 95 when real signals pass |
+
+**Never inflate scores.** `rankmath-optimize` stores the **estimated** score only. Do not pass `score: 100` unless every gate check passes. Use `--force-score` only for debugging.
+
+### Publish gate (required)
+
+```bash
+python3 scripts/seo_publish_gate.py POST_ID --site thainexus --page-type guide
+python3 scripts/set-rankmath-seo.py POST_ID --site bootycenter --gate --page-type guide
+```
+
+Gate checks: published, meta, canonical, estimated score >= min, no inflated stored score, one H1, internal/external links, word count, keyword in rendered HTML. Cannibalization is a warning.
+
+## Folder layout
+
+```
+sites/{id}/
+  site.json
+  design-reference-pages.json
+  exports/     # elementor-mcp-export-page JSON
+  builds/      # generated Elementor page JSON (Thai Nexus)
+  locations.json / topic-clusters.json / llms.txt (per site, when applicable)
+```
+
+Shared tooling lives in `scripts/`. Site-specific data lives in `sites/`.
+
+## Design Studio (local templates)
+
+HTML template shots with preview + comments: `studio/README.md`. Skill: `dribbble-design-studio`.
+
+**Before any page build:** resolve assigned design style:
+
+```bash
+python3 scripts/resolve_site_style.py --site thainexus --summary
+```
+
+```bash
+bash studio/setup.sh && python3 studio/server.py   # http://127.0.0.1:8765/
+```

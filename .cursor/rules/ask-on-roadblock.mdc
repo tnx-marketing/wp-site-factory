@@ -1,0 +1,33 @@
+---
+description: Stop and ask the user when blocked instead of finding workarounds alone
+alwaysApply: true
+---
+
+# Ask on roadblocks
+
+When you hit a roadblock, **stop and ask the user for instructions**. Do not silently find another way on your own.
+
+## What counts as a roadblock
+
+- API or endpoint returns 403, 404, or is undocumented
+- Wordfence, Cloudflare, or host security blocks an action
+- Missing credentials, permissions, or access
+- Required tool or plugin does not exist or behaves unexpectedly
+- Multiple valid approaches with meaningful trade-offs (e.g. install another plugin vs fix allowlist vs manual admin step)
+
+## What to do
+
+1. **Stop** - do not install alternate plugins, create workarounds, or escalate to a different approach without asking
+2. **Explain** the blocker in plain language (what failed, why)
+3. **Offer 1-2 clear options** if helpful, not a long list of self-directed attempts
+4. **Wait** for the user's choice before proceeding
+
+## Examples
+
+- Wordfence blocks Rank Math redirect API → tell the user, give allowlist steps, wait. Do **not** install the Redirection plugin or a custom mu-plugin without approval.
+- Rank Math has no public redirect-create API → tell the user, ask whether to use Rank Math admin, database, or extend the mu-plugin.
+- Cache purge fails → ask the user to purge in NitroPack/LiteSpeed admin instead of chaining more automated purge attempts.
+
+## Exception
+
+Routine retries of the **same** approved action (e.g. "try again" after the user fixed allowlist) are fine. That is not finding a new workaround.

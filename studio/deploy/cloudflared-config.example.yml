@@ -1,0 +1,10 @@
+# Alternative to TUNNEL_TOKEN: named tunnel config
+# Place credentials at /etc/cloudflared/cert.pem after: cloudflared tunnel login
+
+tunnel: studio-notifao
+credentials-file: /etc/cloudflared/studio-notifao.json
+
+ingress:
+  - hostname: studio.notifao.com
+    service: http://studio:8765
+  - service: http_status:404

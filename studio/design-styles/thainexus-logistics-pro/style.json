@@ -1,0 +1,43 @@
+{
+  "name": "Thai Nexus Logistics Pro",
+  "description": "Purple primary, red accent, blue-gray bands. B2B logistics and sourcing pages.",
+  "created_at": "2026-06-25T12:00:00+00:00",
+  "updated_at": "2026-06-27T18:02:29+00:00",
+  "tokens": {
+    "color": {
+      "brand": "#272262",
+      "accent": "#BF1E2E",
+      "ink": "#272262",
+      "body": "#454545",
+      "muted": "#6B7280",
+      "bg": "#FFFFFF",
+      "surface": "#F1F4F8",
+      "surface_alt": "#F9F9F9",
+      "border": "#E5E7EB",
+      "on_brand": "#FFFFFF"
+    },
+    "font": {
+      "heading": "\"Roboto Condensed\", system-ui, sans-serif",
+      "body": "\"Open Sans\", system-ui, sans-serif",
+      "accent": "\"Roboto Condensed\", system-ui, sans-serif"
+    },
+    "radius": {
+      "sm": "4px",
+      "md": "8px",
+      "lg": "12px",
+      "pill": "999px"
+    },
+    "space": {
+      "section_y": "80px",
+      "section_x": "40px",
+      "container": "1400px"
+    },
+    "type": {
+      "h1": "50px",
+      "h2": "38px",
+      "h3": "22px",
+      "body": "16px",
+      "small": "14px"
+    }
+  }
+}

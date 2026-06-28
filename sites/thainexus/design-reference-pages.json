@@ -1,0 +1,139 @@
+{
+  "updated": "2026-06-26",
+  "site": "thainexus.co.th",
+  "mcp_server": "elementor-mcp",
+  "workflow": "Before building any Thai Nexus page, export 2-4 reference pages with elementor-mcp-export-page on elementor-mcp. Clone real sections - never invent layouts from scratch. Refresh Elementor globals with: python3 scripts/fetch-elementor-globals.py --site thainexus",
+  "global_kit": {
+    "fetched_at": "2026-06-26T04:26:40Z",
+    "source_tool": "elementor-mcp-get-global-settings",
+    "refresh_command": "python3 scripts/fetch-elementor-globals.py --site thainexus",
+    "sources": {
+      "summary": "sites/thainexus/elementor-globals-summary.json",
+      "full": "sites/thainexus/elementor-global-settings.json"
+    },
+    "kit_name": "Default Kit",
+    "container_width_px": 1400,
+    "system_colors": [
+      {"id": "primary", "title": "Primary", "hex": "#272262", "global_ref": "globals/colors?id=primary"},
+      {"id": "secondary", "title": "Secondary", "hex": "#BF1E2E", "global_ref": "globals/colors?id=secondary"},
+      {"id": "text", "title": "Text", "hex": "#454545", "global_ref": "globals/colors?id=text"},
+      {"id": "accent", "title": "Black", "hex": "#000000", "global_ref": "globals/colors?id=accent"}
+    ],
+    "custom_colors": [
+      {"id": "6664088", "title": "White", "hex": "#FFFFFF", "global_ref": "globals/colors?id=6664088", "use": "Text and buttons on primary/secondary bands"},
+      {"id": "6e6cdcb", "title": "Light Grey", "hex": "#E7E7E7", "global_ref": "globals/colors?id=6e6cdcb", "use": "Muted labels on purple blocks, borders"},
+      {"id": "f386697", "title": "Grey Background", "hex": "#F1F1F1", "global_ref": "globals/colors?id=f386697", "use": "Alternate section fill"},
+      {"id": "742823b", "title": "Lighter Grey", "hex": "#F9F9F9", "global_ref": "globals/colors?id=742823b", "use": "Service card grid background (Home)"}
+    ],
+    "hardcoded_surfaces": {
+      "section_blue_gray": "#F1F4F8",
+      "note": "How-it-works and alternating bands on mail/shipping pages - not in kit custom colors"
+    }
+  },
+  "typography": {
+    "kit_primary": "Roboto Condensed 600 - globals/typography?id=primary",
+    "kit_secondary": "Open Sans 400 - globals/typography?id=secondary",
+    "kit_text": "Open Sans 400 - globals/typography?id=text",
+    "kit_accent": "Roboto Condensed 500 - globals/typography?id=accent",
+    "headings": "Roboto Condensed per reference exports",
+    "body": "Open Sans per reference exports"
+  },
+  "reference_pages": [
+    {
+      "post_id": 81,
+      "title": "Home",
+      "export": "sites/thainexus/exports/export-home.json",
+      "use_for": ["announcement bar", "service card grid", "stats blocks", "testimonials", "purple advantage block", "FAQ patterns"],
+      "modified": "2026-06-22"
+    },
+    {
+      "post_id": 30703,
+      "title": "Thailand Mail Forwarding Service",
+      "export": "sites/thainexus/exports/export-mail-30703.json",
+      "use_for": ["mail forwarding hero", "how-it-works with circle SVGs", "limits grid with custom SVG icons", "why-choose image + icon-box", "primary CTA footer"],
+      "modified": "2025-10-05"
+    },
+    {
+      "post_id": 427,
+      "title": "International Shipping from Thailand",
+      "export": "sites/thainexus/exports/export-shipping-427.json",
+      "use_for": ["shipping service hero", "image + text split sections", "primary purple content blocks", "nested-accordion FAQ", "call-to-action widget"],
+      "modified": "2026-05-22"
+    },
+    {
+      "post_id": 6173,
+      "title": "TN Locations",
+      "url": "/en/locations/",
+      "export": "sites/thainexus/exports/export-locations-6173.json",
+      "use_for": ["branch location cards", "Hua Hin + Bangkok addresses and hours", "logistics hub badges", "service chips per branch"],
+      "modified": "2026-06-24",
+      "data_file": "sites/thainexus/locations.json",
+      "exclude": "Thai Nexus Residency (visa/property) - logistics pages only"
+    },
+    {
+      "post_id": 31723,
+      "title": "Business Visa & Work Permit Help in Hua Hin",
+      "use_for": ["service page hero", "icon-list feature sections", "alternating #F1F4F8 bands", "icon-box + image rows", "FAQ accordion"],
+      "modified": "2026-05-13"
+    },
+    {
+      "post_id": 269,
+      "title": "Mailbox Pricing",
+      "use_for": ["pricing layouts", "call-to-action blocks", "menu anchors", "plan comparison sections"],
+      "modified": "2026-05-10"
+    },
+    {
+      "post_id": 34973,
+      "title": "Shipping Calculator",
+      "use_for": ["tool/calculator embed sections", "shortcode integration patterns"],
+      "modified": "2025-11-18"
+    },
+    {
+      "post_id": 38936,
+      "title": "Mail Forwarding Hub",
+      "export": "sites/thainexus/exports/export-mail-forwarding-hub-38936.json",
+      "use_for": ["destination card grid", "hub pre-destination stack pattern"],
+      "modified": "2026"
+    },
+    {
+      "post_id": 33944,
+      "title": "USA lane guide reference",
+      "export": "sites/thainexus/exports/export-usa-33944.json",
+      "use_for": ["country guide structure reference only - do not clone for new lanes"],
+      "modified": "2026"
+    },
+    {
+      "post_id": 39020,
+      "title": "Thai Nexus Source - Procurement Services Thailand",
+      "url": "https://source.thainexus.co.th/",
+      "live_path": "/en/procurement-services-thailand/",
+      "export": "sites/thainexus/builds/procurement-services-elementor.json",
+      "use_for": ["B2B procurement landing", "7-step workflow", "audience grid", "service pillar for sourcing and proxy buy"],
+      "modified": "2026-06-26",
+      "focus_keyword_example": "procurement services Thailand"
+    }
+  ],
+  "topic_mapping": {
+    "mail_forwarding": [30703, 6173, 269, 81],
+    "international_shipping": [427, 6173, 81, 30703],
+    "procurement": [39020, 427, 30703, 81],
+    "visa": [31723, 2539, 34534],
+    "hub_or_index": [30703, 6173, 81],
+    "country_guide": [427, 6173, 81, 33944],
+    "pricing": [269, 35298, 30703],
+    "general_service": [427, 31723, 30703]
+  },
+  "recurring_patterns": {
+    "announcement_bar": "Home section 0 - secondary background, white heading link",
+    "image_hero": "Service pages - background image + primary overlay, white h1, centered CTA",
+    "service_cards": "Home section 3 - grid cards #F9F9F9, pill badge button, icon-box, icon-list bullets, arrow link",
+    "how_it_works": "Mail 30703 section 2 - #F1F4F8 band, circle-1..4 SVG icons, h3 + text columns",
+    "limits_or_facts": "Mail 30703 section 3 - custom SVG icons (weight-hanging, ban, timer, etc.) in grid",
+    "why_choose": "Mail 30703 section 4 - image left, icon-box stack right, custom SVG icons",
+    "faq": "Shipping 427 or Visa 31723 - nested-accordion widget",
+    "cta_footer": "Primary purple section with white text + secondary/white buttons",
+    "hub_pre_destination": "Mail hub 30703 sections 1-3 in order: image+text overview (MAIL[1]), #F1F4F8 circle-step how-it-works (MAIL[2]), SVG limits planning grid (MAIL[3]). Do not insert shipping-page image/text bands before the destination card grid.",
+    "country_guide_layout": "Never clone the hub MAIL 30703 stack. Each country needs its own blueprint (section order and Elementor sources), fully custom copy in GUIDE_CONFIGS, and must pass validate_guide_uniqueness() before deploy. Do not reuse paragraphs across lanes.",
+    "location_cards": "Locations 6173 or Home location block - two logistics hubs only (Hua Hin flagship + Bangkok). Canonical data in sites/thainexus/locations.json. Skip Thai Nexus Residency on mail/shipping pages."
+  }
+}

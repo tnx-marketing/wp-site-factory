@@ -1,0 +1,126 @@
+{
+  "button-primary": {
+    "type": "button",
+    "name": "Primary CTA Button",
+    "description": "Solid brand fill. Main conversion action.",
+    "html": "<a class=\"btn\" href=\"#\" data-widget=\"button-primary\">Get started</a>",
+    "css": "",
+    "elementor_map": "el_btn_primary"
+  },
+  "button-secondary": {
+    "type": "button",
+    "name": "Secondary Outline Button",
+    "description": "Neutral outline for secondary actions.",
+    "html": "<a class=\"btn btn-secondary\" href=\"#\" data-widget=\"button-secondary\">Learn more</a>",
+    "css": "",
+    "elementor_map": "el_btn_secondary"
+  },
+  "button-ghost": {
+    "type": "button",
+    "name": "Ghost Brand Button",
+    "description": "Transparent with brand border.",
+    "html": "<a class=\"btn btn-ghost\" href=\"#\" data-widget=\"button-ghost\">View details</a>",
+    "css": "",
+    "elementor_map": "el_btn_ghost"
+  },
+  "nav-standard": {
+    "type": "navigation",
+    "name": "Standard Navigation Bar",
+    "description": "Logo left, links center-right, CTA button.",
+    "html": "\n<nav data-section=\"nav\" data-widget=\"nav-standard\" style=\"display:flex;align-items:center;justify-content:space-between;padding:20px {{space.section_x}};border-bottom:1px solid {{color.border}};\">\n  {{brand.nav_logo_html}}\n  <ul style=\"display:flex;gap:28px;list-style:none;font-size:{{type.small}};\">\n    <li><a href=\"#\" style=\"color:{{color.body}};text-decoration:none;\">Services</a></li>\n    <li><a href=\"#\" style=\"color:{{color.body}};text-decoration:none;\">About</a></li>\n    <li><a href=\"#\" style=\"color:{{color.body}};text-decoration:none;\">Contact</a></li>\n  </ul>\n  <a class=\"btn\" href=\"#\" style=\"padding:10px 20px;font-size:{{type.small}};\">Book a call</a>\n</nav>",
+    "css": ""
+  },
+  "section-hero-centered": {
+    "type": "section",
+    "name": "Hero - Centered",
+    "description": "Full-width band, centered H1, lead, dual CTAs.",
+    "html": "\n<header class=\"hero\" data-section=\"hero\" data-widget=\"section-hero-centered\" style=\"background:{{color.surface}};text-align:center;padding:120px {{space.section_x}} 100px;\">\n  <div class=\"wrap\">\n    <p class=\"label\">Category label</p>\n    <h1>Headline that states the outcome</h1>\n    <p style=\"max-width:640px;margin:20px auto 32px;\">Supporting sentence that explains who you help and how, in plain language.</p>\n    <div style=\"display:flex;gap:14px;justify-content:center;flex-wrap:wrap;\">\n      <a class=\"btn\" href=\"#\">Primary action</a>\n      <a class=\"btn btn-secondary\" href=\"#\">Secondary action</a>\n    </div>\n  </div>\n</header>",
+    "css": ""
+  },
+  "section-hero-split": {
+    "type": "section",
+    "name": "Hero - Split Image/Text",
+    "description": "50/50 layout for service pages with photography.",
+    "html": "\n<section data-section=\"hero\" data-widget=\"section-hero-split\" style=\"padding:0;\">\n  <div style=\"display:grid;grid-template-columns:1fr 1fr;min-height:520px;\">\n    <div style=\"padding:80px 48px;display:flex;flex-direction:column;justify-content:center;background:{{color.surface}};\">\n      <p class=\"label\">Service</p>\n      <h1>Split hero with room for photography</h1>\n      <p style=\"margin:16px 0 28px;max-width:480px;\">Use on pages where the visual proof matters as much as the headline.</p>\n      <a class=\"btn\" href=\"#\" style=\"align-self:flex-start;\">Start here</a>\n    </div>\n    <div style=\"background:{{color.border}};min-height:320px;\" aria-label=\"Hero image placeholder\"></div>\n  </div>\n</section>",
+    "css": "@media (max-width:768px){ [data-widget='section-hero-split'] > div { grid-template-columns:1fr !important; } }"
+  },
+  "section-card-grid-3": {
+    "type": "section",
+    "name": "Three-Column Card Grid",
+    "description": "Feature or service cards with title + body.",
+    "html": "\n<section data-section=\"offerings\" data-widget=\"section-card-grid-3\">\n  <div class=\"wrap\">\n    <h2 style=\"text-align:center;margin-bottom:8px;\">What you get</h2>\n    <p style=\"text-align:center;max-width:560px;margin:0 auto;color:{{color.muted}};\">Three clear outcomes, not feature soup.</p>\n    <div class=\"grid-3\">\n      <article class=\"card\"><h3>Outcome one</h3><p style=\"margin-top:10px;\">Specific benefit tied to the reader job-to-be-done.</p></article>\n      <article class=\"card\"><h3>Outcome two</h3><p style=\"margin-top:10px;\">Proof or process detail that builds trust.</p></article>\n      <article class=\"card\"><h3>Outcome three</h3><p style=\"margin-top:10px;\">Clear next step or deliverable.</p></article>\n    </div>\n  </div>\n</section>",
+    "css": ""
+  },
+  "section-stat-row": {
+    "type": "section",
+    "name": "Stat Proof Row",
+    "description": "Three metrics on tinted band with optional quote.",
+    "html": "\n<section data-section=\"trust\" data-widget=\"section-stat-row\" style=\"background:{{color.surface}};\">\n  <div class=\"wrap\">\n    <h2 style=\"text-align:center;\">Why clients choose us</h2>\n    <div style=\"display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px;text-align:center;\">\n      <div><h3>3,200+</h3><p style=\"font-size:{{type.small}};margin-top:6px;\">Clients served</p></div>\n      <div><h3>1 day</h3><p style=\"font-size:{{type.small}};margin-top:6px;\">Typical response</p></div>\n      <div><h3>98%</h3><p style=\"font-size:{{type.small}};margin-top:6px;\">Satisfaction</p></div>\n    </div>\n    <blockquote style=\"margin-top:40px;padding:24px 28px;border-left:4px solid {{color.brand}};max-width:640px;\">\n      <p>\"Short testimonial that sounds like a real person, not marketing copy.\"</p>\n    </blockquote>\n  </div>\n</section>",
+    "css": "@media (max-width:768px){ [data-widget='section-stat-row'] .wrap > div { grid-template-columns:1fr !important; } }"
+  },
+  "section-faq-accordion": {
+    "type": "section",
+    "name": "FAQ Accordion Block",
+    "description": "Accessible FAQ list for long-form pages.",
+    "html": "\n<section data-section=\"faq\" data-widget=\"section-faq-accordion\">\n  <div class=\"wrap\" style=\"max-width:800px;\">\n    <h2 style=\"text-align:center;margin-bottom:32px;\">Common questions</h2>\n    <details style=\"border-bottom:1px solid {{color.border}};padding:18px 0;\" open>\n      <summary style=\"cursor:pointer;font-family:{{font.accent}};font-size:{{type.h3}};color:{{color.ink}};\">How does this work?</summary>\n      <p style=\"margin-top:12px;\">Answer with visible HTML text crawlers and readers can parse.</p>\n    </details>\n    <details style=\"border-bottom:1px solid {{color.border}};padding:18px 0;\">\n      <summary style=\"cursor:pointer;font-family:{{font.accent}};font-size:{{type.h3}};color:{{color.ink}};\">What does it cost?</summary>\n      <p style=\"margin-top:12px;\">Transparent pricing structure without hidden fees.</p>\n    </details>\n    <details style=\"border-bottom:1px solid {{color.border}};padding:18px 0;\">\n      <summary style=\"cursor:pointer;font-family:{{font.accent}};font-size:{{type.h3}};color:{{color.ink}};\">How fast can we start?</summary>\n      <p style=\"margin-top:12px;\">Timeline with realistic expectations.</p>\n    </details>\n  </div>\n</section>",
+    "css": "",
+    "elementor_map": "faq_accordion"
+  },
+  "section-cta-band": {
+    "type": "section",
+    "name": "Closing CTA Band",
+    "description": "Final conversion block before footer.",
+    "html": "\n<section data-section=\"cta\" data-widget=\"section-cta-band\" style=\"text-align:center;\">\n  <div class=\"wrap\">\n    <h2>Ready to take the next step?</h2>\n    <p style=\"max-width:520px;margin:16px auto 28px;\">One sentence that removes friction before the click.</p>\n    <a class=\"btn\" href=\"#\">Start now</a>\n  </div>\n</section>",
+    "css": ""
+  },
+  "section-timeline-steps": {
+    "type": "section",
+    "name": "Numbered Process Timeline",
+    "description": "How-it-works steps for service and hub pages.",
+    "html": "\n<section data-section=\"process\" data-widget=\"section-timeline-steps\" style=\"background:{{color.surface}};\">\n  <div class=\"wrap\">\n    <h2 style=\"text-align:center;\">How it works</h2>\n    <ol style=\"list-style:none;margin-top:40px;display:grid;gap:20px;max-width:720px;margin-inline:auto;\">\n      <li style=\"display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start;\">\n        <span style=\"width:48px;height:48px;border-radius:50%;background:{{color.brand}};color:{{color.on_brand}};display:flex;align-items:center;justify-content:center;font-weight:700;\">1</span>\n        <div><h3>Submit your brief</h3><p style=\"margin-top:6px;\">Tell us what you need and where it must land.</p></div>\n      </li>\n      <li style=\"display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start;\">\n        <span style=\"width:48px;height:48px;border-radius:50%;background:{{color.brand}};color:{{color.on_brand}};display:flex;align-items:center;justify-content:center;font-weight:700;\">2</span>\n        <div><h3>We execute locally</h3><p style=\"margin-top:6px;\">On-ground team handles purchase, QC, and prep.</p></div>\n      </li>\n      <li style=\"display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:start;\">\n        <span style=\"width:48px;height:48px;border-radius:50%;background:{{color.brand}};color:{{color.on_brand}};display:flex;align-items:center;justify-content:center;font-weight:700;\">3</span>\n        <div><h3>Ship and track</h3><p style=\"margin-top:6px;\">Export with paperwork and live tracking until delivery.</p></div>\n      </li>\n    </ol>\n  </div>\n</section>",
+    "css": ""
+  },
+  "section-bento-4": {
+    "type": "section",
+    "name": "Bento Feature Grid",
+    "description": "Four-tile asymmetric grid for premium landing pages.",
+    "html": "\n<section data-section=\"features\" data-widget=\"section-bento-4\">\n  <div class=\"wrap\">\n    <h2 style=\"margin-bottom:28px;\">Built for serious operators</h2>\n    <div style=\"display:grid;grid-template-columns:repeat(2,1fr);gap:18px;\">\n      <article class=\"card\" style=\"grid-row:span 2;\"><h3>Primary capability</h3><p style=\"margin-top:10px;\">Larger tile for the lead feature with more room for copy.</p></article>\n      <article class=\"card\"><h3>Speed</h3><p style=\"margin-top:10px;\">Short proof point.</p></article>\n      <article class=\"card\"><h3>Compliance</h3><p style=\"margin-top:10px;\">Short proof point.</p></article>\n    </div>\n  </div>\n</section>",
+    "css": "@media (max-width:768px){ [data-widget='section-bento-4'] .wrap > div { grid-template-columns:1fr !important; } [data-widget='section-bento-4'] .card { grid-row:span 1 !important; } }"
+  },
+  "section-logo-strip": {
+    "type": "section",
+    "name": "Logo / Trust Strip",
+    "description": "Partner or certification row under hero.",
+    "html": "\n<section data-section=\"logos\" data-widget=\"section-logo-strip\" style=\"padding:32px {{space.section_x}};border-bottom:1px solid {{color.border}};\">\n  <div class=\"wrap\" style=\"display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;opacity:0.7;font-size:{{type.small}};font-weight:600;color:{{color.muted}};\">\n    <span>TRUSTED BY</span>\n    {{brand.trust_strip_html}}\n  </div>\n</section>",
+    "css": ""
+  },
+  "footer-minimal": {
+    "type": "footer",
+    "name": "Minimal Footer",
+    "description": "Contact line + legal links.",
+    "html": "\n<footer data-section=\"footer\" data-widget=\"footer-minimal\" style=\"border-top:1px solid {{color.border}};padding:40px {{space.section_x}};display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:{{type.small}};\">\n  <div>hello@company.com \u00b7 +1 555 0100</div>\n  <div><a href=\"#\" style=\"color:{{color.body}};\">Privacy</a> \u00b7 <a href=\"#\" style=\"color:{{color.body}};\">Terms</a></div>\n</footer>",
+    "css": "footer a { text-decoration:none; }"
+  },
+  "section-split-text-image": {
+    "type": "section",
+    "name": "Split Text + Image Band",
+    "description": "Alternating content band for service pages.",
+    "html": "\n<section data-section=\"overview\" data-widget=\"section-split-text-image\">\n  <div class=\"wrap\" style=\"display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;\">\n    <div>\n      <p class=\"label\">Overview</p>\n      <h2>Explain the service in one clear band</h2>\n      <p style=\"margin-top:16px;\">Two short paragraphs with internal links and authority references where relevant.</p>\n      <a class=\"btn\" href=\"#\" style=\"margin-top:24px;\">Learn more</a>\n    </div>\n    <div style=\"background:{{color.surface}};border-radius:{{radius.lg}};min-height:320px;border:1px solid {{color.border}};\" aria-label=\"Content image\"></div>\n  </div>\n</section>",
+    "css": "@media (max-width:768px){ [data-widget='section-split-text-image'] .wrap { grid-template-columns:1fr !important; } }"
+  },
+  "section-pricing-table": {
+    "type": "section",
+    "name": "Pricing Table",
+    "description": "Three-tier pricing for SaaS or service pages.",
+    "html": "\n<section data-section=\"pricing\" data-widget=\"section-pricing-table\" style=\"background:{{color.surface}};\">\n  <div class=\"wrap\">\n    <h2 style=\"text-align:center;\">Plans that scale with you</h2>\n    <div class=\"grid-3\" style=\"align-items:stretch;\">\n      <article class=\"card\"><h3>Starter</h3><p style=\"font-size:32px;font-family:{{font.heading}};margin:16px 0;color:{{color.ink}};\">$99</p><p>Per month \u00b7 sample buys and light handling.</p><a class=\"btn btn-secondary\" href=\"#\" style=\"width:100%;margin-top:20px;\">Choose Starter</a></article>\n      <article class=\"card\" style=\"border-color:{{color.brand}};box-shadow:0 0 0 1px {{color.brand}};\"><h3>Growth</h3><p style=\"font-size:32px;font-family:{{font.heading}};margin:16px 0;color:{{color.ink}};\">$299</p><p>Recurring POs and dedicated coordinator.</p><a class=\"btn\" href=\"#\" style=\"width:100%;margin-top:20px;\">Choose Growth</a></article>\n      <article class=\"card\"><h3>Enterprise</h3><p style=\"font-size:32px;font-family:{{font.heading}};margin:16px 0;color:{{color.ink}};\">Custom</p><p>Container loads and SLA-backed ops.</p><a class=\"btn btn-secondary\" href=\"#\" style=\"width:100%;margin-top:20px;\">Contact sales</a></article>\n    </div>\n  </div>\n</section>",
+    "css": ""
+  },
+  "button-accent": {
+    "type": "button",
+    "name": "Accent CTA Button",
+    "description": "Secondary brand red for urgent CTAs.",
+    "html": "<a class=\"btn\" href=\"#\" data-widget=\"button-accent\" style=\"background:{{color.accent}};\">Request quote</a>",
+    "css": "",
+    "elementor_map": "el_btn_secondary"
+  }
+}

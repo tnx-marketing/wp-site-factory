@@ -1,0 +1,155 @@
+{
+  "page_id": "glute-expert-coaches",
+  "post_id": 871,
+  "focus_keyword": "glute expert",
+  "design_version": "flat-v2-globals",
+  "industry": "fitness",
+  "style": "flat-minimal",
+  "palette": {
+    "brand": "#FF0080",
+    "background": "#FFFFFF",
+    "surface": "#F5FDEF",
+    "text": "#111827",
+    "body": "#4B5563"
+  },
+  "seo": {
+    "title": "6 Certified Glute Expert Coaches | Booty Center Team",
+    "description": "Meet 6 certified glute expert coaches at Booty Center. Science-based glute training, nutrition, and personalized programs from Stanford-trained leadership.",
+    "canonical_path": "/glute-expert-coaches/",
+    "featured_image_alt": "Booty Center glute expert coaches team hero",
+    "hero_image_id": 874,
+    "hero_image_alt": "Booty Center glute expert coaches team"
+  },
+  "sections": [
+    {
+      "type": "hero_image",
+      "media_id": 874,
+      "url": "https://bootycenter.com/wp-content/uploads/2025/12/BC-Coach-Panel-Hero-Image.webp",
+      "alt": "Booty Center glute expert coaches team"
+    },
+    {
+      "type": "hero_copy",
+      "label": "Certified glute specialists",
+      "headline": "Meet Our Glute Expert Team and Fitness Coaches",
+      "subline": "Six certified specialists who design personalized glute training, review your form weekly, and guide nutrition blocks - not generic app templates.",
+      "primary_cta": {"label": "Start your glute expert program", "url": "/"},
+      "secondary_cta": {"label": "Contact us", "url": "/contact-us/"}
+    },
+    {
+      "type": "stats",
+      "title": "Built for women who want real coaching",
+      "items": [
+        {"value": "6", "label": "Certified glute expert coaches on this panel"},
+        {"value": "5+", "label": "Continents where clients train with us"},
+        {"value": "Weekly", "label": "Form reviews and plan adjustments"},
+        {"value": "100%", "label": "Custom programs - no generic templates"}
+      ]
+    },
+    {
+      "type": "intro",
+      "label": "Science-backed coaching",
+      "title": "Why Our Glute Expert Team Delivers Proven Results",
+      "paragraphs": [
+        "Every Booty Center client works with a certified glute expert who designs personalized glute and lower-body programs using evidence-based exercise physiology, not generic templates. Our fitness coaches combine Stanford and Harvard sports-science training with hands-on experience from IFBB Pro athletes, UFC fighters, and international competition prep.",
+        "Booty Center built this coach panel so you can see exactly who guides your transformation before you start. Each specialist focuses on hypertrophy, glute activation, injury-aware progressions, and sustainable results. Explore our <a href=\"/\">personalized glute training homepage</a>, <a href=\"/shop/\">Booty Center shop</a>, or <a href=\"/articles/\">glute training articles</a>.",
+        "For industry standards, see the <a href=\"https://www.acsm.org/education-resources/trending-topics-resources/physical-activity-guidelines\" target=\"_blank\" rel=\"noopener\">ACSM physical activity guidelines</a>. Still researching? A Booty Center glute expert can explain how our 28-Day Booty Blueprint, hypertrophy blocks, and maintenance phases fit your schedule. We also share programming notes through <a href=\"/articles/\">glute training articles</a> so you can learn our method before you commit.",
+        "Every coach below is listed with credentials, competition history, and the type of client they coach most often. Compare specialties, then request a match through our homepage or <a href=\"/contact-us/\">contact us</a> if you want help choosing the right glute expert for hip thrust progress, postpartum return, or competition prep."
+      ],
+      "benefits": [
+        {"title": "Custom glute expert plans", "body": "Programs built from your photos, goals, and equipment - not a one-size app template.", "icon": "fas fa-dumbbell"},
+        {"title": "Weekly form reviews", "body": "Your fitness coach adjusts volume, deloads, and exercise selection every check-in.", "icon": "fas fa-video"},
+        {"title": "Nutrition aligned", "body": "Medical and sports nutrition staff support protein targets and recovery phases.", "icon": "fas fa-apple-alt"},
+        {"title": "Train anywhere", "body": "Online and in-person glute expert coaching for clients worldwide.", "icon": "fas fa-globe-americas"}
+      ]
+    },
+    {
+      "type": "coach_panel_intro",
+      "label": "The panel",
+      "title": "Six specialists. One mission.",
+      "subline": "Scroll each bio to compare credentials, competition history, and coaching style. Every portrait links to the real coach who will review your form videos."
+    },
+    {
+      "type": "coach_bios"
+    },
+    {
+      "type": "testimonials",
+      "title": "Real Women. Real Coaches.",
+      "lead": "See what is possible when you train with a Booty Center glute expert who adjusts your plan every week, not a generic app. Clients work directly with named coaches on this page, send form videos, and get programming changes based on recovery, travel, and equipment."
+    },
+    {
+      "type": "credentials",
+      "title": "What Every Booty Center Glute Expert Must Deliver",
+      "blocks": [
+        {
+          "title": "Education and sports-science background",
+          "body": "Our lead glute expert leadership includes advanced study in exercise physiology, pharmaceutical human physiology, and sports science research. Coaches understand how hip thrust load, step-up angles, and recovery weeks change glute recruitment.",
+          "icon": "fas fa-graduation-cap"
+        },
+        {
+          "title": "Competition and elite-athlete experience",
+          "body": "Several Booty Center coaches are IFBB Pro athletes or have trained Olympia qualifiers, UFC fighters, and Spartan Race competitors. That experience informs deloads, peak weeks, and travel-friendly sessions.",
+          "icon": "fas fa-trophy"
+        },
+        {
+          "title": "Personalized coaching, not templates",
+          "body": "When you hire a Booty Center glute expert, you receive a custom plan built from your photos, measurements, injury history, and equipment access. Your fitness coach adjusts volume every week.",
+          "icon": "fas fa-clipboard-list"
+        },
+        {
+          "title": "Nutrition integration",
+          "body": "Glute growth requires aligned nutrition. Our glute expert coaches collaborate with medical and sports nutrition staff so protein targets, calorie phases, and supplement choices support your training block.",
+          "icon": "fas fa-heartbeat"
+        },
+        {
+          "title": "Continuing education",
+          "body": "Booty Center invests in ongoing education so each glute expert stays current on hypertrophy research, injury-prevention protocols, and women-specific training considerations.",
+          "icon": "fas fa-book-open"
+        },
+        {
+          "title": "Online and in-person availability",
+          "body": "Whether you train at home or on the road, your assigned glute expert delivers form feedback, video reviews, and accountability check-ins.",
+          "icon": "fas fa-laptop-house"
+        }
+      ],
+      "closing": "If you are comparing coaches online, ask whether they specialize in glute hypertrophy, whether they adjust plans weekly, and whether nutrition is included. A true glute expert answers yes to all three. Return to our <a href=\"/\">homepage</a> to request your personalized assessment, read <a href=\"/articles/\">training articles</a>, or <a href=\"/contact-us/\">contact us</a> with questions before you enroll. Most new clients receive a coach match recommendation within one business day after the initial assessment."
+    },
+    {
+      "type": "faq",
+      "title": "Glute expert coaching FAQs",
+      "items": [
+        {
+          "q": "What is a glute expert at Booty Center?",
+          "a": "A glute expert is a certified coach who specializes in glute hypertrophy, lower-body mechanics, and personalized program design. Booty Center glute experts combine sports-science education with hands-on coaching for in-person and online clients."
+        },
+        {
+          "q": "How do I work with a Booty Center glute expert?",
+          "a": "Start on our <a href=\"/\">homepage</a> to request a personalized assessment. A fitness coach reviews your goals, training history, and schedule, then assigns the best glute expert for your plan."
+        },
+        {
+          "q": "Do your glute expert coaches train beginners?",
+          "a": "Yes. Every program is scaled to your level. Our glute expert team uses progressive overload, mobility work, and form checks so beginners and advanced athletes both train safely."
+        },
+        {
+          "q": "Can I combine glute expert coaching with nutrition support?",
+          "a": "Yes. Booty Center pairs glute expert training with medical and sports nutrition guidance from coaches like Lida, so your meals support muscle growth and recovery."
+        },
+        {
+          "q": "Why choose Booty Center over a generic fitness app?",
+          "a": "You work with a real glute expert, not an algorithm. Programs are custom-built, reviewed weekly, and backed by a team that has trained Olympia-level athletes and everyday clients across five continents. Scroll the bios above, then start on our <a href=\"/\">homepage</a> to connect with the coach who matches your schedule."
+        },
+        {
+          "q": "Can I switch glute expert coaches after I start?",
+          "a": "Yes. If your goals or schedule change, Booty Center can reassign you to another glute expert on this page. We keep your training history so the transition does not reset your progress."
+        }
+      ]
+    },
+    {
+      "type": "closing_cta",
+      "title": "Train with a certified glute expert today",
+      "subline": "Book your personalized glute program and meet the coach who will guide every rep, deload, and nutrition adjustment. Our fitness coaches are available for online and in-person clients worldwide. New members receive onboarding notes, exercise demos, and a clear first-week plan before heavy loading begins.",
+      "button": {"label": "Start your glute expert program", "url": "/"},
+      "secondary_button": {"label": "Contact us", "url": "/contact-us/"},
+      "links_html": "<a href=\"/shop/\" style=\"color:#FFFFFF;\">Shop Booty Center apparel</a> · <a href=\"/articles/\" style=\"color:#FFFFFF;\">Read coaching articles</a>"
+    }
+  ]
+}

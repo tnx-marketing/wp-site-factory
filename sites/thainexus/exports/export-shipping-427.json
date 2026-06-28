@@ -1,0 +1,3431 @@
+[
+  {
+    "id": "40034eff",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "background_image": {
+        "url": "https://thainexus.co.th/wp-content/uploads/2025/10/thai-nexus-pick-up-service-for-international-shipping-scaled.avif",
+        "id": 35533,
+        "size": "",
+        "alt": "Thai Nexus delivery man picks up documents for international shipping",
+        "source": "library"
+      },
+      "background_image_mobile": {
+        "url": "",
+        "id": "",
+        "size": "",
+        "alt": "",
+        "source": "library"
+      },
+      "background_position": "bottom center",
+      "background_attachment": "scroll",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_opacity": {
+        "unit": "px",
+        "size": 0.7,
+        "sizes": []
+      },
+      "padding": {
+        "unit": "px",
+        "top": "200",
+        "right": "20",
+        "bottom": "200",
+        "left": "20",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "60",
+        "right": "20",
+        "bottom": "60",
+        "left": "20",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_overlay_color": "globals/colors?id=accent"
+      },
+      "hover_parallax": [
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 30
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 40
+          },
+          "_id": "19ba533"
+        },
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 60
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 20
+          },
+          "_id": "d3c9607"
+        }
+      ],
+      "padding_tablet_extra": {
+        "unit": "px",
+        "top": "120",
+        "right": "20",
+        "bottom": "120",
+        "left": "20",
+        "isLinked": false
+      },
+      "padding_mobile_extra": {
+        "unit": "px",
+        "top": "60",
+        "right": "20",
+        "bottom": "60",
+        "left": "20",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "4844bc44",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          },
+          "padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "150",
+            "bottom": "10",
+            "left": "150",
+            "isLinked": false
+          },
+          "padding_mobile": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": false
+          },
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "74f1644"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "f75749c"
+            }
+          ],
+          "__globals__": []
+        },
+        "elements": [
+          {
+            "id": "339967d2",
+            "elType": "widget",
+            "settings": {
+              "title": "Ship Anywhere. Forward Everything. Powered by Thai Nexus Express.",
+              "header_size": "h1",
+              "typography_typography": "custom",
+              "typography_font_family": "Roboto Condensed",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 60,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=6664088"
+              },
+              "typography_font_size_laptop": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "align": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "f8b355a",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p><span style=\"font-weight: 400;\">From Thailand to the rest of the world - fast, reliable, and transparent shipping.</span></p>",
+              "align": "center",
+              "__globals__": {
+                "text_color": "globals/colors?id=6664088",
+                "link_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "ffb3e8e",
+            "elType": "widget",
+            "settings": {
+              "shortcode": "[track_shipment]"
+            },
+            "elements": [],
+            "widgetType": "shortcode"
+          },
+          {
+            "id": "3d58041e",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_justify_content": "center",
+              "padding": {
+                "unit": "px",
+                "top": "20",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "376625c"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "66e0ffc"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "01ab476",
+                "elType": "widget",
+                "settings": {
+                  "text": "\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e04\u0e33\u0e19\u0e27\u0e13\u0e04\u0e48\u0e32\u0e02\u0e19\u0e2a\u0e48\u0e07",
+                  "link": {
+                    "url": "/shipping-calculator/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              },
+              {
+                "id": "72cbf06d",
+                "elType": "widget",
+                "settings": {
+                  "text": "\u0e42\u0e17\u0e23\u0e2b\u0e32\u0e40\u0e23\u0e32",
+                  "link": {
+                    "url": "tel:09-2327-7723",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              },
+              {
+                "id": "4b8db617",
+                "elType": "widget",
+                "settings": {
+                  "text": "\u0e17\u0e34\u0e28\u0e17\u0e32\u0e07",
+                  "link": {
+                    "url": "https://maps.app.goo.gl/EK1VYmPGPomjCp587",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "43fb6575",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "padding": {
+        "unit": "px",
+        "top": "120",
+        "right": "10",
+        "bottom": "120",
+        "left": "10",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_color": "globals/colors?id=6664088"
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "100",
+        "right": "10",
+        "bottom": "100",
+        "left": "10",
+        "isLinked": false
+      },
+      "hover_parallax": [
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 30
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 40
+          },
+          "_id": "d190f65"
+        },
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 60
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 20
+          },
+          "_id": "86c510c"
+        }
+      ]
+    },
+    "elements": [
+      {
+        "id": "2af3a850",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 45
+          },
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "8aac011"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "bd2155d"
+            }
+          ],
+          "padding": {
+            "unit": "px",
+            "top": "50",
+            "right": "50",
+            "bottom": "50",
+            "left": "50",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "1a8904e",
+            "elType": "widget",
+            "settings": {
+              "title": "About Us - We Make Shipping Easy",
+              "typography_typography": "custom",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_weight": "600"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "551bd0e",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>\u00a0</p><p dir=\"ltr\" style=\"line-height: 1.38; background-color: #ffffff; margin-top: 0pt; margin-bottom: 11pt;\"><span style=\"font-size: 13.5pt; font-family: Arial,sans-serif; color: #272262; background-color: transparent; font-weight: bold; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;\">Thai Nexus </span><strong><span style=\"font-size: 13.5pt; font-family: Arial, sans-serif; color: #272262; background-color: transparent; font-style: normal; font-variant: normal; text-decoration: none; vertical-align: baseline; white-space: pre-wrap;\">is based in Hua Hin. We help people send packages around the world with Thai Nexus Express and using trusted couriers like Thailand Post and Aramex.</span></strong></p>"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "12980a3",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p><b>No stress. No confusion. We\u2019re here to help you pack, fill out forms, and ship your parcel the right way - the first time. Our team speaks both Thai and English, so no language barrier occurs and everyone feels at home.</b></p>"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "37ea2323",
+            "elType": "widget",
+            "settings": {
+              "text": "Divider",
+              "__globals__": {
+                "color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": [],
+            "widgetType": "divider"
+          },
+          {
+            "id": "5eeec25e",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "padding": {
+                "unit": "px",
+                "top": "20",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "de2e982"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "db190ba"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "b53c12f",
+                "elType": "widget",
+                "settings": {
+                  "text": "Start shipping with us",
+                  "link": {
+                    "url": "/shipping-order/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=primary",
+                    "hover_color": "",
+                    "button_text_color": "globals/colors?id=6664088"
+                  },
+                  "button_text_color": "#FFFFFF",
+                  "background_color": "#BF1E2E",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#272262"
+                },
+                "elements": [],
+                "widgetType": "button"
+              },
+              {
+                "id": "564fe494",
+                "elType": "widget",
+                "settings": {
+                  "text": "Call Us",
+                  "link": {
+                    "url": "tel:09-2327-7723",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "27ca9f6f",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 5
+          },
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "d1b589c"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "15f930f"
+            }
+          ]
+        },
+        "elements": [],
+        "isInner": true
+      },
+      {
+        "id": "58709ba2",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "50"
+          },
+          "flex_justify_content": "center",
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "cf8f661"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "30510bd"
+            }
+          ],
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "1d5b6d15",
+            "elType": "widget",
+            "settings": {
+              "image": {
+                "url": "https://thainexus.co.th/wp-content/uploads/2025/08/IMG_7631.jpg",
+                "id": 33998,
+                "size": "",
+                "alt": "Happy client ordering international shipping service at Thai Nexus Point",
+                "source": "library"
+              },
+              "height": {
+                "unit": "px",
+                "size": 500,
+                "sizes": []
+              },
+              "object-fit": "cover",
+              "_margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "_padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [],
+            "widgetType": "image"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "13831f7",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "margin": {
+        "unit": "px",
+        "top": "5",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_color": "globals/colors?id=primary"
+      }
+    },
+    "elements": [
+      {
+        "id": "8d9f4b3",
+        "elType": "widget",
+        "settings": {
+          "title": "Services",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_weight": "600",
+          "__globals__": {
+            "title_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": [],
+        "widgetType": "heading"
+      },
+      {
+        "id": "dfe154f",
+        "elType": "widget",
+        "settings": {
+          "editor": "<p><b>We take care of everything you need to ship your parcel overseas. No experience? No problem. We help first-timers every day.</b></p>",
+          "align": "center",
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+      },
+      {
+        "id": "52d6c162",
+        "elType": "container",
+        "settings": {
+          "container_type": "grid",
+          "presetTitle": "Grid",
+          "presetIcon": "eicon-container-grid",
+          "content_width": "full",
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "9a20d91"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "3481103"
+            }
+          ]
+        },
+        "elements": [
+          {
+            "id": "3a3a8818",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "182b509"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "3276ed5"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "37f4b5d5",
+                "elType": "widget",
+                "settings": {
+                  "selected_icon": {
+                    "value": "fas fa-truck-loading",
+                    "library": "fa-solid"
+                  },
+                  "view": "stacked",
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=6664088",
+                    "hover_secondary_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "icon"
+              },
+              {
+                "id": "80be12a",
+                "elType": "widget",
+                "settings": {
+                  "title": "Pick-Up Service",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "3cc5f8ac",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>We can pick up your parcels anywhere in Hua Hin or Bangkok. Schedule online or by Line - we\u2019ll handle the rest.</b></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "3fd3b68b",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "c251b3d"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "7b42431"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "7f446bc2",
+                "elType": "widget",
+                "settings": {
+                  "selected_icon": {
+                    "value": "fas fa-parachute-box",
+                    "library": "fa-solid"
+                  },
+                  "view": "stacked",
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=6664088",
+                    "hover_secondary_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "icon"
+              },
+              {
+                "id": "9533f55",
+                "elType": "widget",
+                "settings": {
+                  "title": "Drop-off from anywhere",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "223381a3",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Send or deliver your parcels to us from anywhere in Thailand. We take it from there - packing, labeling, customs, and shipping worldwide.</b></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "4dd65b60",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "dea10ec"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "a6f3be0"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "667c58d6",
+                "elType": "widget",
+                "settings": {
+                  "selected_icon": {
+                    "value": "fas fa-box-open",
+                    "library": "fa-solid"
+                  },
+                  "view": "stacked",
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=6664088",
+                    "hover_secondary_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "icon"
+              },
+              {
+                "id": "371070e2",
+                "elType": "widget",
+                "settings": {
+                  "title": "Packing &amp; Protection\n",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "7ab32f9",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><span id=\"docs-internal-guid-f61f26db-7fff-291e-9447-312cee86e928\"><span style=\"font-size: 13.5pt; font-family: Arial, sans-serif; background-color: transparent; font-weight: bold; font-variant: normal; vertical-align: baseline; white-space: pre-wrap;\">We pack your items safely for air or sea travel - strong boxes, bubble wrap, and custom solutions for fragile goods.</span></span></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "29f4c3df",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "08b24ae"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "d98fbce"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "758b9ff2",
+                "elType": "widget",
+                "settings": {
+                  "selected_icon": {
+                    "value": "fas fa-map-marked-alt",
+                    "library": "fa-solid"
+                  },
+                  "view": "stacked",
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=6664088",
+                    "hover_secondary_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "icon"
+              },
+              {
+                "id": "1b1da598",
+                "elType": "widget",
+                "settings": {
+                  "title": "Address &amp; Forwarding Service ",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Arial",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "3f4618a6",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Have your own address in Thailand for receiving letters or parcels - perfect for travelers, online merchants, or international businesses that need a Thai address.</b></p><p><b>We\u2019ll forward your mail or parcels anywhere in the world, safely and fast.</b></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "2290792",
+                "elType": "widget",
+                "settings": {
+                  "text": "Address Rental in Thailand",
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=6664088",
+                    "background_color": "globals/colors?id=secondary",
+                    "hover_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=6664088",
+                    "button_hover_border_color": "globals/colors?id=secondary",
+                    "border_color": "globals/colors?id=primary"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "border_border": "none",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "/thailand-mail-forwarding-service/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "button_text_color": "#FFFFFF",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#BF1E2E",
+                  "button_hover_border_color": "#BF1E2E",
+                  "border_color": "#272262"
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "658730c7",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "13e2598"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "79bd056"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "354e3c4b",
+                "elType": "widget",
+                "settings": {
+                  "selected_icon": {
+                    "value": "fas fa-mail-bulk",
+                    "library": "fa-solid"
+                  },
+                  "view": "stacked",
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=6664088",
+                    "hover_secondary_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "icon"
+              },
+              {
+                "id": "3f129e2c",
+                "elType": "widget",
+                "settings": {
+                  "title": "Mailbox Rental",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "fabbfdb",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Rent a private mailbox to receive mail and parcels securely. Pick up in person or request forwarding at any time.</b></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              },
+              {
+                "id": "9533a77",
+                "elType": "widget",
+                "settings": {
+                  "text": "Rent a Mailbox",
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=6664088",
+                    "background_color": "globals/colors?id=secondary",
+                    "hover_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=6664088",
+                    "button_hover_border_color": "globals/colors?id=secondary",
+                    "border_color": "globals/colors?id=primary"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "border_border": "none",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "/mailbox-pricing/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "button_text_color": "#FFFFFF",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#BF1E2E",
+                  "button_hover_border_color": "#BF1E2E",
+                  "border_color": "#272262"
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "7a43d9c",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "a3183f9"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "b319a0d"
+                }
+              ]
+            },
+            "elements": [
+              {
+                "id": "616c615b",
+                "elType": "widget",
+                "settings": {
+                  "selected_icon": {
+                    "value": "fas fa-ship",
+                    "library": "fa-solid"
+                  },
+                  "view": "stacked",
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 40,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=6664088",
+                    "hover_secondary_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "icon"
+              },
+              {
+                "id": "16fba6d4",
+                "elType": "widget",
+                "settings": {
+                  "title": "Cargo Shipping",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "27813fde",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Ship anything, any size - from small boxes to pallets or containers.</b></p><p><b>Air and ocean freight options available worldwide.</b></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "923beeb",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "6caac90",
+        "elType": "widget",
+        "settings": {
+          "title": "Thai Nexus Express Delivery Shipping Options",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_weight": "600"
+        },
+        "elements": [],
+        "widgetType": "heading"
+      },
+      {
+        "id": "c10f867",
+        "elType": "widget",
+        "settings": {
+          "editor": "<p><b>We work with top couriers to give you the best service and price | Compare prices and delivery times to choose the best option.</b></p>",
+          "align": "center"
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+      },
+      {
+        "id": "625a5c9a",
+        "elType": "container",
+        "settings": {
+          "container_type": "grid",
+          "presetTitle": "Grid",
+          "presetIcon": "eicon-container-grid",
+          "content_width": "full",
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 1,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "50",
+            "row": "50",
+            "isLinked": true,
+            "unit": "px"
+          },
+          "grid_gaps_tablet": {
+            "column": "20",
+            "row": "20",
+            "isLinked": true,
+            "unit": "px"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "20",
+            "right": "20",
+            "bottom": "20",
+            "left": "20",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "afe5e9f",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 10,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.2)"
+              },
+              "__globals__": {
+                "border_color": "globals/colors?id=6e6cdcb"
+              }
+            },
+            "elements": [
+              {
+                "id": "ba7b76b",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "https://thainexus.co.th/wp-content/uploads/2025/09/Thai-Nexus-Express-Flex-Parcel.png",
+                    "id": 35237,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                  },
+                  "image_size": "medium",
+                  "width": {
+                    "unit": "px",
+                    "size": 200,
+                    "sizes": []
+                  },
+                  "width_tablet": {
+                    "unit": "px",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "width_mobile": {
+                    "unit": "px",
+                    "size": "",
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              },
+              {
+                "id": "00159a1",
+                "elType": "widget",
+                "settings": {
+                  "width": {
+                    "unit": "%",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "align": "center",
+                  "text": "Divider",
+                  "weight": {
+                    "unit": "px",
+                    "size": 3,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "color": "globals/colors?id=secondary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "divider"
+              },
+              {
+                "id": "35c5519",
+                "elType": "widget",
+                "settings": {
+                  "title": "Thai Nexus Express Flex",
+                  "header_size": "h5",
+                  "align": "center",
+                  "__globals__": {
+                    "typography_typography": "globals/typography?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "33c8527",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Affordable and reliable shipping for less urgent parcels.</b></p><p><b>Suitable for general parcels and online stores.</b></p><p><b>Delivered to destination within 4-9 business days.</b></p><p><b>Same shipping quality as Prime, but takes a little longer.</b></p>",
+                  "align": "center",
+                  "_padding": {
+                    "unit": "px",
+                    "top": "20",
+                    "right": "20",
+                    "bottom": "20",
+                    "left": "20",
+                    "isLinked": true
+                  },
+                  "_padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "2a82802",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 10,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.2)"
+              },
+              "padding": {
+                "unit": "px",
+                "top": "20",
+                "right": "20",
+                "bottom": "20",
+                "left": "20",
+                "isLinked": true
+              },
+              "__globals__": {
+                "border_color": "globals/colors?id=6e6cdcb"
+              }
+            },
+            "elements": [
+              {
+                "id": "448754aa",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "https://thainexus.co.th/wp-content/uploads/2025/09/Thai-Nexus-Express-Prime-Parcel.png",
+                    "id": 35240,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                  },
+                  "image_size": "medium",
+                  "width": {
+                    "unit": "px",
+                    "size": 200,
+                    "sizes": []
+                  },
+                  "width_tablet": {
+                    "unit": "px",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "width_mobile": {
+                    "unit": "px",
+                    "size": "",
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              },
+              {
+                "id": "cc07608",
+                "elType": "widget",
+                "settings": {
+                  "width": {
+                    "unit": "%",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "align": "center",
+                  "text": "Divider",
+                  "weight": {
+                    "unit": "px",
+                    "size": 3,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "color": "globals/colors?id=secondary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "divider"
+              },
+              {
+                "id": "3358b57",
+                "elType": "widget",
+                "settings": {
+                  "title": "Thai Nexus Express Prime",
+                  "header_size": "h5",
+                  "align": "center",
+                  "__globals__": {
+                    "typography_typography": "globals/typography?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "454700c",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Fastest door-to-door delivery - for parcels that require speed as the number one priority.</b></p><p><b>Delivery to destination within 4-6 business days (depending on country and flight departure date).</b></p><p><b>Track your shipment all the way with support from our team 7 days a week.</b></p>",
+                  "align": "center",
+                  "_padding": {
+                    "unit": "px",
+                    "top": "20",
+                    "right": "20",
+                    "bottom": "20",
+                    "left": "20",
+                    "isLinked": true
+                  },
+                  "_padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "b2e7bc7",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 10,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.2)"
+              },
+              "padding": {
+                "unit": "px",
+                "top": "20",
+                "right": "20",
+                "bottom": "20",
+                "left": "20",
+                "isLinked": true
+              },
+              "__globals__": {
+                "border_color": "globals/colors?id=6e6cdcb"
+              }
+            },
+            "elements": [
+              {
+                "id": "63183d6f",
+                "elType": "widget",
+                "settings": {
+                  "image": {
+                    "url": "https://thainexus.co.th/wp-content/uploads/2025/09/Thai-Nexus-Express-Priority-Parcel.png",
+                    "id": 35241,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                  },
+                  "image_size": "medium",
+                  "width": {
+                    "unit": "px",
+                    "size": 200,
+                    "sizes": []
+                  },
+                  "width_tablet": {
+                    "unit": "px",
+                    "size": "",
+                    "sizes": []
+                  },
+                  "width_mobile": {
+                    "unit": "px",
+                    "size": "",
+                    "sizes": []
+                  }
+                },
+                "elements": [],
+                "widgetType": "image"
+              },
+              {
+                "id": "2c1eba6",
+                "elType": "widget",
+                "settings": {
+                  "width": {
+                    "unit": "%",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "align": "center",
+                  "text": "Divider",
+                  "weight": {
+                    "unit": "px",
+                    "size": 3,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "color": "globals/colors?id=secondary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "divider"
+              },
+              {
+                "id": "fc37a37",
+                "elType": "widget",
+                "settings": {
+                  "title": "Thai Nexus Express Priority (US &amp; Canada)",
+                  "header_size": "h5",
+                  "align": "center",
+                  "__globals__": {
+                    "typography_typography": "globals/typography?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "fec7aa0",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Special service for destinations in the United States and Canada.</b></p><p><b>Flights depart from Bangkok twice a week.</b></p><p><b>Delivered to recipients the next business day after the package arrives in the US - fast, reliable, and ideal for important items or urgent documents.</b></p>",
+                  "align": "center",
+                  "_padding": {
+                    "unit": "px",
+                    "top": "20",
+                    "right": "20",
+                    "bottom": "20",
+                    "left": "20",
+                    "isLinked": true
+                  },
+                  "_padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": true
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "32647ed",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "background_background": "classic",
+      "margin": {
+        "unit": "px",
+        "top": "5",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_color": "globals/colors?id=primary",
+        "border_color": ""
+      },
+      "background_color": "#272262",
+      "border_border": "none"
+    },
+    "elements": [
+      {
+        "id": "859265b",
+        "elType": "widget",
+        "settings": {
+          "title": "DDP vs. DAP - Explained Simply",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_weight": "600",
+          "__globals__": {
+            "title_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": [],
+        "widgetType": "heading"
+      },
+      {
+        "id": "e5b28aa",
+        "elType": "widget",
+        "settings": {
+          "editor": "<p><b>When shipping internationally, we have two main options to choose from: DDP and DAP.</b></p><p><b>We will always recommend the right option for you.</b></p>",
+          "align": "center",
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": [],
+        "widgetType": "text-editor"
+      },
+      {
+        "id": "6691560",
+        "elType": "container",
+        "settings": {
+          "container_type": "grid",
+          "presetTitle": "Grid",
+          "presetIcon": "eicon-container-grid",
+          "content_width": "full",
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "9a20d91"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "3481103"
+            }
+          ],
+          "width": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 1,
+            "sizes": []
+          }
+        },
+        "elements": [
+          {
+            "id": "d7673ca",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "182b509"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "3276ed5"
+                }
+              ],
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "padding_tablet": {
+                "unit": "px",
+                "top": "30",
+                "right": "30",
+                "bottom": "30",
+                "left": "30",
+                "isLinked": true
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "3fd7613",
+                "elType": "widget",
+                "settings": {
+                  "title": "DDP (Delivered Duty Paid)",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  },
+                  "align": "center"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "6e7b720",
+                "elType": "widget",
+                "settings": {
+                  "width": {
+                    "unit": "%",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "align": "left",
+                  "text": "Divider",
+                  "weight": {
+                    "unit": "px",
+                    "size": 3,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "color": "globals/colors?id=secondary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "divider"
+              },
+              {
+                "id": "3c07a4e",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>Thai Nexus Express pays all taxes and customs fees in advance.</b></p><p><b>The recipient does not have to pay anything additional when receiving the item.</b></p><p><b>Suitable for countries with strict tax systems such as:</b></p><p><b>\ud83c\uddfa\ud83c\uddf8 United States \u00b7 \ud83c\udde6\ud83c\uddfa Australia \u00b7 \ud83c\uddec\ud83c\udde7 United Kingdom \u00b7 \ud83c\uddee\ud83c\uddf3 India \u00b7 \ud83c\uddf2\ud83c\uddfe Malaysia \u00b7 \ud83c\uddf5\ud83c\udded Philippines \u00b7 \ud83c\uddf8\ud83c\uddec Singapore \u00b7 \ud83c\udded\ud83c\uddf0 Hong Kong \u00b7 \ud83c\uddf2\ud83c\uddf4 Macau \u00b7 \ud83c\uddef\ud83c\uddf5 Japan \u00b7 \ud83c\uddf0\ud83c\uddf7 South Korea \u00b7 \ud83c\uddf9\ud83c\uddfc Taiwan \u00b7 \ud83c\uddfb\ud83c\uddf3 Vietnam \u00b7 \ud83c\uddf2\ud83c\uddfb Maldives \u00b7 \ud83c\uddee\ud83c\uddf1 Israel</b></p><p><b>Advantages of DDP:</b></p><ul><li aria-level=\"1\"><b>No hidden costs</b></li></ul><ul><li aria-level=\"1\"><b>Pass customs faster</b></li></ul><ul><li aria-level=\"1\"><b>The receiver can get the items without paying any additional fees</b></li></ul><p>\u00a0</p><p><b>Most of our customers choose DDP because it is convenient, safe and there are no surprises about taxes when the goods arrive.</b></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "6559d0c",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              },
+              "hover_parallax": [
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 30
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 40
+                  },
+                  "_id": "c251b3d"
+                },
+                {
+                  "layer_position_vr": {
+                    "unit": "%",
+                    "size": 60
+                  },
+                  "layer_position_hr": {
+                    "unit": "%",
+                    "size": 20
+                  },
+                  "_id": "7b42431"
+                }
+              ],
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "padding_tablet": {
+                "unit": "px",
+                "top": "30",
+                "right": "30",
+                "bottom": "30",
+                "left": "30",
+                "isLinked": true
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "ff29a43",
+                "elType": "widget",
+                "settings": {
+                  "title": "DAP (Delivered At Place)",
+                  "header_size": "h3",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_laptop": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  },
+                  "align": "center"
+                },
+                "elements": [],
+                "widgetType": "heading"
+              },
+              {
+                "id": "25fa233",
+                "elType": "widget",
+                "settings": {
+                  "width": {
+                    "unit": "%",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "align": "left",
+                  "text": "Divider",
+                  "weight": {
+                    "unit": "px",
+                    "size": 3,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "color": "globals/colors?id=secondary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "divider"
+              },
+              {
+                "id": "c3a600a",
+                "elType": "widget",
+                "settings": {
+                  "editor": "<p><b>We ship to destination countries, but the recipient is responsible for paying taxes and customs fees (if any).</b></p><p><b>Advantages of DAP:</b></p><ul><li aria-level=\"1\"><b>The initial shipping cost is cheaper</b></li></ul><ul><li aria-level=\"1\"><b>Ideal for low-value parcels or personal gifts</b></li></ul><p>\u00a0</p><p><b>However, in some countries, the recipient may have to pay taxes or fees upon delivery.</b></p>",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Open Sans",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "__globals__": {
+                    "text_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": [],
+                "widgetType": "text-editor"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "162efce",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "0",
+        "left": "20",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "e60c128",
+        "elType": "widget",
+        "widgetType": "nested-accordion",
+        "settings": {
+          "items": [
+            {
+              "item_title": "How can I send a parcel from Thailand to another country?",
+              "_id": "1810c61"
+            },
+            {
+              "item_title": "What documents do I need for international shipping?",
+              "_id": "ee6d71c"
+            },
+            {
+              "item_title": "How long does it take for an international parcel to arrive?",
+              "_id": "7f658b1"
+            },
+            {
+              "_id": "2b07edf",
+              "item_title": "What\u2019s the difference between air freight and sea freight?"
+            },
+            {
+              "_id": "35995c0",
+              "item_title": "What is DDP and DAP in international shipping?"
+            },
+            {
+              "_id": "ca53da0",
+              "item_title": "Which countries support DDP shipping from Thailand?"
+            },
+            {
+              "_id": "5dd5722",
+              "item_title": "How can I avoid customs delays?"
+            },
+            {
+              "_id": "ba9bf3f",
+              "item_title": "What items can\u2019t be shipped internationally from Thailand?"
+            },
+            {
+              "_id": "f49583e",
+              "item_title": "What if the receiver refuses to pay import taxes?"
+            },
+            {
+              "_id": "f0d155e",
+              "item_title": "Can I send multiple parcels or heavy cargo?\""
+            },
+            {
+              "_id": "057396a",
+              "item_title": "What\u2019s the best way to make sure my parcel arrives safely?"
+            },
+            {
+              "_id": "053f885",
+              "item_title": "What\u2019s the best way to ensure my parcel arrives safely?"
+            }
+          ]
+        },
+        "elements": [
+          {
+            "id": "6509186",
+            "elType": "container",
+            "settings": {
+              "_title": "item #1",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "a2bc554",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column"
+                },
+                "elements": [
+                  {
+                    "id": "1f27198",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>You can ship internationally through logistics providers that handle pickup, packing, customs clearance, and delivery.</p><p><br />Thai Nexus Express offers all of these services in one place - from collection anywhere in Thailand to delivery at the destination - so you don\u2019t have to deal with multiple couriers or customs paperwork yourself.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "067a225",
+            "elType": "container",
+            "settings": {
+              "_title": "item #2",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "1aca95a",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column"
+                },
+                "elements": [
+                  {
+                    "id": "7b6747a",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>You\u2019ll need a customs declaration form, a packing list, and sometimes a commercial invoice for business shipments.</p><p><br />When you ship with Thai Nexus Express, our team prepares all customs documentation for you, ensuring your shipment meets international regulations and clears faster.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "162ec60",
+            "elType": "container",
+            "settings": {
+              "_title": "item #3",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "bf7b97f",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column"
+                },
+                "elements": [
+                  {
+                    "id": "02ed62c",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Delivery time depends on the destination and service type.</p><p>\u00a0</p><p>With Thai Nexus Express, delivery usually takes:</p><ul><li>Prime: 4\u20136 business days</li><li>Flex: 6\u20139 business days</li><li>Priority (U.S. &amp; Canada): Next business day after arrival\u00a0</li></ul><p>\u00a0</p><p>Cargo shipments by air or sea are also available on request.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "1814adb",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #4"
+            },
+            "elements": [
+              {
+                "id": "d01178c",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "710dc76",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<ul><li><strong>Air freight</strong> is faster and ideal for small parcels, documents, or urgent items.</li><li><strong>Sea freight</strong> is more economical for large or heavy shipments.<br />Thai Nexus Express provides both options - including door-to-door air and ocean freight - so you can choose what fits your timeline and budget.</li></ul>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "fbf74da",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #5"
+            },
+            "elements": [
+              {
+                "id": "4cd1b8a",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "b8b1415",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>These are Incoterms, which define who pays customs duties and taxes.</p><ul><li><strong>DDP (Delivered Duty Paid)</strong>: All duties and taxes are prepaid. The receiver pays nothing extra.</li><li><strong>DAP (Delivered At Place)</strong>: The receiver pays duties or import fees when the parcel arrives.</li></ul><p>\u00a0</p><p>Thai Nexus Express offers both DDP and DAP options and can recommend the best one for your destination to help you avoid customs delays or surprise charges.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "8653e36",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #6"
+            },
+            "elements": [
+              {
+                "id": "a01777b",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "663e01b",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Most major destinations support prepaid duties under DDP - including the U.S., U.K., Australia, India, Malaysia, Singapore, the Philippines, and Hong Kong.</p><p>\u00a0</p><p>Thai Nexus Express provides DDP service for these and many other destinations, making it easier for your receiver to get parcels without extra fees at delivery.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "1b72758",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #7"
+            },
+            "elements": [
+              {
+                "id": "a532c04",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "9500171",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Make sure your parcel is properly declared, accurately described, and securely packed.</p><p>\u00a0</p><p>With Thai Nexus Express, our experts check every shipment before export and prepare the correct paperwork to ensure it clears customs quickly and smoothly.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "bf4b9e3",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #8"
+            },
+            "elements": [
+              {
+                "id": "86952f5",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "6b4f13c",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Items commonly restricted include:</p><ul><li>Alcohol, tobacco, or e-cigarettes</li><li>Weapons, ammunition, or sharp objects</li><li>Live animals or perishable foods</li><li>Currency, coins, or illegal products</li></ul><p>\u00a0</p><p>Thai Nexus Express will always verify your shipment before pickup to ensure it complies with both Thai export laws and destination-country regulations.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "f2ad6f7",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #9"
+            },
+            "elements": [
+              {
+                "id": "6ad0654",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "be1817a",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>If you use DAP, and the receiver declines to pay customs duties, the parcel may be returned or held by customs.</p><p>\u00a0</p><p>With Thai Nexus Express DDP service, this problem doesn\u2019t occur - all taxes and duties are paid upfront, so the receiver gets the parcel without delay or extra cost.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "a09e1b4",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #10"
+            },
+            "elements": [
+              {
+                "id": "3808ecf",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "bd0c6c4",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Yes, you can. Thai Nexus Express provides cargo and consolidated shipping by air or sea for large shipments or multiple parcels.</p><p>\u00a0</p><p>We also offer customized solutions for businesses that ship regularly or in bulk.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "28053b1",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #11"
+            },
+            "elements": [
+              {
+                "id": "f744478",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "485ca1f",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Every shipment handled by Thai Nexus Express comes with a real-time tracking number. You can check your parcel status anytime on our website - from pickup to customs to final delivery.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          },
+          {
+            "id": "0194f65",
+            "elType": "container",
+            "settings": {
+              "_title": "Item #12"
+            },
+            "elements": [
+              {
+                "id": "3bb3d96",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "0683754",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>Use strong, export-grade packaging, and always label items clearly.</p><p>\u00a0</p><p>When you ship with Thai Nexus Express, we pack your items professionally, insure valuable goods, and provide live tracking - ensuring your shipment arrives safely and on time.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true,
+            "isLocked": true
+          }
+        ]
+      },
+      {
+        "id": "1459294",
+        "elType": "widget",
+        "settings": {
+          "html": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How can I send a parcel from Thailand to another country?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"You can ship internationally through logistics providers that handle pickup, packing, customs clearance, and delivery. Thai Nexus Express offers all of these services in one place\u2014from collection anywhere in Thailand to delivery at the destination\u2014so you don\u2019t have to deal with multiple couriers or customs paperwork yourself.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What documents do I need for international shipping?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"You\u2019ll need a customs declaration, a packing list, and sometimes a commercial invoice for business shipments. When you ship with Thai Nexus Express, our team prepares all customs documentation for you, ensuring your shipment meets international regulations and clears faster.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How long does it take for an international parcel to arrive?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Delivery time depends on the destination and service type. With Thai Nexus Express, delivery usually takes: Prime 4\u20136 business days; Flex 6\u20139 business days; Priority (U.S. & Canada) next business day after the flight arrives. Cargo shipments by air or sea are also available on request.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What\u2019s the difference between air freight and sea freight?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Air freight is faster and ideal for small parcels, documents, or urgent items. Sea freight is more economical for large or heavy shipments. Thai Nexus Express provides both options\u2014including door-to-door air and ocean freight\u2014so you can choose what fits your timeline and budget.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What is DDP and DAP in international shipping?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"These are Incoterms that define who pays customs duties and taxes. DDP (Delivered Duty Paid): all duties and taxes are prepaid; the receiver pays nothing extra. DAP (Delivered At Place): the receiver pays any import duties or taxes when the parcel arrives. Thai Nexus Express offers both DDP and DAP and can recommend the best option for your destination to avoid delays or surprise charges.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Which countries support DDP shipping from Thailand?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Most major destinations support prepaid duties under DDP, including the United States, United Kingdom, Australia, India, Malaysia, Singapore, the Philippines, and Hong Kong. Thai Nexus Express provides DDP service for these and many other destinations, allowing receivers to get parcels without extra fees at delivery.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How can I avoid customs delays?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Declare items accurately, use clear descriptions, and pack securely. With Thai Nexus Express, experts check every shipment before export and prepare the correct paperwork to help it clear customs quickly and smoothly.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What items can\u2019t be shipped internationally from Thailand?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Commonly restricted items include alcohol, tobacco, e-cigarettes, weapons or ammunition, live animals, perishable foods, currency, and illegal products. Thai Nexus Express verifies shipments before pickup to ensure compliance with Thai export laws and destination regulations.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What if the receiver refuses to pay import taxes?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"If you use DAP and the receiver declines to pay customs duties, the parcel may be returned or held by customs. With Thai Nexus Express DDP service, taxes and duties are paid upfront, so the receiver gets the parcel without delays or extra costs.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Can I send multiple parcels or heavy cargo?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. Thai Nexus Express provides cargo and consolidated shipping by air or sea for large, heavy, or multi-parcel shipments, including tailored solutions for businesses that ship regularly or in bulk.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How can I track my shipment?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Every shipment handled by Thai Nexus Express includes a real-time tracking number. You can check status updates online from pickup to customs to final delivery.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What\u2019s the best way to make sure my parcel arrives safely?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Use sturdy export-grade packaging, seal items properly, and insure valuable goods. When you ship with Thai Nexus Express, professional packing, live tracking, and dedicated support help ensure safe and on-time delivery.\"\n      }\n    }\n  ]\n}\n</script>\n"
+        },
+        "elements": [],
+        "widgetType": "html"
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "5799088",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "60",
+        "right": "10",
+        "bottom": "60",
+        "left": "10",
+        "isLinked": false
+      },
+      "hover_parallax": [
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 30
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 40
+          },
+          "_id": "4f694a0"
+        },
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 60
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 20
+          },
+          "_id": "6ed25ff"
+        }
+      ]
+    },
+    "elements": [
+      {
+        "id": "64b8f307",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          },
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "925121e"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "dd96733"
+            }
+          ]
+        },
+        "elements": [
+          {
+            "id": "2edc0648",
+            "elType": "widget",
+            "settings": {
+              "shortcode": "[grw id=3045]",
+              "custom_css": "selector .grw-header {\r\n    display: none !important;\r\n} \r\n\r\nselector .wp-google-img {\r\n    display: none !important;\r\n} \r\n\r\nselector .wp-google-reply.grw-scroll {\r\n    display: none !important;\r\n} \r\n\r\nselector .wp-google-feedback {\r\n    height: auto !important;\r\n}\r\n\r\nselector .grw-review-inner.grw-backgnd {\r\n    padding: 30px !important;\r\n}"
+            },
+            "elements": [],
+            "widgetType": "shortcode"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "278beed3",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "hide_tablet": "hidden-tablet",
+      "content_width": "full",
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": false
+      },
+      "hover_parallax": [
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 30
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 40
+          },
+          "_id": "457be2f"
+        },
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 60
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 20
+          },
+          "_id": "9f670e4"
+        }
+      ],
+      "padding_widescreen": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      }
+    },
+    "elements": [
+      {
+        "id": "7f69b106",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "c605cf9"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "fc19ea2"
+            }
+          ]
+        },
+        "elements": [
+          {
+            "id": "6b28fb4c",
+            "elType": "widget",
+            "settings": {
+              "title": "\u0e21\u0e32\u0e40\u0e08\u0e2d\u0e01\u0e31\u0e19\u0e17\u0e35\u0e48\u0e23\u0e49\u0e32\u0e19 \u2013 \u0e2a\u0e48\u0e07\u0e02\u0e2d\u0e07\u0e07\u0e48\u0e32\u0e22 \u0e41\u0e04\u0e48\u0e41\u0e27\u0e30\u0e21\u0e32",
+              "description": "\u0e41\u0e04\u0e48\u0e19\u0e33\u0e02\u0e2d\u0e07\u0e21\u0e32\u0e17\u0e35\u0e48\u0e23\u0e49\u0e32\u0e19\u0e40\u0e23\u0e32 \u0e41\u0e25\u0e49\u0e27\u0e1b\u0e25\u0e48\u0e2d\u0e22\u0e43\u0e2b\u0e49\u0e17\u0e35\u0e21\u0e40\u0e23\u0e32\u0e0a\u0e48\u0e27\u0e22\u0e14\u0e39\u0e41\u0e25\u0e17\u0e38\u0e01\u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19 \u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48\u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23 \u0e01\u0e32\u0e23\u0e41\u0e1e\u0e47\u0e01 \u0e44\u0e1b\u0e08\u0e19\u0e16\u0e36\u0e07\u0e2a\u0e48\u0e07\u0e2d\u0e2d\u0e01 \u0e40\u0e23\u0e32\u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e0a\u0e48\u0e27\u0e22\u0e17\u0e31\u0e49\u0e07\u0e17\u0e32\u0e07\u0e42\u0e17\u0e23\u0e28\u0e31\u0e1e\u0e17\u0e4c Line \u0e41\u0e25\u0e30\u0e2b\u0e19\u0e49\u0e32\u0e23\u0e49\u0e32\u0e19 \u0e21\u0e31\u0e48\u0e19\u0e43\u0e08 \u0e2a\u0e48\u0e07\u0e07\u0e48\u0e32\u0e22 \u0e44\u0e21\u0e48\u0e22\u0e38\u0e48\u0e07\u0e22\u0e32\u0e01!<br><br>\n\n<b><i class=\"fa fa-map-marker\"></i>&nbsp; \u0e40\u0e22\u0e35\u0e48\u0e22\u0e21\u0e40\u0e23\u0e32\u0e44\u0e14\u0e49\u0e17\u0e35\u0e48</b> <br>\n39/743 \u0e0b\u0e2d\u0e22\u0e2b\u0e31\u0e27\u0e2b\u0e34\u0e19 102 \u0e15.\u0e2b\u0e19\u0e2d\u0e07\u0e41\u0e01 \u0e2d.\u0e2b\u0e31\u0e27\u0e2b\u0e34\u0e19 \n<br><br>\n\n<b><i class=\"fa fa-phone\"></i>&nbsp; \u0e42\u0e17\u0e23 </b> <br>\n09-2327-7723, \n<br><br> \n\n<b><i class=\"fa fa-envelope\"></i>&nbsp; \u0e2d\u0e35\u0e40\u0e21\u0e25</b>  <br>\np1@thainexus.co.th, <br><br> \n\n<b><i class=\"fa fa-comment\"></i>&nbsp; \u0e2b\u0e23\u0e37\u0e2d\u0e41\u0e0a\u0e17</b><br> @thainexus \u0e17\u0e32\u0e07 LINE\n<br><br>",
+              "button": "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e23\u0e49\u0e32\u0e19",
+              "layout": "right",
+              "alignment": "left",
+              "padding": {
+                "unit": "px",
+                "top": "100",
+                "right": "60",
+                "bottom": "100",
+                "left": "60",
+                "isLinked": false
+              },
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Roboto Condensed",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "title_typography_font_weight": "600",
+              "content_bg_color": "#272262",
+              "title_color": "#FFFFFF",
+              "description_color": "#FFFFFF",
+              "button_text_color": "#FFFFFF",
+              "button_background_color": "#BF1E2E",
+              "button_border_width": {
+                "unit": "px",
+                "size": 0,
+                "sizes": []
+              },
+              "button_padding": {
+                "unit": "px",
+                "top": "15",
+                "right": "25",
+                "bottom": "15",
+                "left": "25",
+                "isLinked": false
+              },
+              "transformation": "",
+              "overlay_color_hover": "#02010100",
+              "_background_background": "classic",
+              "__globals__": {
+                "button_text_color": "globals/colors?id=6664088",
+                "button_background_color": "globals/colors?id=secondary",
+                "content_bg_color": "globals/colors?id=primary",
+                "title_color": "globals/colors?id=6664088",
+                "description_color": "globals/colors?id=6664088",
+                "_background_color": "",
+                "button_hover_background_color": "globals/colors?id=6664088",
+                "button_hover_text_color": "globals/colors?id=primary"
+              },
+              "layout_mobile": "below",
+              "bg_image": {
+                "url": "https://thainexus.co.th/wp-content/uploads/2025/05/IMG_3580-2-Edit-01.jpg",
+                "id": 3322,
+                "size": "",
+                "alt": "",
+                "source": "library"
+              },
+              "bg_image_size": "full",
+              "padding_mobile": {
+                "unit": "px",
+                "top": "100",
+                "right": "30",
+                "bottom": "100",
+                "left": "30",
+                "isLinked": false
+              },
+              "title_typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "description_typography_typography": "custom",
+              "description_typography_font_family": "Open Sans",
+              "description_typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "link": {
+                "url": "https://maps.app.goo.gl/EK1VYmPGPomjCp587",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              }
+            },
+            "elements": [],
+            "widgetType": "call-to-action"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "695100d8",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "content_width": "full",
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "hover_parallax": [
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 30
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 40
+          },
+          "_id": "00b7645"
+        },
+        {
+          "layer_position_vr": {
+            "unit": "%",
+            "size": 60
+          },
+          "layer_position_hr": {
+            "unit": "%",
+            "size": 20
+          },
+          "_id": "0853cf3"
+        }
+      ]
+    },
+    "elements": [
+      {
+        "id": "4d544a1d",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "hover_parallax": [
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 30
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 40
+              },
+              "_id": "ba3446c"
+            },
+            {
+              "layer_position_vr": {
+                "unit": "%",
+                "size": 60
+              },
+              "layer_position_hr": {
+                "unit": "%",
+                "size": 20
+              },
+              "_id": "91b3cd6"
+            }
+          ]
+        },
+        "elements": [
+          {
+            "id": "1a4ab7d",
+            "elType": "widget",
+            "settings": {
+              "html": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7789.2058621616925!2d99.95069500000001!3d12.542443!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30fdab798607501b%3A0x9f9d02b7cdc5bd07!2sThai%20Nexus%20Point!5e0!3m2!1sen!2sus!4v1745223714059!5m2!1sen!2sus\" width=\"auto\" height=\"500px\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>"
+            },
+            "elements": [],
+            "widgetType": "html"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

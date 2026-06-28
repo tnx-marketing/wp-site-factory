@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Booty Center | Premium Glute Training</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=ABeeZee&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#FF0080; --ink:#111827; --body:#4B5563; --muted:#9CA3AF;
+  --bg:#FFFFFF; --surface:#F8F9FA; --surface-alt:#FFFFFF; --border:#E5E7EB; --on-brand:#FFFFFF;
+  --r-sm:6px; --r-md:10px; --r-lg:16px; --r-pill:999px;
+  --sec-y:80px; --sec-x:24px; --container:1400px;
+  --f-head:"Roboto Condensed",system-ui,sans-serif;
+  --f-body:"Open Sans",system-ui,sans-serif;
+  --f-accent:"ABeeZee",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--f-body);font-size:18px;color:var(--body);background:var(--bg);line-height:1.6}
+h1,h2,h3,h4{font-family:var(--f-head);color:var(--ink);line-height:1.1;font-weight:700}
+h1{font-size:56px;text-transform:uppercase;letter-spacing:-0.5px}
+h2{font-size:40px;text-transform:uppercase;letter-spacing:-0.5px}
+h3{font-size:20px}
+a{text-decoration:none;color:inherit}
+.container{max-width:var(--container);margin:0 auto;padding:0 var(--sec-x)}
+.section{padding:var(--sec-y) 0}
+.eyebrow{font-family:var(--f-accent);color:var(--brand);text-transform:uppercase;letter-spacing:2px;font-size:14px;margin-bottom:16px;display:block}
+
+/* Buttons */
+.btn{display:inline-block;font-family:var(--f-head);font-weight:600;text-transform:uppercase;letter-spacing:1px;padding:16px 32px;border-radius:var(--r-pill);font-size:16px;cursor:pointer;border:2px solid transparent;transition:.15s;text-align:center}
+.btn-primary{background:var(--brand);color:var(--on-brand)}
+.btn-primary:hover{background:#d6006b}
+.btn-secondary{background:transparent;color:var(--ink);border-color:var(--border)}
+.btn-secondary:hover{border-color:var(--ink)}
+.btn-ghost{background:transparent;color:var(--brand)}
+.btn-ghost:hover{background:var(--surface)}
+
+/* Nav */
+[data-section="nav"]{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--border)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:var(--f-head);font-weight:700;font-size:24px;text-transform:uppercase;letter-spacing:1px;color:var(--ink)}
+.logo span{color:var(--brand)}
+.nav-links{display:flex;gap:36px;align-items:center}
+.nav-links a{font-family:var(--f-head);font-weight:500;text-transform:uppercase;letter-spacing:.5px;font-size:15px;color:var(--ink)}
+.nav-links a:hover{color:var(--brand)}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.menu-btn{display:none;background:none;border:none;font-size:26px;cursor:pointer}
+
+/* Hero */
+[data-section="hero"]{background:var(--surface)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.hero-text p{font-size:20px;margin:24px 0 32px;max-width:520px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.hero-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:40px}
+.hero-card h3{margin-bottom:24px;text-transform:uppercase}
+.contact-line{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border)}
+.contact-line:last-child{border-bottom:none}
+.contact-icon{width:44px;height:44px;background:var(--brand);color:var(--on-brand);border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.contact-line strong{display:block;color:var(--ink);font-family:var(--f-head);text-transform:uppercase;font-size:14px;letter-spacing:1px}
+
+/* Form section */
+.form-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.form-aside p{margin:20px 0}
+.aside-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:20px}
+.dot{width:8px;height:8px;background:var(--brand);border-radius:50%;margin-top:10px;flex-shrink:0}
+form{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:40px}
+.field{margin-bottom:22px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;font-family:var(--f-head);font-weight:600;text-transform:uppercase;letter-spacing:.5px;font-size:13px;color:var(--ink);margin-bottom:8px}
+input,select,textarea{width:100%;padding:14px 16px;border:1px solid var(--border);border-radius:var(--r-md);font-family:var(--f-body);font-size:16px;background:var(--bg);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand)}
+textarea{resize:vertical;min-height:130px}
+
+/* Stat row */
+[data-section="trust"]{background:var(--ink)}
+[data-section="trust"] .eyebrow{color:var(--brand)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center}
+.stat-num{font-family:var(--f-head);font-size:52px;font-weight:700;color:var(--on-brand)}
+.stat-lbl{color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-size:14px;margin-top:8px;font-family:var(--f-head)}
+
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:24px 0;font-family:var(--f-head);font-weight:600;font-size:20px;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:20px}
+.faq-q span{color:var(--brand);font-size:26px;line-height:1}
+.faq-a{padding:0 0 24px;max-width:760px;display:none}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-head{text-align:center;margin-bottom:48px}
+
+/* CTA band */
+[data-section="cta"]{background:var(--brand)}
+.cta-inner{text-align:center}
+.cta-inner h2{color:var(--on-brand)}
+.cta-inner p{color:var(--on-brand);font-size:20px;margin:20px auto 32px;max-width:560px;opacity:.92}
+.cta-inner .btn-primary{background:var(--ink)}
+.cta-inner .btn-primary:hover{background:#000}
+
+/* Footer */
+[data-section="footer"]{background:var(--ink);color:var(--muted);padding:64px 0 32px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.foot-grid h4{color:var(--on-brand);text-transform:uppercase;font-size:15px;letter-spacing:1px;margin-bottom:20px}
+.foot-grid a{display:block;color:var(--muted);margin-bottom:12px;font-size:15px}
+.foot-grid a:hover{color:var(--brand)}
+.foot-bottom{border-top:1px solid #1f2937;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:14px}
+.foot-logo{font-family:var(--f-head);font-weight:700;font-size:24px;text-transform:uppercase;color:var(--on-brand)}
+.foot-logo span{color:var(--brand)}
+
+@media(max-width:768px){
+  h1{font-size:38px}h2{font-size:30px}
+  .nav-links{display:none}
+  .menu-btn{display:block}
+  .hero-grid,.form-grid{grid-template-columns:1fr;gap:40px}
+  .stat-grid{grid-template-columns:1fr 1fr;gap:36px 16px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:32px}
+  .field-row{grid-template-columns:1fr}
+  .nav-cta .btn{display:none}
+}
+</style>
+</head>
+<body>
+
+<header data-section="nav" data-widget="nav-standard">
+  <div class="container nav-inner">
+    <a href="#" class="logo">Booty<span>Center</span></a>
+    <nav class="nav-links">
+      <a href="#">Programs</a>
+      <a href="#">Coaching</a>
+      <a href="#">Science</a>
+      <a href="#">Results</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#" class="btn btn-ghost">Login</a>
+      <a href="#" class="btn btn-primary">Start Now</a>
+    </div>
+    <button class="menu-btn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section data-section="hero" data-widget="section-hero-split" class="section">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">Get In Touch</span>
+      <h1>Let's Build Your Strongest Glutes Yet</h1>
+      <p>Questions about programming, coaching, or which plan fits your goals? Our team of certified glute specialists responds to every message within one business day.</p>
+      <div class="hero-actions">
+        <a href="#contact-form" class="btn btn-primary">Send a Message</a>
+        <a href="#" class="btn btn-secondary">Book a Free Call</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Reach Us Directly</h3>
+      <div class="contact-line">
+        <div class="contact-icon">✉</div>
+        <div><strong>Email</strong>hello@bootycenter.com</div>
+      </div>
+      <div class="contact-line">
+        <div class="contact-icon">☎</div>
+        <div><strong>Phone</strong>+1 (212) 555-0184</div>
+      </div>
+      <div class="contact-line">
+        <div class="contact-icon">⌖</div>
+        <div><strong>Studio</strong>118 Strength Ave, Suite 4<br>New York, NY 10013</div>
+      </div>
+      <div class="contact-line">
+        <div class="contact-icon">◷</div>
+        <div><strong>Hours</strong>Mon–Fri 7am–8pm · Sat 8am–2pm</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-section="contact-form" id="contact-form" class="section" data-widget="section-split-text-image">
+  <div class="container form-grid">
+    <div class="form-aside">
+      <span class="eyebrow">How We Can Help</span>
+      <h2>Tell Us About Your Goals</h2>
+      <p>The more we know about your training history and ambitions, the more precise our recommendation. Every reply comes from a real coach — never a chatbot.</p>
+      <div class="aside-item"><div class="dot"></div><div><strong style="color:var(--ink);font-family:var(--f-head)">Personalized programming</strong> matched to your experience level and equipment.</div></div>
+      <div class="aside-item"><div class="dot"></div><div><strong style="color:var(--ink);font-family:var(--f-head)">Form reviews</strong> from certified specialists with video feedback.</div></div>
+      <div class="aside-item"><div class="dot"></div><div><strong style="color:var(--ink);font-family:var(--f-head)">Nutrition guidance</strong> built around hypertrophy and recovery.</div></div>
+    </div>
+    <form>
+      <div class="field-row">
+        <div class="field">
+          <label for="fn">First Name</label>
+          <input id="fn" type="text" placeholder="Jordan">
+        </div>
+        <div class="field">
+          <label for="ln">Last Name</label>
+          <input id="ln" type="text" placeholder="Reyes">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="em">Email</label>
+          <input id="em" type="email" placeholder="you@email.com">
+        </div>
+        <div class="field">
+          <label for="ph">Phone (optional)</label>
+          <input id="ph" type="tel" placeholder="+1 (___) ___-____">
+        </div>
+      </div>
+      <div class="field">
+        <label for="goal">Primary Goal</label>
+        <select id="goal">
+          <option>Build glute size & strength</option>
+          <option>Recomp & toning</option>
+          <option>Return after injury</option>
+          <option>1:1 personalized coaching</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="msg">Your Message</label>
+        <textarea id="msg" placeholder="Tell us about your current training and what you'd like to achieve…"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<section data-section="trust" class="section" data-widget="section-stat-row">
+  <div class="container">
+    <div class="stat-grid">
+      <div><div class="stat-num">24K+</div><div class="stat-lbl">Members Trained</div></div>
+      <div><div class="stat-num">98%</div><div class="stat-lbl">Would Recommend</div></div>
+      <div><div class="stat-num">&lt;24h</div><div class="stat-lbl">Reply Time</div></div>
+      <div><div class="stat-num">12</div><div class="stat-lbl">Certified Coaches</div></div>
+    </div>
+  </div>
+</section>
+
+<section data-section="faq" class="section" data-widget="section-faq-accordion">
+  <div class="container">
+    <div class="faq-head">
+      <span class="eyebrow">Before You Reach Out</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-item open">
+      <button class="faq-q">How fast will I hear back? <span>+</span></button>
+      <div class="faq-a">Every message is answered by a real coach within one business day. Urgent coaching clients receive priority replies the same day during studio hours.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Do I need gym access to train with you? <span>+</span></button>
+      <div class="faq-a">No. We build programs for full gyms, home setups, and minimal-equipment routines. Just tell us what you have in the form above.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Can I book an in-person session? <span>+</span></button>
+      <div class="faq-a">Yes — our New York studio offers 1:1 and small-group glute training. Mention "in-studio" in your message and we'll share availability.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Is the consultation really free? <span>+</span></button>
+      <div class="faq-a">Absolutely. The first 20-minute strategy call carries no cost and no obligation. We use it to understand your goals and recommend the right path.</div>
+    </div>
+  </div>
+</section>
+
+<section data-section="cta" class="section" data-widget="section-cta-band">
+  <div class="container cta-inner">
+    <h2>Ready To Train With Intention?</h2>
+    <p>Skip the message and jump straight into a program built around the science of glute hypertrophy.</p>
+    <a href="#" class="btn btn-primary">Explore Programs</a>
+  </div>
+</section>
+
+<footer data-section="footer" data-widget="footer-minimal">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">Booty<span>Center</span></div>
+        <p style="margin-top:16px;max-width:300px">Science-backed, personalized glute training for women who want real, lasting strength.</p>
+      </div>
+      <div>
+        <h4>Programs</h4>
+        <a href="#">Beginner Foundations</a>
+        <a href="#">Hypertrophy 12-Week</a>
+        <a href="#">Home Equipment</a>
+        <a href="#">1:1 Coaching</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">Our Science</a>
+        <a href="#">Coaches</a>
+        <a href="#">Results</a>
+        <a href="#">Careers</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Contact</a>
+        <a href="#">FAQ</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2024 Booty Center. All rights reserved.</span>
+      <span>Made with intention in New York.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(b=>{
+  b.addEventListener('click',()=>b.parentElement.classList.toggle('open'));
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{
+  "updated": "2026-06-24",
+  "strategy": "Pillar hub + spoke guides. One primary URL per search intent. Link up to pillar, across related spokes, and to conversion pages.",
+  "pillars": [
+    {
+      "topic": "international_shipping",
+      "primary_keyword": "international shipping from Thailand",
+      "url": "/en/international-shipping/",
+      "post_id": 427
+    },
+    {
+      "topic": "mail_forwarding",
+      "primary_keyword": "mail forwarding from Thailand",
+      "url": "/en/thailand-mail-forwarding-service/",
+      "post_id": 30703
+    },
+    {
+      "topic": "mail_forwarding_hub",
+      "primary_keyword": "mail forwarding from Thailand by country",
+      "url": "/en/mail-forwarding-from-thailand/",
+      "post_id": 38936,
+      "status": "publish"
+    },
+    {
+      "topic": "mailbox_rental",
+      "primary_keyword": "mailbox rental Thailand",
+      "url": "/en/mailbox-pricing/",
+      "post_id": 269
+    },
+    {
+      "topic": "proxy_purchasing",
+      "primary_keyword": "proxy purchase Thailand",
+      "url": "https://app.thainexus.co.th/proxypurchase",
+      "notes": "App URL; landing page on main site should link here"
+    },
+    {
+      "topic": "fulfillment_3pl",
+      "primary_keyword": "fulfillment Thailand",
+      "url": "/en/",
+      "notes": "Home covers warehousing and fulfilment overview; procurement pillar is /en/procurement-services-thailand/"
+    },
+    {
+      "topic": "procurement_services",
+      "primary_keyword": "procurement services Thailand",
+      "url": "https://source.thainexus.co.th/",
+      "post_id": 39020,
+      "status": "publish",
+      "notes": "Thai Nexus Source B2B landing; WordPress page on thainexus.co.th until subdomain DNS points here"
+    },
+    {
+      "topic": "locations",
+      "primary_keyword": "Thai Nexus locations",
+      "url": "/en/locations/",
+      "post_id": 6173
+    }
+  ],
+  "spoke_guides": [
+    {
+      "topic": "mail_forwarding_usa",
+      "primary_keyword": "mail forwarding Thailand to USA",
+      "url": "/en/mail-forwarding-thailand-to-usa/",
+      "post_id": 38978,
+      "status": "publish",
+      "hub_parent": 38936,
+      "supplementary_post": "/en/how-to-buy-from-thailand-and-ship-to-the-usa/"
+    }
+  ],
+  "internal_link_minimums_per_page": {
+    "pillar_or_service_page": {
+      "to_pillar_in_cluster": 1,
+      "to_related_service": 2,
+      "to_locations": 1,
+      "to_conversion_cta": 1,
+      "to_calculator_or_tool": 1
+    },
+    "hub_page": {
+      "to_each_child_spoke": "all published children",
+      "to_parent_pillar": 1,
+      "to_locations": 1
+    },
+    "spoke_guide": {
+      "to_hub": 1,
+      "to_pillar": 1,
+      "to_locations": 1,
+      "to_related_spoke": 2
+    }
+  },
+  "conversion_pages": [
+    "/en/mailbox-pricing/",
+    "/en/thailand-mail-forwarding-service/",
+    "/en/international-shipping/",
+    "/en/shipping-calculator/",
+    "https://app.thainexus.co.th/"
+  ],
+  "authority_external_links": [
+    "https://www.upu.int/en/Universal-Postal-Union",
+    "https://www.customs.go.th/"
+  ],
+  "cannibalization_rules": [
+    "USA lane: hub links to /en/mail-forwarding-thailand-to-usa/ (page); post /en/how-to-buy-from-thailand-and-ship-to-the-usa/ remains as supplementary article",
+    "Broad mail forwarding: hub 38936 targets country choice; 30703 targets service signup",
+    "Do not create two pages with the same focus keyword"
+  ],
+  "schema_by_page_type": {
+    "service": ["Service", "Organization", "BreadcrumbList"],
+    "hub": ["WebPage", "ItemList", "BreadcrumbList", "Organization"],
+    "guide": ["Article", "BreadcrumbList", "FAQPage"],
+    "locations": ["LocalBusiness", "Organization", "BreadcrumbList"],
+    "faq_heavy": ["FAQPage"]
+  }
+}

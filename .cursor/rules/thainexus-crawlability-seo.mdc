@@ -1,0 +1,94 @@
+---
+description: Crawlability, structured data, and discoverability for Thai Nexus (thainexus.co.th only)
+alwaysApply: false
+---
+
+# Thai Nexus Crawlability and Discoverability
+
+Site config: `sites/thainexus/site.json`. Design rules: `thainexus-content-design.mdc`.
+
+Goal: every page built must be easy for **Googlebot**, **Rank Math**, and **browsing/AI agents** to parse, index, and cite. Read `sites/thainexus/topic-clusters.json` for pillar/spoke linking and schema types.
+
+## Before publish (non-negotiable)
+
+1. **Publish** the page. Drafts are not in the sitemap and should not be linked from live navigation.
+2. Set Rank Math: focus keyword, title (30-60 chars), meta description, canonical, `index, follow`.
+3. Assign **featured image** with keyword-rich alt text.
+4. Run Rank Math optimize via `/thainexus/v1/rankmath-optimize` after Elementor import, then **`scripts/seo_publish_gate.py`** before publish is final.
+5. Add the URL to **`/llms.txt`** on the live site when it is a pillar, hub, or major guide (update WordPress llms.txt; include EN URL, one-line summary, both Hua Hin + Bangkok where relevant).
+6. Submit URL in **Google Search Console** (and IndexNow if enabled in Rank Math).
+
+## Semantic HTML (crawler-first content)
+
+Elementor pages must render clean HTML in view-source:
+
+- **One H1** per page (hero title). Section titles use **H2**; card titles **H3**.
+- Never skip heading levels (no H1 then H4).
+- **No SEO text wall** - but every designed section still needs real sentences crawlers can read (not icon-only blocks).
+- FAQ answers must exist as **visible HTML text** inside the accordion, not schema-only.
+- Use `<a href="/en/...">` internal links with descriptive anchor text (not "click here").
+- Images: descriptive `alt` on every content image; first image alt should include focus keyword where natural.
+
+## Internal linking (topic clusters)
+
+Per `sites/thainexus/topic-clusters.json`:
+
+- **Hub** links to all child guides + parent service pillar + `/en/locations/`.
+- **Spoke guide** links up to hub + service pillar + 2 related spokes + locations.
+- **Service pillar** links to hub, calculator, pricing, and 2 related services.
+- Minimum **3 internal links** and **1 authoritative external link** per long-form page (UPU, Thai customs, etc.).
+
+Avoid keyword cannibalization - check existing URLs before creating a new page for the same intent.
+
+## Structured data (JSON-LD)
+
+Use Rank Math schema where possible (`/wp-json/rankmath/v1/updateSchemas`). Elementor FAQ widgets may embed FAQPage JSON-LD - **do not duplicate** the same FAQPage twice on one URL.
+
+| Page type | Schema |
+|-----------|--------|
+| Service (shipping, forwarding, mailbox) | Service + Organization + BreadcrumbList |
+| Hub / index | WebPage + ItemList (destination cards) + BreadcrumbList |
+| Country/lane guide | Article + FAQPage + BreadcrumbList |
+| Locations | LocalBusiness (x2 logistics branches) + Organization |
+| FAQ sections | FAQPage (questions must match visible accordion text exactly) |
+
+For logistics locations use data from `sites/thainexus/locations.json` (Hua Hin + Bangkok only; skip Residency unless visa/property page).
+
+## AI and browsing agents
+
+Site already serves **`/llms.txt`** - keep it updated with accurate URLs, both branches, and app.thainexus.co.th tools.
+
+Agent-friendly page patterns:
+
+- First paragraph states **who**, **what**, **where** (Thai Nexus, service, Hua Hin/Bangkok).
+- Use plain language entity names: "international shipping from Thailand", "mailbox rental", "proxy purchase", "parcel consolidation", "3PL fulfilment".
+- Avoid hiding key facts in tabs-only or image-only sections.
+- Polylang: ensure **EN + TH** pairs exist; hreflang is already on site - new pages need both languages when launched.
+
+## Technical checks (WordPress stack)
+
+- **Sitemap**: Rank Math `sitemap_index.xml` - confirm new page appears after publish.
+- **robots.txt**: allow crawling; do not block `/en/` paths.
+- **Canonical**: one canonical URL per page; no duplicate EN paths.
+- **NitroPack**: enabled on site - ensure critical text is in initial HTML (Elementor renders server-side; avoid JS-only content blocks).
+- **Wordfence**: whitelist Rank Math REST routes for automated SEO saves.
+
+## Depth and scoring
+
+- Long-form hubs and guides: target **2,500+ words** in designed sections (see `thainexus_estimate_rankmath_score` in `wordpress/fix-rest-auth.php`).
+- Keyword density ~0.3-2.5% for focus keyword; distribute across H2s, intro, cards, FAQ - not stuffed in one block.
+
+## Post-build checklist
+
+```
+[ ] Published (not draft)
+[ ] One H1, logical H2/H3 hierarchy
+[ ] 3+ internal links to pillars/tools/locations
+[ ] 1+ external authority link where relevant
+[ ] Featured image + alts
+[ ] Rank Math meta + schema
+[ ] FAQ visible text matches JSON-LD
+[ ] EN URL added to llms.txt if pillar/hub/guide
+[ ] GSC URL inspection submitted
+[ ] No cannibalization with existing ranking URL
+```

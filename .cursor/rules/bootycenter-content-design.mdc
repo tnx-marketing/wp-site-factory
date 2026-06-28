@@ -1,0 +1,169 @@
+---
+description: Booty Center WordPress and Elementor content and design standards (bootycenter.com only)
+alwaysApply: false
+---
+
+# Booty Center Content and Design Standards
+
+Apply when building or editing pages on **bootycenter.com** via **elementor-mcp-bootycenter**.
+
+Read `sites/bootycenter/site.json` and `sites/bootycenter/design-reference-pages.json` before every build.
+
+## Design quality bar
+
+Booty Center pages must feel intentional: confident typography, flat color bands, and high-contrast CTAs. If a section looks like a default Elementor block, redo it using the flat rules in `.cursor/skills/website-designer/SKILL.md`.
+
+**Beautiful design is mandatory. SEO text walls are forbidden.** Keywords belong inside designed sections (headings, coach cards, icon-lists, FAQ bands) - same approach as post **871** `/glute-expert-coaches/` (SEO score 100).
+
+## Punctuation
+
+- Never use en dashes or em dashes. Use a regular hyphen `-` only.
+- **Quotation punctuation:** do not put a comma or period inside closing quotes for a partial phrase.
+  - Wrong: `"word,"` or `"word."`
+  - Right: `"word",` or `"word".`
+
+## Copy and value
+
+- Lead with the woman's goal (stronger glutes, confidence, sustainable results).
+- Be specific: coaching credentials, personalization, program phases, nutrition support, online vs in-person.
+- Tone: expert, warm, direct. No bro-science, no emoji hype.
+- Entity names for agents: "glute expert", "personalized glute training", "fitness coaches", "Booty Center".
+
+## Icons and visuals
+
+- Never use emojis in page content, headings, or buttons.
+- For page visual design (layout, flat surfaces, contrast, spacing), follow `.cursor/skills/website-designer/SKILL.md`. **No gradients, glow, or glass effects.**
+- Use Font Awesome (`fas fa-*`) or existing Booty Center media from `wp-content/uploads/`.
+- Coach pages: social-icons widget after role subhead, primary divider color `globals/colors?id=primary`.
+- Photos: `.webp` preferred, `image_border_radius` 10px on portraits, descriptive `alt` on every image.
+
+## Elementor design system
+
+Live kit synced **2026-06-26** from `elementor-mcp-get-global-settings`. Summary: `sites/bootycenter/elementor-globals-summary.json`. Full dump: `sites/bootycenter/elementor-global-settings.json`. Refresh before major builds:
+
+```bash
+python3 scripts/fetch-elementor-globals.py --site bootycenter
+```
+
+**System colors** (Default Kit):
+
+| Token | Global ID | Hex |
+|-------|-----------|-----|
+| Primary (pink) | `globals/colors?id=primary` | #FF0080 |
+| Secondary (ink) | `globals/colors?id=secondary` | #111827 |
+| Body text | `globals/colors?id=text` | #555555 |
+| Accent | `globals/colors?id=accent` | #000000 |
+
+**Custom colors** (used on Home **6184** and exports - prefer these over hardcoded hex):
+
+| Title | Global ID | Hex | Use |
+|-------|-----------|-----|-----|
+| White | `globals/colors?id=4f59518` | #FFFFFF | Light text on **dark** bands only |
+| main black | `globals/colors?id=a44eedb` | #111827 | Ink titles on **light** bands |
+| text main | `globals/colors?id=5043161` | #4B5563 | Muted body copy |
+| gray | `globals/colors?id=3b17505` | #4B5563 | Muted body (same as text main) |
+| Pink | `globals/colors?id=348b518` | #FF0080 | Brand buttons and icon accents |
+| gray light | `globals/colors?id=7c496bd` | #E5E5E5 | Light borders and dividers |
+
+Hardcoded section surfaces (not in kit - from live page patterns):
+
+| Surface | Hex | Use |
+|---------|-----|-----|
+| Mint band | #F5FDEF | Coach bios, long-form content sections |
+| Card border | #E5E7EB | Benefit cards, pricing cards |
+| White card | #FFFFFF | Elevated content on tinted bands |
+
+Reuse via `__globals__` from exported sections; do not invent new hex when a global exists.
+
+**Contrast (mandatory):** `4f59518` is light text for **dark** bands only. `a44eedb` is ink titles on **light** bands only. Never put `4f59518` on mint, white, or `#FFBAA714` peach. All new pages must use `scripts/bootycenter_design_system.py`, which runs `validate_contrast()` before import.
+
+Kit container width: **1400px**.
+
+### Typography
+
+**Kit globals** (Elementor Site Settings):
+
+| Token | Global ID | Font | Size |
+|-------|-----------|------|------|
+| Primary | `globals/typography?id=primary` | Montserrat 700 | 50px / 60px lh |
+| Secondary | `globals/typography?id=secondary` | ABeeZee 300 | 48px, -1.2px tracking |
+| Text | `globals/typography?id=text` | Montserrat 400 | 18px |
+| Accent | `globals/typography?id=accent` | Montserrat 600 | 25px / 32px lh |
+
+**Page-level patterns** (from reference exports - override kit defaults per section):
+
+| Element | Font | Size |
+|---------|------|------|
+| H1 hero | Roboto Condensed | 60px / 48px mobile |
+| H2 section | Roboto Condensed | 48px |
+| Coach name | ABeeZee | 48px / 32px mobile |
+| Body | Open Sans | 20px |
+| Card titles / bullets | ABeeZee | per reference export |
+| FAQ accordion title | ABeeZee | **18px** via `title_typography_*` (never bare `typography_*` or theme H3 wins) |
+| FAQ accordion answer | Open Sans | **16px** via `content_typography_*` |
+
+Use `faq_accordion()` from `scripts/bootycenter/typography.py` for every Elementor accordion widget. Do not set only `typography_font_size` - Elementor ignores it on titles when `title_html_tag` is `h3`.
+
+Animations: `_animation: fadeInUp` on headings and key text blocks only. Do not stack conflicting motion on every widget.
+
+### Layout rhythm
+
+- Section padding: top 60-100px, bottom 50-100px on content bands; tighter on mobile (40-50px).
+- Coach bios: alternating `#F5FDEF` full-width bands, 50/50 image-text split, social icons + divider before body copy.
+- CTAs: primary button uses `globals/colors?id=primary` background; text links may use relative paths `/`, `/shop/`, `/articles/`.
+
+## Design research (required before every new page)
+
+1. Read `sites/bootycenter/design-reference-pages.json`.
+2. **Export the page you are changing** (and 1-2 references) with `elementor-mcp-export-page`. Inventory photos, bios, and media - never rebuild blind.
+3. Save exports under `sites/bootycenter/exports/`.
+4. Restyle with flat bands and typography; **keep all existing images and their URLs.**
+5. Skim Home (**6184**) for marketing sections; skim Coaches (**871**) for trust/long-form + SEO band pattern.
+
+### Redesign rule
+
+Flat redesign changes surfaces and type - **not** which assets exist. Coach pages keep hero + portraits. Testimonial bands keep client photography. Contact keeps support imagery. If the export has an image widget, the rebuild must too (with `id` + `url`).
+
+### Default reference pages by topic
+
+| Topic | Post IDs |
+|-------|----------|
+| Homepage / conversion | 6184 |
+| Coaches, trust, about | 871, 6184 |
+| New section experiments | 6362 |
+| Program landing | 6184, 871 |
+
+## Page building
+
+- Export -> deep-clone sections in Python or adapt in JSON -> `elementor-mcp-import-template` with `template_json` and `position: -1`.
+- Use `elementor-mcp-build-page` only when no suitable exported section exists.
+- After import, enable Elementor builder meta if the page opens in block editor.
+- Reuse `scripts/bootycenter_design_system.py` for tokens, contrast validation, and cloned Home sections.
+- **Claude design workflow:** edit page copy and section props in `sites/bootycenter/pages/*.json`, then deploy with the matching `scripts/optimize-bootycenter-*.py` script. Layout builders live in `scripts/bootycenter/pages/`.
+
+## SEO with Rank Math (required - target 90-100)
+
+Every publish must pass the same bar as **871**:
+
+1. Focus keyword in SEO title (30-60 chars), meta description, first 10% of content, H2, and URL slug where possible.
+2. **One H1** per page. Section titles H2; coach names H2; FAQ questions H3.
+3. **Featured image** with keyword-rich alt text.
+4. **2,500+ words** on long-form guides (or match proven scoring page length).
+5. **Internal links** use relative paths (`/`, `/shop/`, `/articles/`) for Rank Math relative-link checks; include at least one authoritative external link where relevant.
+6. FAQ answers as **visible HTML** in text-editor or accordion - not schema-only.
+7. Run `/thainexus/v1/rankmath-optimize/{post_id}` then `/thainexus/v1/recalculate-seo/{post_id}` after Elementor sync (wait a few seconds). Target **100**; never publish below **90** without explicit approval.
+
+Do not sacrifice layout quality for SEO - add designed bands instead of dumping paragraphs.
+
+## Post-build checklist
+
+```
+[ ] Exported 2+ reference pages from bootycenter.com
+[ ] Matches kit colors, fonts, mint bands, card borders
+[ ] One H1, logical H2/H3 hierarchy
+[ ] No emojis, no en/em dashes
+[ ] Featured image + image alts
+[ ] Relative internal links + 1 external authority link on long-form pages
+[ ] Rank Math score >= 90 (target 100)
+[ ] FAQ visible text matches any JSON-LD
+```

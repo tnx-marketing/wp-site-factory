@@ -1,0 +1,10 @@
+[
+  {
+    "from": "/coach-panel/",
+    "to": "/glute-expert-coaches/",
+    "type": "301",
+    "status": "live",
+    "plugin": "rank-math",
+    "note": "Rank Math Redirections rule in wp_rank_math_redirections. Redirection plugin removed."
+  }
+]

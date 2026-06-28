@@ -1,0 +1,1669 @@
+[
+  {
+    "id": "61421c9",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "border_border": "solid",
+      "__globals__": {
+        "background_color": "globals/colors?id=f386697",
+        "border_color": "globals/colors?id=6e6cdcb"
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 0,
+        "sizes": []
+      },
+      "_flex_align_self": "center",
+      "_flex_order": "start",
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "flex_justify_content": "center",
+      "flex_align_items": "center",
+      "boxed_width_widescreen": {
+        "unit": "px",
+        "size": 1600,
+        "sizes": []
+      },
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding_widescreen": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding_laptop": {
+        "unit": "px",
+        "top": "0",
+        "right": "10",
+        "bottom": "0",
+        "left": "10",
+        "isLinked": false
+      },
+      "border_width": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "1",
+        "left": "0",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "ad46a7f",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 15
+          },
+          "_flex_size": "none",
+          "_element_width": "initial",
+          "padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "width_laptop": {
+            "unit": "%",
+            "size": 15
+          },
+          "_element_width_laptop": "initial",
+          "flex_justify_content": "center",
+          "hide_tablet": "hidden-tablet",
+          "hide_mobile": "hidden-mobile",
+          "width_widescreen": {
+            "unit": "%",
+            "size": 15,
+            "sizes": []
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "flex_justify_content_laptop": "center",
+          "flex_gap": {
+            "column": "20",
+            "row": "20",
+            "isLinked": true,
+            "unit": "px",
+            "size": 20
+          },
+          "flex_justify_content_widescreen": "center",
+          "margin_widescreen": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "padding_laptop": {
+            "unit": "px",
+            "top": "20",
+            "right": "20",
+            "bottom": "20",
+            "left": "20",
+            "isLinked": true
+          },
+          "hide_mobile_extra": "hidden-mobile_extra"
+        },
+        "elements": [
+          {
+            "id": "043621e",
+            "elType": "widget",
+            "settings": {
+              "text": "App Login",
+              "link": {
+                "url": "https://app.thainexus.co.th/login",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "_flex_align_self": "flex-start",
+              "align_laptop": "left"
+            },
+            "elements": [],
+            "widgetType": "button"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "b9bf26e",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 70
+          },
+          "_flex_size": "none",
+          "_element_width": "initial",
+          "width_laptop": {
+            "unit": "%",
+            "size": 70
+          },
+          "_element_width_laptop": "initial",
+          "flex_justify_content": "center",
+          "flex_align_items": "center",
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "hide_tablet": "hidden-tablet",
+          "hide_mobile": "hidden-mobile",
+          "width_widescreen": {
+            "unit": "%",
+            "size": 70,
+            "sizes": []
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "flex_direction_laptop": "row",
+          "flex_justify_content_laptop": "center",
+          "flex_align_items_laptop": "center",
+          "flex_gap_widescreen": {
+            "column": "20",
+            "row": "20",
+            "isLinked": true,
+            "unit": "px",
+            "size": 20
+          },
+          "hide_mobile_extra": "hidden-mobile_extra"
+        },
+        "elements": [
+          {
+            "id": "456b404",
+            "elType": "widget",
+            "widgetType": "mega-menu",
+            "settings": {
+              "menu_name": "Menu mega",
+              "menu_items": [
+                {
+                  "item_title": "Mailbox Service",
+                  "_id": "ab1f2fb",
+                  "item_link": {
+                    "url": "/mailbox-pricing/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                {
+                  "item_title": "Forwarding Service",
+                  "_id": "05f511e",
+                  "item_link": {
+                    "url": "/thailand-mail-forwarding-service",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "item_dropdown_content": ""
+                },
+                {
+                  "item_title": "Visa Service",
+                  "_id": "5db4f01",
+                  "item_link": {
+                    "url": "https://visa.thainexus.co.th/visaservices",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                {
+                  "item_title": "Our Services",
+                  "item_dropdown_content": "yes",
+                  "_id": "38f23b5",
+                  "item_icon": {
+                    "value": "fas fa-angle-down",
+                    "library": "fa-solid"
+                  }
+                },
+                {
+                  "item_title": "Our Branches",
+                  "item_link": {
+                    "url": "/locations/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "item_dropdown_content": "",
+                  "_id": "1c3d1d0"
+                }
+              ],
+              "menu_item_icon": {
+                "value": "",
+                "library": ""
+              },
+              "menu_item_icon_active": {
+                "value": "",
+                "library": ""
+              },
+              "_element_width": "inherit",
+              "item_position_horizontal": "start",
+              "hide_tablet": "hidden-tablet",
+              "hide_mobile": "hidden-mobile",
+              "item_position_horizontal_widescreen": "start",
+              "item_position_horizontal_laptop": "start",
+              "__globals__": {
+                "menu_item_title_text_color_normal": "globals/colors?id=primary",
+                "menu_item_title_text_color_hover": "globals/colors?id=secondary",
+                "menu_item_title_text_color_active": "globals/colors?id=secondary",
+                "menu_item_title_typography_typography": "globals/typography?id=primary"
+              }
+            },
+            "elements": [
+              {
+                "id": "b391b48",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #1"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "f94c618",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #3"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "8da8f0f",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #2"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "c43332c",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #3",
+                  "flex_direction": "row",
+                  "flex_gap": {
+                    "unit": "px",
+                    "size": 0,
+                    "column": "0",
+                    "row": "0"
+                  },
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "1",
+                    "left": "0",
+                    "isLinked": false
+                  },
+                  "__globals__": {
+                    "border_color": "globals/colors?id=6e6cdcb"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "42e12e9",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "column",
+                      "content_width": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 20
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "e0fc5ec",
+                        "elType": "container",
+                        "settings": {
+                          "content_width": "full"
+                        },
+                        "elements": [
+                          {
+                            "id": "d8e982e",
+                            "elType": "widget",
+                            "settings": {
+                              "title": "Mailbox &amp; Shipping",
+                              "header_size": "h4",
+                              "__globals__": {
+                                "typography_typography": ""
+                              },
+                              "typography_typography": "custom",
+                              "typography_font_family": "Roboto Condensed",
+                              "typography_font_weight": "600"
+                            },
+                            "elements": [],
+                            "widgetType": "heading"
+                          },
+                          {
+                            "id": "a3fddbe",
+                            "elType": "widget",
+                            "settings": {
+                              "icon_list": [
+                                {
+                                  "text": "Mailbox Rental",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "f327279",
+                                  "link": {
+                                    "url": "/mailbox-pricing/",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                  }
+                                },
+                                {
+                                  "text": "Parcel Forwarding",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "2de89bf",
+                                  "link": {
+                                    "url": "/thailand-mail-forwarding-service/",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                  }
+                                },
+                                {
+                                  "text": "Domestic Shipping",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "efd434f"
+                                },
+                                {
+                                  "_id": "3037513",
+                                  "text": "International Shipping",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "link": {
+                                    "url": "/international-shipping/",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                  },
+                                  "__dynamic__": []
+                                },
+                                {
+                                  "text": "Packing Services",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "1d73bc7"
+                                },
+                                {
+                                  "_id": "bd7c0dd",
+                                  "text": "Packaging Supplies",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  }
+                                }
+                              ],
+                              "__globals__": {
+                                "text_color": "globals/colors?id=primary",
+                                "icon_typography_typography": "globals/typography?id=secondary",
+                                "icon_color": "globals/colors?id=primary",
+                                "icon_color_hover": "globals/colors?id=secondary",
+                                "text_color_hover": "globals/colors?id=secondary"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "icon-list"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "bdcf06d",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "column",
+                      "content_width": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 20
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "47e920f",
+                        "elType": "container",
+                        "settings": {
+                          "content_width": "full"
+                        },
+                        "elements": [
+                          {
+                            "id": "b85f460",
+                            "elType": "widget",
+                            "settings": {
+                              "title": "Copy &amp; Print",
+                              "header_size": "h4",
+                              "typography_typography": "custom",
+                              "typography_font_family": "Roboto Condensed",
+                              "typography_font_weight": "600",
+                              "__globals__": {
+                                "typography_typography": ""
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "heading"
+                          },
+                          {
+                            "id": "156f9dd",
+                            "elType": "widget",
+                            "settings": {
+                              "icon_list": [
+                                {
+                                  "text": "Copy Services",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "f327279"
+                                },
+                                {
+                                  "text": "Print Services",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "2de89bf"
+                                },
+                                {
+                                  "text": "Document Scanning ",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "1d73bc7"
+                                },
+                                {
+                                  "_id": "87abc7e",
+                                  "text": "Document Laminating",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  }
+                                }
+                              ]
+                            },
+                            "elements": [],
+                            "widgetType": "icon-list"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "951f40d",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "column",
+                      "content_width": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 20
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "cc8df44",
+                        "elType": "container",
+                        "settings": {
+                          "content_width": "full"
+                        },
+                        "elements": [
+                          {
+                            "id": "dee3e73",
+                            "elType": "widget",
+                            "settings": {
+                              "title": "Visa Services",
+                              "header_size": "h4",
+                              "__globals__": {
+                                "typography_typography": "globals/typography?id=primary"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "heading"
+                          },
+                          {
+                            "id": "eda14bf",
+                            "elType": "widget",
+                            "settings": {
+                              "icon_list": [
+                                {
+                                  "text": "Visa Services",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "f327279",
+                                  "link": {
+                                    "url": "/expert-visa-services-in-thailand",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                  }
+                                },
+                                {
+                                  "text": "Retirement Visa",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "2de89bf",
+                                  "link": {
+                                    "url": "/retire-in-hua-hin",
+                                    "is_external": "",
+                                    "nofollow": "",
+                                    "custom_attributes": ""
+                                  }
+                                },
+                                {
+                                  "text": "Education Visa",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "1d73bc7"
+                                },
+                                {
+                                  "text": "Marriage Visa",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "efd434f"
+                                },
+                                {
+                                  "text": "Business Visa",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "f2410e0"
+                                },
+                                {
+                                  "_id": "289a0d8",
+                                  "text": "Work Permit",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  }
+                                }
+                              ]
+                            },
+                            "elements": [],
+                            "widgetType": "icon-list"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "58116ce",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "column",
+                      "content_width": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 20
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "e175fab",
+                        "elType": "widget",
+                        "settings": {
+                          "image": {
+                            "url": "https://thainexus.co.th/wp-content/uploads/2025/05/Thainexus-benner.jpg",
+                            "id": 5868,
+                            "size": "",
+                            "alt": "Thainexus banner",
+                            "source": "library"
+                          }
+                        },
+                        "elements": [],
+                        "widgetType": "image"
+                      },
+                      {
+                        "id": "90b118f",
+                        "elType": "widget",
+                        "settings": {
+                          "editor": "<p>Visit our online store for<br />office, stationery, and packaging supplies.</p>"
+                        },
+                        "elements": [],
+                        "widgetType": "text-editor"
+                      },
+                      {
+                        "id": "b2aaec3",
+                        "elType": "widget",
+                        "settings": {
+                          "text": "ONLINE STORE",
+                          "align": "justify",
+                          "_element_width": "inherit",
+                          "_flex_align_self": "stretch",
+                          "link": {
+                            "url": "/store",
+                            "is_external": "",
+                            "nofollow": "",
+                            "custom_attributes": ""
+                          }
+                        },
+                        "elements": [],
+                        "widgetType": "button"
+                      }
+                    ],
+                    "isInner": true
+                  },
+                  {
+                    "id": "eb07132",
+                    "elType": "container",
+                    "settings": {
+                      "flex_direction": "column",
+                      "content_width": "full",
+                      "width": {
+                        "unit": "%",
+                        "size": 20
+                      }
+                    },
+                    "elements": [
+                      {
+                        "id": "420a048",
+                        "elType": "container",
+                        "settings": {
+                          "content_width": "full"
+                        },
+                        "elements": [
+                          {
+                            "id": "bc169cd",
+                            "elType": "widget",
+                            "settings": {
+                              "title": "Business",
+                              "header_size": "h4",
+                              "__globals__": {
+                                "typography_typography": "globals/typography?id=primary"
+                              }
+                            },
+                            "elements": [],
+                            "widgetType": "heading"
+                          },
+                          {
+                            "id": "5d8bb94",
+                            "elType": "widget",
+                            "settings": {
+                              "icon_list": [
+                                {
+                                  "text": "Business Address",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "f327279"
+                                },
+                                {
+                                  "_id": "3bf0b9e",
+                                  "text": "Business Registration",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  }
+                                },
+                                {
+                                  "text": "Online Marketing",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "2de89bf"
+                                },
+                                {
+                                  "text": "Brand Design",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "1d73bc7"
+                                },
+                                {
+                                  "text": "Website Design",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "efd434f"
+                                },
+                                {
+                                  "text": "Google Ranking",
+                                  "selected_icon": {
+                                    "value": "fas fa-chevron-right",
+                                    "library": "fa-solid"
+                                  },
+                                  "_id": "1235683"
+                                }
+                              ]
+                            },
+                            "elements": [],
+                            "widgetType": "icon-list"
+                          }
+                        ],
+                        "isInner": true
+                      }
+                    ],
+                    "isInner": true
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "19d23f8",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #3"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              }
+            ]
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "dbfa3d9",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 15
+          },
+          "_flex_size": "none",
+          "_element_width": "initial",
+          "width_laptop": {
+            "unit": "%",
+            "size": 17
+          },
+          "_element_width_laptop": "initial",
+          "flex_justify_content": "flex-end",
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "_flex_align_self": "center",
+          "hide_tablet": "hidden-tablet",
+          "hide_mobile": "hidden-mobile",
+          "width_widescreen": {
+            "unit": "%",
+            "size": 15,
+            "sizes": []
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "flex_direction_laptop": "row",
+          "flex_justify_content_laptop": "center",
+          "flex_gap": {
+            "column": "20",
+            "row": "20",
+            "isLinked": true,
+            "unit": "px",
+            "size": 20
+          },
+          "flex_justify_content_widescreen": "flex-end",
+          "hide_mobile_extra": "hidden-mobile_extra"
+        },
+        "elements": [
+          {
+            "id": "ed4dc69",
+            "elType": "widget",
+            "settings": {
+              "search_input_placeholder_text": "Search...",
+              "autocomplete": "yes",
+              "submit_trigger": "key_enter",
+              "submit_button_text": "Search",
+              "nothing_found_message_text": "It seems we can\u2019t find what you\u2019re looking for.",
+              "pagination_prev_label": "Previous",
+              "pagination_next_label": "Next",
+              "_margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "_padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "_flex_align_self": "center",
+              "search_field_typography_typography": "custom",
+              "search_field_typography_font_size_laptop": {
+                "unit": "px",
+                "size": 14,
+                "sizes": []
+              },
+              "search_field_border_radius": {
+                "unit": "px",
+                "top": "5",
+                "right": "5",
+                "bottom": "5",
+                "left": "5",
+                "isLinked": true
+              },
+              "search_field_border_radius_laptop": {
+                "unit": "px",
+                "top": "5",
+                "right": "5",
+                "bottom": "5",
+                "left": "5",
+                "isLinked": true
+              }
+            },
+            "elements": [],
+            "widgetType": "search"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "51ee93e",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "border_border": "solid",
+      "__globals__": {
+        "background_color": "",
+        "border_color": "globals/colors?id=6e6cdcb"
+      },
+      "min_height": {
+        "unit": "px",
+        "size": 0,
+        "sizes": []
+      },
+      "_flex_align_self": "flex-start",
+      "_flex_order": "start",
+      "padding": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "flex_justify_content": "center",
+      "background_color": "#FFFFFF",
+      "hide_tablet": "hidden-tablet",
+      "hide_mobile": "hidden-mobile",
+      "width": {
+        "unit": "%",
+        "size": 100,
+        "sizes": []
+      },
+      "width_widescreen": {
+        "unit": "%",
+        "size": 100,
+        "sizes": []
+      },
+      "boxed_width_widescreen": {
+        "unit": "px",
+        "size": 1600,
+        "sizes": []
+      },
+      "border_width": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "1",
+        "left": "0",
+        "isLinked": false
+      },
+      "margin": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "margin_laptop": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding_laptop": {
+        "unit": "px",
+        "top": "10",
+        "right": "10",
+        "bottom": "10",
+        "left": "10",
+        "isLinked": true
+      },
+      "e_display_conditions": [
+        "[[{\"condition\":\"login_status\",\"comparator\":\"is\",\"status\":\"logged_out\"}]]"
+      ],
+      "boxed_width": {
+        "unit": "px",
+        "size": 1400,
+        "sizes": []
+      },
+      "hide_mobile_extra": "hidden-mobile_extra"
+    },
+    "elements": [
+      {
+        "id": "a7bcd33",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 50
+          },
+          "_flex_size": "none",
+          "_element_width": "initial",
+          "padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "width_laptop": {
+            "unit": "%",
+            "size": ""
+          },
+          "flex_justify_content": "flex-start",
+          "_element_width_laptop": "initial",
+          "width_widescreen": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "flex_justify_content_laptop": "flex-start",
+          "flex_align_items": "center",
+          "flex_align_items_laptop": "center",
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "padding_widescreen": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "3533035",
+            "elType": "widget",
+            "settings": {
+              "__dynamic__": {
+                "image": "[elementor-tag id=\"\" name=\"site-logo\" settings=\"%7B%7D\"]"
+              },
+              "align": "left",
+              "space": {
+                "unit": "px",
+                "size": 140,
+                "sizes": []
+              },
+              "space_tablet": {
+                "unit": "px",
+                "size": "",
+                "sizes": []
+              },
+              "space_mobile": {
+                "unit": "px",
+                "size": "",
+                "sizes": []
+              },
+              "_padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "_margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [],
+            "widgetType": "theme-site-logo"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "833beab",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "row",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 50
+          },
+          "_flex_size": "none",
+          "_element_width": "initial",
+          "width_laptop": {
+            "unit": "%",
+            "size": ""
+          },
+          "flex_justify_content": "flex-end",
+          "_element_width_laptop": "initial",
+          "width_widescreen": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          },
+          "flex_justify_content_laptop": "flex-end",
+          "flex_align_items": "center",
+          "flex_align_items_laptop": "center",
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          },
+          "padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          },
+          "padding_widescreen": {
+            "unit": "px",
+            "top": "10",
+            "right": "10",
+            "bottom": "10",
+            "left": "10",
+            "isLinked": true
+          }
+        },
+        "elements": [
+          {
+            "id": "e353e47",
+            "elType": "widget",
+            "settings": {
+              "menu_name": "Menu",
+              "menu": "language-switcher-menu",
+              "align_items": "center",
+              "pointer": "none",
+              "dropdown": "none",
+              "toggle": "",
+              "_margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              },
+              "_padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [],
+            "widgetType": "nav-menu"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "e72b384",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "column",
+      "border_border": "solid",
+      "border_width_tablet": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "1",
+        "left": "0",
+        "isLinked": false
+      },
+      "margin_mobile": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "20",
+        "right": "20",
+        "bottom": "20",
+        "left": "20",
+        "isLinked": true
+      },
+      "hide_widescreen": "hidden-widescreen",
+      "hide_desktop": "hidden-desktop",
+      "hide_laptop": "hidden-laptop",
+      "__globals__": {
+        "border_color": "globals/colors?id=6e6cdcb"
+      },
+      "hide_tablet_extra": "hidden-tablet_extra"
+    },
+    "elements": [
+      {
+        "id": "e230dbf",
+        "elType": "widget",
+        "settings": {
+          "image": {
+            "url": "https://thainexus.co.th/wp-content/uploads/2025/03/Thai-Nexus-Main-Logo.png",
+            "id": 15,
+            "size": "",
+            "alt": "Thai Nexus Shipping Point",
+            "source": "library"
+          },
+          "link_to": "custom",
+          "link": {
+            "url": "https://thainexus.co.th/",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+          },
+          "align": "left",
+          "width": {
+            "unit": "%",
+            "size": 75,
+            "sizes": []
+          },
+          "align_tablet": "center",
+          "width_mobile": {
+            "unit": "%",
+            "size": 40,
+            "sizes": []
+          },
+          "space_tablet": {
+            "unit": "px",
+            "size": 260,
+            "sizes": []
+          },
+          "space_mobile": {
+            "unit": "px",
+            "size": 260,
+            "sizes": []
+          },
+          "_padding_tablet": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "_padding_mobile": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "_margin_tablet": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": true
+          }
+        },
+        "elements": [],
+        "widgetType": "image"
+      },
+      {
+        "id": "162009b",
+        "elType": "widget",
+        "settings": {
+          "text": "App Login",
+          "link": {
+            "url": "https://app.thainexus.co.th/login",
+            "is_external": "",
+            "nofollow": "",
+            "custom_attributes": ""
+          },
+          "_flex_align_self": "flex-start",
+          "align_laptop": "left",
+          "e_display_conditions": [
+            "[[{\"condition\":\"login_status\",\"comparator\":\"is\",\"status\":\"logged_out\"}]]"
+          ],
+          "_flex_align_self_mobile": "center"
+        },
+        "elements": [],
+        "widgetType": "button"
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "69713bb",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "flex_direction_mobile": "row",
+      "border_border": "solid",
+      "border_width_tablet": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "1",
+        "left": "0",
+        "isLinked": false
+      },
+      "margin_tablet": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "padding_tablet": {
+        "unit": "px",
+        "top": "0",
+        "right": "0",
+        "bottom": "0",
+        "left": "0",
+        "isLinked": true
+      },
+      "hide_widescreen": "hidden-widescreen",
+      "hide_desktop": "hidden-desktop",
+      "hide_laptop": "hidden-laptop",
+      "__globals__": {
+        "border_color": "globals/colors?id=6e6cdcb",
+        "background_color": ""
+      },
+      "hide_tablet_extra": "hidden-tablet_extra"
+    },
+    "elements": [
+      {
+        "id": "76e7105",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "50"
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": 50,
+            "sizes": []
+          },
+          "flex_direction_tablet": "column",
+          "flex_justify_content_tablet": "center"
+        },
+        "elements": [
+          {
+            "id": "2776fa1",
+            "elType": "widget",
+            "widgetType": "mega-menu",
+            "settings": {
+              "menu_name": "Menu mega",
+              "menu_items": [
+                {
+                  "item_title": "\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e43\u0e2b\u0e49\u0e40\u0e0a\u0e48\u0e32\u0e15\u0e39\u0e49\u0e08\u0e14\u0e2b\u0e21\u0e32\u0e22",
+                  "_id": "ab1f2fb",
+                  "item_link": {
+                    "url": "/mailbox-pricing/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                {
+                  "item_title": "\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e2a\u0e48\u0e07\u0e15\u0e48\u0e2d\u0e44\u0e1b\u0e23\u0e29\u0e13\u0e35\u0e22\u0e4c\u0e41\u0e25\u0e30\u0e1e\u0e31\u0e2a\u0e14\u0e38",
+                  "_id": "05f511e",
+                  "item_link": {
+                    "url": "/thailand-mail-forwarding-service",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                {
+                  "item_title": "\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e14\u0e49\u0e32\u0e19\u0e27\u0e35\u0e0b\u0e48\u0e32",
+                  "_id": "5db4f01",
+                  "item_link": {
+                    "url": "https://visa.thainexus.co.th/visaservices",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                },
+                {
+                  "item_title": "\u0e2a\u0e32\u0e02\u0e32\u0e02\u0e2d\u0e07\u0e40\u0e23\u0e32",
+                  "item_link": {
+                    "url": "/locations/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "item_dropdown_content": "",
+                  "_id": "1c3d1d0"
+                },
+                {
+                  "_id": "702f827",
+                  "item_title": "\u0e40\u0e02\u0e49\u0e32\u0e2a\u0e39\u0e48\u0e23\u0e30\u0e1a\u0e1a",
+                  "item_link": {
+                    "url": "https://app.thainexus.co.th/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  }
+                }
+              ],
+              "menu_item_icon": {
+                "value": "",
+                "library": ""
+              },
+              "menu_item_icon_active": {
+                "value": "",
+                "library": ""
+              },
+              "_element_width": "inherit",
+              "item_position_horizontal": "center",
+              "content_width": "fit_to_content",
+              "content_horizontal_position": "left",
+              "item_position_horizontal_mobile": "start",
+              "style_menu_toggle_icon_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "hide_widescreen": "hidden-widescreen",
+              "hide_desktop": "hidden-desktop",
+              "hide_laptop": "hidden-laptop",
+              "menu_toggle_icon_background_color_normal_background": "classic",
+              "menu_toggle_icon_background_color_normal_color": "#FFFFFF",
+              "menu_toggle_icon_background_color_hover_background": "classic",
+              "menu_toggle_icon_background_color_hover_color": "#FFFFFF",
+              "menu_toggle_icon_background_color_active_background": "classic",
+              "__globals__": {
+                "menu_toggle_icon_background_color_normal_color": "globals/colors?id=6664088",
+                "menu_toggle_icon_background_color_hover_color": "",
+                "menu_toggle_icon_background_color_active_color": "globals/colors?id=6664088",
+                "menu_item_title_typography_typography": "globals/typography?id=primary",
+                "menu_item_title_text_color_normal": "globals/colors?id=primary",
+                "menu_item_title_text_color_hover": "globals/colors?id=secondary",
+                "menu_item_title_text_color_active": "globals/colors?id=secondary",
+                "menu_toggle_icon_color_normal": "globals/colors?id=primary"
+              },
+              "menu_toggle_icon_hover_animation": "rotate"
+            },
+            "elements": [
+              {
+                "id": "a4a224a",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #1"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "dd74939",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #3"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "b56fea6",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #2"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "1aafe55",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #3"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "b894b31",
+                "elType": "container",
+                "settings": {
+                  "_title": "Item #6"
+                },
+                "elements": [],
+                "isInner": true,
+                "isLocked": true
+              }
+            ]
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "a546697",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "50"
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": 50,
+            "sizes": []
+          },
+          "flex_justify_content_tablet": "center"
+        },
+        "elements": [
+          {
+            "id": "cfd1064",
+            "elType": "widget",
+            "settings": {
+              "menu_name": "Menu",
+              "menu": "language-switcher-menu",
+              "dropdown": "none",
+              "hide_widescreen": "hidden-widescreen",
+              "hide_desktop": "hidden-desktop",
+              "hide_laptop": "hidden-laptop",
+              "align_items": "center"
+            },
+            "elements": [],
+            "widgetType": "nav-menu"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "site_assignments": {
+    "bootycenter": "bootycenter-premium-flat",
+    "thainexus": "thainexus-logistics-pro"
+  },
+  "agent": {
+    "model": "claude-opus-4-8",
+    "model_label": "Claude Opus 4.8",
+    "fallback": "compose"
+  }
+}

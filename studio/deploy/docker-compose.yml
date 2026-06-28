@@ -1,0 +1,30 @@
+services:
+  studio:
+    build:
+      context: ../..
+      dockerfile: studio/deploy/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - ../../.env
+    environment:
+      STUDIO_HOST: 0.0.0.0
+      STUDIO_PORT: 8765
+      STUDIO_PUBLIC_URL: https://studio.notifao.com
+      STUDIO_HOSTNAME: studio.notifao.com
+      STUDIO_REQUIRE_APPROVAL: "1"
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - ../../studio/templates:/app/studio/templates
+      - ../../studio/design-styles:/app/studio/design-styles
+      - ../../studio/site-dna:/app/studio/site-dna
+      - ../../sites:/app/sites
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      - studio

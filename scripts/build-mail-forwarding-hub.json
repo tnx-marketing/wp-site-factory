@@ -1,0 +1,1693 @@
+{
+  "title": "Mail Forwarding from Thailand by Destination",
+  "status": "draft",
+  "post_type": "page",
+  "structure": [
+    {
+      "type": "container",
+      "settings": {
+        "flex_direction": "column",
+        "background_background": "classic",
+        "__globals__": {
+          "background_color": "globals/colors?id=secondary"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "14",
+          "right": "24",
+          "bottom": "14",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "children": [
+        {
+          "type": "widget",
+          "widget_type": "heading",
+          "settings": {
+            "title": "Destination Mail Forwarding Guides - Updated for 2026",
+            "header_size": "h4",
+            "align": "center",
+            "__globals__": {
+              "title_color": "globals/colors?id=6664088"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "48",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "children": [
+        {
+          "type": "widget",
+          "widget_type": "button",
+          "settings": {
+            "text": "Mailbox and Mail Forwarding",
+            "align": "center",
+            "__globals__": {
+              "button_background_hover_color": "",
+              "background_color": "",
+              "button_text_color": "globals/colors?id=secondary"
+            },
+            "selected_icon": "fas fa-envelope"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "heading",
+          "settings": {
+            "title": "Mail Forwarding from Thailand to <b>Your Country</b>",
+            "header_size": "h1",
+            "align": "start"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "text-editor",
+          "settings": {
+            "align": "start",
+            "editor": "<p>Need a reliable way to receive mail and packages in Thailand and forward them overseas? These guides answer the questions our customers ask most: what you can ship, what customs will charge, how long delivery takes, and how to cut costs with consolidation. Start with your destination below.</p>"
+          }
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 16,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "16",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "widget",
+              "widget_type": "button",
+              "settings": {
+                "text": "Get Your Thai Address",
+                "__globals__": {
+                  "button_text_color": "globals/colors?id=6664088",
+                  "background_color": "globals/colors?id=secondary",
+                  "button_background_hover_color": "globals/colors?id=6664088",
+                  "hover_color": "globals/colors?id=primary"
+                },
+                "link": {
+                  "url": "https://thainexus.co.th/en/thailand-mail-forwarding-service/",
+                  "is_external": false,
+                  "nofollow": false
+                }
+              }
+            },
+            {
+              "type": "widget",
+              "widget_type": "button",
+              "settings": {
+                "text": "Estimate Shipping Cost",
+                "__globals__": {
+                  "button_text_color": "globals/colors?id=6664088",
+                  "background_color": "",
+                  "hover_color": "",
+                  "button_background_hover_color": "globals/colors?id=6664088"
+                },
+                "link": {
+                  "url": "https://thainexus.co.th/en/shipping-calculator/",
+                  "is_external": false,
+                  "nofollow": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "background_background": "classic",
+        "__globals__": {
+          "background_color": "globals/colors?id=6664088"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "24",
+          "bottom": "20",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "children": [
+        {
+          "type": "widget",
+          "widget_type": "button",
+          "settings": {
+            "text": "Why These Guides Exist",
+            "align": "center",
+            "__globals__": {
+              "button_background_hover_color": "",
+              "background_color": "",
+              "button_text_color": "globals/colors?id=secondary"
+            },
+            "selected_icon": "fas fa-question-circle"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "heading",
+          "settings": {
+            "title": "Solve Problems Before You Ship",
+            "header_size": "h2",
+            "align": "center"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "text-editor",
+          "settings": {
+            "align": "center",
+            "editor": "<p>Every destination has different customs rules, prohibited items, carrier networks, and delivery times. A one-size-fits-all answer leads to rejected parcels, unexpected duties, and wasted money. Our guides are built around Thailand's top export corridors - led by the United States, then the UK, Australia, Japan, and key EU and Middle East markets - so you get actionable advice for your route.</p>"
+          }
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 24,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "32",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column"
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Avoid Customs Delays",
+                    "description_text": "Know what to declare before your parcel leaves Thailand",
+                    "selected_icon": "fas fa-clipboard-check",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column"
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Ship Only What Is Allowed",
+                    "description_text": "Check restricted items for your destination first",
+                    "selected_icon": "fas fa-shield-alt",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column"
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Pay Less on Freight",
+                    "description_text": "Consolidation and carrier choice can cut your bill sharply",
+                    "selected_icon": "fas fa-dollar-sign",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "24",
+          "bottom": "60",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "children": [
+        {
+          "type": "widget",
+          "widget_type": "button",
+          "settings": {
+            "text": "Choose Your Destination",
+            "align": "center",
+            "__globals__": {
+              "button_background_hover_color": "",
+              "background_color": "",
+              "button_text_color": "globals/colors?id=secondary"
+            },
+            "selected_icon": "fas fa-globe"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "heading",
+          "settings": {
+            "title": "Mail Forwarding How-To Guides by Country",
+            "header_size": "h2",
+            "align": "center"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "text-editor",
+          "settings": {
+            "align": "center",
+            "editor": "<p>Select your destination for step-by-step guidance on forwarding mail and packages from Thailand. Each guide covers customs, carriers, timelines, and cost-saving tips. More destinations are added regularly.</p>"
+          }
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 24,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "United States",
+                    "description_text": "Thailand's largest mail forwarding corridor",
+                    "selected_icon": "fas fa-globe-americas",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Need to receive Thai bank letters, Lazada orders, or business mail in the US? Our guide covers USPS handoff, customs declarations, and typical 6-8 day air freight from Bangkok.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View United States Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-usa/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "United Kingdom",
+                    "description_text": "Post-Brexit customs made clear",
+                    "selected_icon": "fas fa-mail-bulk",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Buying from Thai sellers or maintaining a Thai address while living in the UK? Learn HMRC rules, VAT on imports, and the fastest courier routes from Thailand.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View United Kingdom Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-uk/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Australia",
+                    "description_text": "Popular with expats and online shoppers",
+                    "selected_icon": "fas fa-box-open",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Shop Shopee Thailand and forward to Sydney, Melbourne, or Perth. We explain biosecurity checks, quarantine rules, and how consolidation lowers your freight bill.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View Australia Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-australia/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 24,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Japan",
+                    "description_text": "Fast regional delivery from Thailand",
+                    "selected_icon": "fas fa-shipping-fast",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Running a store that ships Thai wellness or food products to Japan? Get clear guidance on documentation, restricted goods, and 5-7 day express options.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View Japan Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-japan/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Canada",
+                    "description_text": "North American forwarding without the guesswork",
+                    "selected_icon": "fas fa-truck",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Forward personal mail or e-commerce parcels to Canada with confidence. Covers CBSA customs, duty thresholds, and when to choose air vs consolidated freight.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View Canada Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-canada/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Germany",
+                    "description_text": "Your gateway to EU delivery",
+                    "selected_icon": "fas fa-file-contract",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Importing Thai goods to Hamburg, Berlin, or Munich? Understand EU customs, commercial invoices, and how Thai Nexus prepares export paperwork before dispatch.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View Germany Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-germany/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 24,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Singapore",
+                    "description_text": "Same-day regional options from Thailand",
+                    "selected_icon": "fas fa-map-marker-alt",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Need documents or small parcels in Singapore quickly? Learn ASEAN shipping lanes, restricted items, and how a Thai Nexus address simplifies cross-border orders.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View Singapore Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-singapore/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "United Arab Emirates",
+                    "description_text": "Express routes to Dubai and Abu Dhabi",
+                    "selected_icon": "fas fa-plane",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Forwarding fashion, supplements, or personal parcels to the UAE? Our guide covers 3-4 day express air options, customs fees, and prohibited item lists.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View United Arab Emirates Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-uae/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E8E8E8",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "28",
+                  "right": "24",
+                  "bottom": "28",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "France",
+                    "description_text": "EU consumer and business mail",
+                    "selected_icon": "fas fa-passport",
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=primary",
+                      "description_color": "globals/colors?id=secondary"
+                    }
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "text-editor",
+                  "settings": {
+                    "align": "start",
+                    "editor": "<p>Receive Thai purchases in France without surprises at customs. Covers import VAT, courier choices from Bangkok, and tips for recurring shipments.</p>"
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "icon-list",
+                  "settings": {
+                    "__globals__": {
+                      "icon_color": "globals/colors?id=secondary"
+                    },
+                    "icon_list": [
+                      {
+                        "text": "Customs and import duty guidance",
+                        "_id": "0"
+                      },
+                      {
+                        "text": "Prohibited and restricted items",
+                        "_id": "1"
+                      },
+                      {
+                        "text": "Carrier options and delivery times",
+                        "_id": "2"
+                      },
+                      {
+                        "text": "How to reduce shipping costs",
+                        "_id": "3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "widget",
+                  "widget_type": "button",
+                  "settings": {
+                    "text": "View France Guide",
+                    "size": "sm",
+                    "link": {
+                      "url": "/en/mail-forwarding-thailand-to-france/",
+                      "is_external": false,
+                      "nofollow": false
+                    },
+                    "__globals__": {
+                      "button_text_color": "globals/colors?id=secondary",
+                      "background_color": ""
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "padding": {
+          "unit": "px",
+          "top": "20",
+          "right": "24",
+          "bottom": "60",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "children": [
+        {
+          "type": "widget",
+          "widget_type": "button",
+          "settings": {
+            "text": "Step by Step",
+            "align": "center",
+            "__globals__": {
+              "button_background_hover_color": "",
+              "background_color": "",
+              "button_text_color": "globals/colors?id=secondary"
+            },
+            "selected_icon": "fas fa-list-ol"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "heading",
+          "settings": {
+            "title": "How Thai Nexus Mail Forwarding Works",
+            "header_size": "h2",
+            "align": "center"
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "text-editor",
+          "settings": {
+            "align": "center",
+            "editor": "<p>From your first Thai address to final delivery abroad - a simple process with full visibility at every stage.</p>"
+          }
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 24,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "32",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "24",
+                  "bottom": "32",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Rent Your Thai Nexus Mailbox",
+                    "description_text": "Get a real street address in Bangkok or Hua Hin - not a P.O. box. Use it for bank mail, online shopping, and supplier deliveries while you are abroad.",
+                    "selected_icon": {
+                      "url": "https://media.thainexus.co.th/wp-content/uploads/2026/05/number-one.svg",
+                      "id": 38630
+                    },
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=6e6cdcb",
+                      "description_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "24",
+                  "bottom": "32",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "We Receive, Scan, and Store",
+                    "description_text": "We notify you when items arrive. Choose to hold, photograph, scan documents, or consolidate multiple packages before dispatch.",
+                    "selected_icon": {
+                      "url": "https://media.thainexus.co.th/wp-content/uploads/2026/05/number-two.svg",
+                      "id": 38634
+                    },
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=6e6cdcb",
+                      "description_color": ""
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "container",
+              "settings": {
+                "flex_direction": "column",
+                "__globals__": {
+                  "background_color": "globals/colors?id=6664088"
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "24",
+                  "bottom": "32",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "children": [
+                {
+                  "type": "widget",
+                  "widget_type": "icon-box",
+                  "settings": {
+                    "title_text": "Forward to Your Country",
+                    "description_text": "Pick your carrier and speed. We prepare export documents, hand off to Thai Nexus Express partners, and provide tracking until delivery.",
+                    "selected_icon": {
+                      "url": "https://media.thainexus.co.th/wp-content/uploads/2026/05/number-three.svg",
+                      "id": 38633
+                    },
+                    "__globals__": {
+                      "primary_color": "globals/colors?id=6e6cdcb",
+                      "description_color": ""
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "background_background": "classic",
+        "__globals__": {
+          "background_color": "globals/colors?id=primary"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "24",
+          "bottom": "60",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "children": [
+        {
+          "type": "widget",
+          "widget_type": "heading",
+          "settings": {
+            "title": "Who Uses Mail Forwarding from Thailand?",
+            "header_size": "h2",
+            "align": "center",
+            "__globals__": {
+              "title_color": "globals/colors?id=6664088"
+            }
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "text-editor",
+          "settings": {
+            "align": "center",
+            "editor": "<p>Expats who need a permanent Thai address. Shoppers buying from Lazada, Shopee, and local Thai stores. Small businesses selling internationally. Dropshippers sourcing from Thai suppliers. Whatever your situation, Thai Nexus gives you one address and one team for the full journey.</p>",
+            "__globals__": {
+              "text_color": "globals/colors?id=6e6cdcb"
+            }
+          }
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 20,
+              "unit": "px"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "widget",
+              "widget_type": "icon-box",
+              "settings": {
+                "title_text": "Expats Abroad",
+                "description_text": "Keep a Thai address for banks and government mail",
+                "selected_icon": "fas fa-user",
+                "__globals__": {
+                  "primary_color": "globals/colors?id=secondary",
+                  "description_color": "globals/colors?id=6e6cdcb",
+                  "title_color": "globals/colors?id=6664088"
+                }
+              }
+            },
+            {
+              "type": "widget",
+              "widget_type": "icon-box",
+              "settings": {
+                "title_text": "Online Shoppers",
+                "description_text": "Buy from Thai stores that do not ship overseas",
+                "selected_icon": "fas fa-shopping-cart",
+                "__globals__": {
+                  "primary_color": "globals/colors?id=secondary",
+                  "description_color": "globals/colors?id=6e6cdcb",
+                  "title_color": "globals/colors?id=6664088"
+                }
+              }
+            },
+            {
+              "type": "widget",
+              "widget_type": "icon-box",
+              "settings": {
+                "title_text": "International Sellers",
+                "description_text": "Forward orders to customers worldwide",
+                "selected_icon": "fas fa-store",
+                "__globals__": {
+                  "primary_color": "globals/colors?id=secondary",
+                  "description_color": "globals/colors?id=6e6cdcb",
+                  "title_color": "globals/colors?id=6664088"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "__globals__": {
+          "background_color": "globals/colors?id=secondary"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        }
+      },
+      "children": [
+        {
+          "type": "widget",
+          "widget_type": "heading",
+          "settings": {
+            "title": "Ready to Forward Mail from Thailand?",
+            "header_size": "h2",
+            "align": "center",
+            "__globals__": {
+              "title_color": "globals/colors?id=6664088"
+            }
+          }
+        },
+        {
+          "type": "widget",
+          "widget_type": "text-editor",
+          "settings": {
+            "align": "center",
+            "editor": "<p>Open your Thai Nexus mailbox today or speak to our team about your destination. We will recommend the best carrier, prepare your paperwork, and keep you updated until delivery.</p>",
+            "__globals__": {
+              "text_color": "globals/colors?id=6e6cdcb"
+            }
+          }
+        },
+        {
+          "type": "container",
+          "settings": {
+            "flex_direction": "row",
+            "flex_gap": {
+              "size": 16,
+              "unit": "px"
+            },
+            "flex_justify_content": "center",
+            "padding": {
+              "unit": "px",
+              "top": "16",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "children": [
+            {
+              "type": "widget",
+              "widget_type": "button",
+              "settings": {
+                "text": "Start Mail Forwarding",
+                "__globals__": {
+                  "button_text_color": "globals/colors?id=6664088",
+                  "background_color": "",
+                  "hover_color": "",
+                  "button_background_hover_color": "globals/colors?id=6664088"
+                },
+                "link": {
+                  "url": "https://thainexus.co.th/en/thailand-mail-forwarding-service/",
+                  "is_external": false,
+                  "nofollow": false
+                }
+              }
+            },
+            {
+              "type": "widget",
+              "widget_type": "button",
+              "settings": {
+                "text": "Contact Our Team",
+                "__globals__": {
+                  "button_text_color": "globals/colors?id=primary",
+                  "background_color": "globals/colors?id=6664088",
+                  "button_background_hover_color": "globals/colors?id=6e6cdcb"
+                },
+                "link": {
+                  "url": "https://thainexus.co.th/en/contact/",
+                  "is_external": false,
+                  "nofollow": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "updated": "2026-06-27",
+  "site": "bootycenter.com",
+  "mcp_server": "elementor-mcp-bootycenter",
+  "workflow": "Before building any Booty Center page, export 2-4 reference pages with elementor-mcp-export-page. Save to sites/bootycenter/exports/. Build with scripts/bootycenter_design_system.py (contrast validation + cloned Home sections). Never invent layouts from scratch. Refresh Elementor globals with: python3 scripts/fetch-elementor-globals.py --site bootycenter",
+  "global_kit": {
+    "fetched_at": "2026-06-26T04:22:55Z",
+    "source_tool": "elementor-mcp-get-global-settings",
+    "refresh_command": "python3 scripts/fetch-elementor-globals.py --site bootycenter",
+    "sources": {
+      "summary": "sites/bootycenter/elementor-globals-summary.json",
+      "full": "sites/bootycenter/elementor-global-settings.json"
+    },
+    "kit_name": "Default Kit",
+    "container_width_px": 1400,
+    "system_colors": [
+      {
+        "id": "primary",
+        "title": "Pink",
+        "hex": "#FF0080"
+      },
+      {
+        "id": "secondary",
+        "title": "Main Black",
+        "hex": "#111827"
+      },
+      {
+        "id": "text",
+        "title": "Gray",
+        "hex": "#4B5563"
+      },
+      {
+        "id": "accent",
+        "title": "Accent",
+        "hex": "#000000"
+      },
+      {
+        "id": "white",
+        "title": "White",
+        "hex": "#FFFFFF"
+      }
+    ],
+    "custom_colors": [
+      {
+        "title": "Gray Light",
+        "hex": "#E5E5E5"
+      }
+    ],
+    "hardcoded_surfaces": {
+      "section_mint": "#F5FDEF",
+      "section_peach_tint": "#FFF4F0",
+      "card_border": "#E5E7EB",
+      "card_surface": "#FFFFFF"
+    }
+  },
+  "typography": {
+    "kit_primary": "Montserrat 700, 50px / 60px line-height - globals/typography?id=primary",
+    "kit_secondary": "ABeeZee 300, 48px, letter-spacing -1.2px - globals/typography?id=secondary",
+    "kit_text": "Montserrat 400, 18px - globals/typography?id=text",
+    "kit_accent": "Montserrat 600, 25px / 32px line-height - globals/typography?id=accent",
+    "hero_h1": "Roboto Condensed 60px desktop / 48px mobile, weight 500, globals/colors?id=secondary or primary",
+    "section_h2": "Roboto Condensed 48px, weight 500, centered or left per reference",
+    "coach_name": "ABeeZee 48px desktop / 32px mobile, #111827",
+    "role_subhead": "Roboto Condensed, smaller than name",
+    "body": "Open Sans 20px, weight 400",
+    "card_title": "ABeeZee with globals/colors?id=a44eedb on tinted bands",
+    "faq_accordion_title": "ABeeZee 18px via title_typography_* in faq_accordion()",
+    "faq_accordion_body": "Open Sans 16px via content_typography_* in faq_accordion()"
+  },
+  "reference_pages": [
+    {
+      "post_id": 6184,
+      "title": "Homepage hero (Personalized Glute Training)",
+      "url": "/",
+      "export": "sites/bootycenter/exports/home-6184.json",
+      "use_for": [
+        "full-width hero with headline + subline + dual CTA",
+        "program benefit cards with borders and icon-list",
+        "social proof / flag strip",
+        "pricing-style card grid",
+        "fadeInUp entrance animations",
+        "primary pink CTA buttons with hover globals"
+      ],
+      "modified": "2026"
+    },
+    {
+      "post_id": 871,
+      "title": "Glute Expert Coaches",
+      "url": "/glute-expert-coaches/",
+      "export": "sites/bootycenter/exports/coaches-871-optimized.json",
+      "use_for": [
+        "full-width hero image band",
+        "H1 centered Roboto Condensed",
+        "coach bio split 50/50 image + text on #F5FDEF",
+        "coach name / role / social-icons / divider rhythm",
+        "SEO intro + FAQ + CTA sections without breaking bio layout",
+        "image border-radius 10px on coach photos"
+      ],
+      "modified": "2026-06-25",
+      "seo_score": 100,
+      "focus_keyword_example": "glute expert"
+    },
+    {
+      "post_id": 2362,
+      "title": "Articles index",
+      "url": "/articles/",
+      "export": "sites/bootycenter/exports/articles-2362-export.json",
+      "optimized": "sites/bootycenter/exports/articles-2362-optimized.json",
+      "use_for": [
+        "blog index header with H1 and topic categories",
+        "posts grid cards + sidebar search and popular posts",
+        "newsletter form sidebar pattern",
+        "articles SEO hub page_type hub"
+      ],
+      "focus_keyword_example": "glute training articles",
+      "modified": "2026-06-25"
+    },
+    {
+      "post_id": 5095,
+      "title": "Contact Us",
+      "url": "/contact-us/",
+      "export": "sites/bootycenter/exports/contact-5095-export.json",
+      "optimized": "sites/bootycenter/exports/contact-5095-optimized.json",
+      "blueprint": "sites/bootycenter/pages/contact-us.json",
+      "use_for": [
+        "client support header with email and WhatsApp icon-list",
+        "pink gradient contact band with email and social columns",
+        "FAQ accordion for support questions",
+        "contact page SEO standard page_type"
+      ],
+      "focus_keyword_example": "contact us",
+      "modified": "2026-06-25"
+    }
+  ],
+  "topic_mapping": {
+    "homepage": [
+      6184
+    ],
+    "coaches_team": [
+      871,
+      6184
+    ],
+    "articles_blog": [
+      2362,
+      6184
+    ],
+    "contact_support": [
+      5095,
+      871,
+      6184
+    ],
+    "program_landing": [
+      6184,
+      871
+    ],
+    "about_trust": [
+      871
+    ],
+    "shop_adjacent": [
+      6184
+    ]
+  },
+  "section_patterns": {
+    "hero_full_image": "Full-width container, single image widget, no padding",
+    "hero_copy": "Centered H1, fadeInUp, Roboto Condensed, secondary color",
+    "content_band_mint": "background #F5FDEF, padding top 60-100px, bottom 50-100px",
+    "coach_split": "50% image column + 50% text column, wrap to 100% on mobile_extra",
+    "trust_card": "White card, #E5E7EB border, ABeeZee title, #4B5563 body",
+    "cta_band": "Centered H2 + text-editor + text links or button with primary globals",
+    "icon_bullets": "icon-list widget, ABeeZee text, primary icon color globals"
+  },
+  "anti_patterns": [
+    "Plain SEO text wall without designed sections",
+    "Generic bootstrap-style boxes not matching #F5FDEF / card borders",
+    "Random fonts outside Roboto Condensed, ABeeZee, Open Sans, Montserrat (cards only)",
+    "Stock fitness cliches as hero without Booty Center photography",
+    "Emojis in headings or buttons",
+    "En/em dashes in copy",
+    "Absolute-only internal links when relative /path/ links are required for SEO scoring",
+    "Duplicating the same hero image on multiple lane pages",
+    "Skipping export step and guessing Elementor structure",
+    "Using globals/colors?id=4f59518 (light text) on mint, white, or peach bands - causes white-on-white",
+    "Using invented Elementor layouts instead of bootycenter_design_system.py cloned Home sections"
+  ],
+  "design_system": "scripts/bootycenter_design_system.py",
+  "global_contrast_rules": {
+    "4f59518": "Light #FFFFFF text - DARK bands only (also dark section bg on Home)",
+    "a44eedb": "Ink #111827 titles - LIGHT bands only (mint, white, peach tint)",
+    "3b17505": "Muted body - LIGHT bands only",
+    "validate": "build_coaches_page() runs validate_contrast() before import"
+  }
+}

@@ -1,0 +1,180 @@
+---
+description: Thai Nexus WordPress and Elementor content and design standards (thainexus.co.th only)
+alwaysApply: false
+---
+
+# Thai Nexus Content and Design Standards
+
+Apply when building or editing pages on **thainexus.co.th** via **elementor-mcp**.
+
+Read `sites/thainexus/site.json` and `sites/thainexus/design-reference-pages.json` before every build.
+
+## Punctuation
+
+- Never use en dashes or em dashes. Use a regular hyphen `-` only.
+- Example: `Bangkok-to-USA` not `Bangkok–USA` or `Bangkok—USA`.
+- Run `sanitize_copy_in_tree()` on every Elementor JSON before MCP import (hyphens + quote punctuation).
+- **Quotation punctuation:** do not put a comma or period inside closing quotes for a partial phrase.
+  - Wrong: `"word,"` or `"word."`
+  - Right: `"word",` or `"word".`
+  - A period may appear inside quotes only when a **full sentence** is quoted.
+
+## Copy and value
+
+- Lead with the user's problem, need, or goal. Then explain how Thai Nexus solves it.
+- Be specific: customs, delivery times, prohibited items, costs, and next steps.
+- Avoid filler. Every section should help the reader decide or act.
+
+## Icons and visuals
+
+- Never use emojis in page content, headings, or buttons.
+- Use Font Awesome icons (`fas fa-*`) or Thai Nexus custom SVGs from the media library.
+- Match icon usage across existing service pages: `icon-box`, `icon-list`, label buttons with `selected_icon`, and custom SVGs from `wp-content/uploads/2025/08/` and `2026/05/`.
+
+## Elementor design system
+
+Live kit synced **2026-06-26** from `elementor-mcp-get-global-settings`. Summary: `sites/thainexus/elementor-globals-summary.json`. Full dump: `sites/thainexus/elementor-global-settings.json`. Refresh before major builds:
+
+```bash
+python3 scripts/fetch-elementor-globals.py --site thainexus
+```
+
+**System colors** (Default Kit):
+
+| Token | Global ID | Hex |
+|-------|-----------|-----|
+| Primary | `globals/colors?id=primary` | #272262 |
+| Secondary | `globals/colors?id=secondary` | #BF1E2E |
+| Body text | `globals/colors?id=text` | #454545 |
+| Black (accent) | `globals/colors?id=accent` | #000000 |
+
+**Custom colors**:
+
+| Title | Global ID | Hex | Use |
+|-------|-----------|-----|-----|
+| White | `globals/colors?id=6664088` | #FFFFFF | Text and buttons on primary/secondary bands |
+| Light Grey | `globals/colors?id=6e6cdcb` | #E7E7E7 | Muted labels on purple blocks, borders |
+| Grey Background | `globals/colors?id=f386697` | #F1F1F1 | Alternate section fill |
+| Lighter Grey | `globals/colors?id=742823b` | #F9F9F9 | Service card grid background (Home) |
+
+Hardcoded section surfaces (from live page patterns, not kit globals):
+
+| Surface | Hex | Use |
+|---------|-----|-----|
+| Section blue-gray | #F1F4F8 | How-it-works bands, alternating mail/shipping sections |
+
+Kit container width: **1400px**.
+
+**Kit typography** (sizes set per widget in exports, not at kit level):
+
+| Token | Global ID | Font | Weight |
+|-------|-----------|------|--------|
+| Primary | `globals/typography?id=primary` | Roboto Condensed | 600 |
+| Secondary | `globals/typography?id=secondary` | Open Sans | 400 |
+| Text | `globals/typography?id=text` | Open Sans | 400 |
+| Accent | `globals/typography?id=accent` | Roboto Condensed | 500 |
+
+Page-level pattern: **Roboto Condensed** headings, **Open Sans** body - match reference exports.
+
+## Locations (canonical data)
+
+Thai Nexus has **two logistics locations** for mailbox, forwarding, and shipping. Always use `sites/thainexus/locations.json` for addresses, hours, phones, and copy snippets. Design reference: [TN Locations](https://thainexus.co.th/en/locations/) (post **6173**).
+
+| Branch | Badge | Address | Phone | Hours |
+|--------|-------|---------|-------|-------|
+| **Hua Hin** (HQ / Soi 102) | Flagship Logistics Hub | 39/743 Soi Mooban Hua Na, Nong Kae, Hua Hin 77110 | +66 92 327 7723 | Mon-Sun 8 AM - 9 PM |
+| **Bangkok** (Inthamara 35) | Bangkok Logistics Hub | 3/3 Inthamara 35 Alley, Din Daeng, Bangkok 10400 | +66 61 606 2446 | Mon-Sat 8 AM - 5 PM, Sun closed |
+
+**Do not** mention **Thai Nexus Residency** (visa, immigration, property) on mail forwarding, shipping, mailbox, or general logistics pages unless the page topic is visa or property.
+
+- Say mail is received at **Hua Hin or Bangkok**, not Hua Hin only.
+- Express international freight **departs from Bangkok** - that is accurate for transit-time copy.
+- Link to `/en/locations/` when pointing readers to branch details.
+
+## Design research (required before every new page)
+
+**Do not rely on the homepage alone.** Thai Nexus improves pages over time; design patterns live across multiple service pages.
+
+Before building or redesigning any page:
+
+1. Read `sites/thainexus/design-reference-pages.json` for the reference catalog and topic mapping.
+2. Read `sites/thainexus/locations.json` when copy mentions branches, addresses, or where mail is received.
+3. Export **2-4 reference pages** with `elementor-mcp-export-page` on **elementor-mcp** - save to `sites/thainexus/exports/`.
+4. Skim section structure: heroes, alternating `#F1F4F8` bands, card grids, FAQ accordions, CTA blocks.
+5. Clone and adapt **real exported sections** - never invent a layout from scratch.
+
+### Default reference pages by topic
+
+| Topic | Check these post IDs first |
+|-------|---------------------------|
+| Mail forwarding | 30703, 6173, 269, 81 |
+| International shipping | 427, 6173, 81, 30703 |
+| Visa services | 31723, 2539, 34534 |
+| Hub / index pages | 30703, 6173, 81 |
+| Pricing | 269, 35298 |
+| General service | 427, 31723, 30703 |
+
+### Key pages (not just homepage)
+
+- **81** Home - announcement bar, service card grid, testimonials, purple advantage block
+- **6173** TN Locations - branch cards, Hua Hin + Bangkok addresses/hours (skip Residency on logistics pages)
+- **30703** Mail Forwarding Service - image hero, circle-step how-it-works, limits SVG grid, why-choose row
+- **427** International Shipping - shipping hero, image/text splits, nested-accordion FAQ, call-to-action
+- **31723** Visa Hua Hin - icon-list sections, alternating bands, FAQ accordion
+- **269** Mailbox Pricing - pricing tables, call-to-action, anchors
+
+## Page building
+
+- Export source page(s) -> deep-clone sections in Python -> remap Elementor IDs -> `elementor-mcp-import-template` on target post.
+- Pick section sources by **topic fit first**, then homepage for shared components (e.g. card grid).
+- Do not stack too many homepage-only blocks on service/hub pages. Service pages use more `#F1F4F8` bands, image+text splits, and accordions than Home.
+- Use `elementor-mcp-build-page` only when no suitable template section exists.
+- Hub pages link to child pages with hyphenated slugs (e.g. `/en/mail-forwarding-thailand-to-usa/`).
+- **Do not add one-off Python scripts per page.** Reuse `build-hub-from-templates.py` for hub builds and `set-rankmath-seo.py` for any post ID. The agent runs deploy and SEO steps; the user does not.
+
+### Country guide pages (hard rule)
+
+Each new destination guide must be **originally designed** for that country. Unless the user explicitly asks to clone an existing page:
+
+- **Do not** deep-clone sections from Home (81), Mail (30703), Shipping (427), the hub, or another country guide.
+- **Do** build layouts programmatically (`scripts/elementor_factory.py`) with custom containers, grids, timelines, and bento cards unique to that lane.
+- **Do not** reuse featured images or hero photos already committed on another lane page. Check `PAGE_IMAGE_REGISTRY` in `build-hub-from-templates.py`.
+- `validate_guide_images()` blocks deploy on media overlap. Guides with `design_policy: original_only` must set `custom_builder` and use the factory, not `deep_clone(HOME[n])`.
+
+## SEO with Rank Math Pro (required)
+
+Thai Nexus uses **Rank Math Pro**. Every new or updated page must be optimized through Rank Math, not only Elementor layout.
+
+### Design and SEO together
+
+- Never add SEO as a plain text wall. Distribute keywords across **designed sections** cloned from real pages.
+- For hub pages, sections **before** the destination card grid must follow **30703 sections 1-3 in order**: image + text overview (section 1), `#F1F4F8` circle-step how-it-works (section 2), SVG icon planning grid (section 3). Do not use shipping-page (427) image/text bands in that slot.
+- For hub and guide pages after the destination grid: icon-box stacks (30703 section 4), shopping/CTA bands, FAQ accordion.
+- SEO copy belongs in headings, short paragraphs, icon-lists, and card bodies - matching existing typography and spacing.
+- After every Elementor rebuild, run Rank Math optimize via `/thainexus/v1/rankmath-optimize` (the agent handles this; `scripts/set-rankmath-seo.py` is the shared CLI).
+
+### After building or importing Elementor content
+
+1. Set **focus keyword**, **SEO title**, and **meta description** via Rank Math (`/wp-json/rankmath/v1/updateMeta`).
+2. Configure **schema** where relevant (`/wp-json/rankmath/v1/updateSchemas`) - FAQPage on FAQ sections, Service/WebPage on hubs and service pages.
+3. Choose a **slug** that matches search intent (hyphens, no stop-word stuffing).
+4. Run Content AI keyword research when useful (`/rankmath/v1/ca/researchKeyword`).
+5. Avoid cannibalization: check existing ranking URLs before picking focus keywords (e.g. USA lane already has `/how-to-buy-from-thailand-and-ship-to-the-usa/`).
+
+### SEO title and description patterns
+
+- Title: primary keyword near the front, brand at end - `Mail Forwarding from Thailand to USA | Thai Nexus`
+- Description: problem + solution + destination or benefit, under ~160 characters.
+- Hub pages target broad head terms; child pages target lane-specific long-tail (`mail forwarding Thailand to USA`).
+
+### Wordfence / Cloudflare
+
+Whitelist Rank Math REST routes if saves fail (403/520):
+
+- `/wp-json/rankmath/v1/updateMeta`
+- `/wp-json/rankmath/v1/updateSchemas`
+- `/wp-json/rankmath/v1/getHead` (headless reads)
+
+### What Elementor MCP does not cover
+
+Elementor MCP has no Rank Math tools. Use Rank Math REST API or WP post meta (`rank_math_title`, `rank_math_description`, `rank_math_focus_keyword`) after Elementor import.

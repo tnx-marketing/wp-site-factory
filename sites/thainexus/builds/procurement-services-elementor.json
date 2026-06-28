@@ -1,0 +1,5231 @@
+[
+  {
+    "id": "3d70e92",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "background_image": {
+        "url": "https://thainexus.co.th/wp-content/uploads/2025/10/thai-nexus-pick-up-service-for-international-shipping-scaled.avif",
+        "id": 35533,
+        "size": "",
+        "alt": "Procurement services Thailand export prep at Thai Nexus Source",
+        "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_opacity": {
+        "unit": "px",
+        "size": 0.72,
+        "sizes": []
+      },
+      "padding": {
+        "unit": "px",
+        "top": "180",
+        "right": "20",
+        "bottom": "180",
+        "left": "20",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "60",
+        "right": "20",
+        "bottom": "60",
+        "left": "20",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_overlay_color": "globals/colors?id=accent"
+      }
+    },
+    "elements": [
+      {
+        "id": "84f02b4",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 16,
+            "column": "16",
+            "row": "16"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "150",
+            "bottom": "10",
+            "left": "150",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "2f1346b",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Thai Nexus Source: Procurement Services Thailand",
+              "header_size": "h1",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Roboto Condensed",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 55,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "8e882ec",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p><strong>Procurement services thailand</strong> from Thai Nexus Source - the B2B sourcing desk of Thai Nexus. We buy from Thai suppliers on your behalf, inspect every delivery at our <a href=\"/en/locations/\">Hua Hin and Bangkok hubs</a>, warehouse stock, and export to your warehouse abroad. Thai Nexus Source is built for importers, FBA sellers, and wholesale buyers who need a trusted local purchasing team - not only a courier that ships cartons they never saw.</p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "4138224",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_gap": {
+                "unit": "px",
+                "size": 12,
+                "column": "12",
+                "row": "12"
+              },
+              "padding": {
+                "unit": "px",
+                "top": "16",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "flex_justify_content": "center"
+            },
+            "elements": [
+              {
+                "id": "33dfffd",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Submit Sourcing Request",
+                  "link": {
+                    "url": "https://app.thainexus.co.th/proxypurchase",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "6387ef9",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Export and Shipping",
+                  "link": {
+                    "url": "/en/international-shipping/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=6664088",
+                    "border_color": "globals/colors?id=6664088",
+                    "background_color": "",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "22b9246",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "bcc30ca",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "50",
+            "right": "50",
+            "bottom": "50",
+            "left": "50",
+            "isLinked": false
+          },
+          "width": {
+            "unit": "%",
+            "size": 45
+          }
+        },
+        "elements": [
+          {
+            "id": "4c015a8",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Why buyers choose Thai Nexus Source",
+              "header_size": "h2",
+              "align": "left",
+              "typography_typography": "custom",
+              "typography_font_family": "Roboto Condensed",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "033d377",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p>Freight forwarders move what you already own. Thai Nexus Source starts upstream: supplier outreach, Thai-language negotiation, local payment, receiving, QC photography, consolidation, and international dispatch. Procurement services thailand through Thai Nexus Source replace separate buying agents, informal WhatsApp brokers, and disconnected warehouse contacts with one audited workflow in the Thai Nexus app.</p>",
+              "align": "left",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "97611c7",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p>Thai Nexus Source operates from the same Thai Nexus logistics hubs expatriates and businesses have used for years - flagship receiving in Hua Hin and export coordination from Bangkok. You get bilingual coordinators, photo proof of every SKU, and export paperwork aligned with <a href=\"https://www.customs.go.th/\" target=\"_blank\" rel=\"noopener\">Thai customs</a> requirements. When goods are ready to leave Thailand, our team hands off to <a href=\"/en/international-shipping/\">international shipping</a> on the same account.</p><p>Foreign buyers lose time when factories ship to the wrong agent, when Thai checkout pages reject foreign cards, or when QC happens only after freight is paid. Thai Nexus Source keeps inspection and documentation in Thailand before you commit to air or sea rates. That cuts FBA rejections, customs surprises, and supplier miscommunication - especially when you cannot visit Bangkok every month.</p>",
+              "align": "left",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "f48267f",
+            "elType": "widget",
+            "widgetType": "divider",
+            "settings": {
+              "text": "Divider",
+              "__globals__": {
+                "color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "b1a37da",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_gap": {
+                "unit": "px",
+                "size": 12,
+                "column": "12",
+                "row": "12"
+              },
+              "padding": {
+                "unit": "px",
+                "top": "20",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "949920d",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Open Sourcing Dashboard",
+                  "link": {
+                    "url": "https://app.thainexus.co.th/proxypurchase",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "63b890b",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Branch Locations",
+                  "link": {
+                    "url": "/en/locations/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "13356d7",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 0,
+            "column": "0",
+            "row": "0"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "width": {
+            "unit": "%",
+            "size": 5
+          }
+        },
+        "elements": [],
+        "isInner": true
+      },
+      {
+        "id": "3f3e5fe",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 0,
+            "column": "0",
+            "row": "0"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "width": {
+            "unit": "%",
+            "size": 50
+          },
+          "flex_justify_content": "center"
+        },
+        "elements": [
+          {
+            "id": "cebaa45",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+              "image": {
+                "url": "https://thainexus.co.th/wp-content/uploads/2025/05/IMG_3580-2-Edit-01.jpg",
+                "id": 3322,
+                "size": "",
+                "alt": "Procurement services Thailand quality inspection at Thai Nexus Source Hua Hin",
+                "source": "library"
+              },
+              "image_size": "large",
+              "height": {
+                "unit": "px",
+                "size": 500,
+                "sizes": []
+              },
+              "object-fit": "cover",
+              "width": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "215be6a",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8"
+    },
+    "elements": [
+      {
+        "id": "2733d84",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "fa12b5d",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "What procurement services Thailand include on Thai Nexus Source",
+              "header_size": "h2",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "bc19253",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style='text-align:center;'>Every Thai Nexus Source engagement combines on-ground purchasing in Thailand with export-ready logistics. These are the four pillars B2B buyers ask about before their first production run or container load. Each step is logged in the Thai Nexus app so your procurement services Thailand stay transparent from PO to tracking number.</p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "2b90ae6",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 30,
+            "column": "30",
+            "row": "30"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "649da13",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "984f4b7",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/box-open.svg",
+                      "id": 31518
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "481185d",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Supplier sourcing and purchase",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "755eb4c",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Send product links, wholesale SKUs, or supplier names. The Thai Nexus Source team confirms MOQ, lead time, and Thai-language terms before we pay local vendors. We purchase using Thai payment methods foreign cards cannot use, then issue a transparent fee quote in the app. Ideal for Lazada, Shopee, factory invoices, and B2B orders you cannot place from abroad.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "a0a996d",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "4644883",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/weight-hanging.svg",
+                      "id": 31505
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "2dc7a0a",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Inspection, photos, and QC",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "5f53eb3",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Every inbound carton is opened, counted, and photographed at Hua Hin or Bangkok. You approve or reject before export. Procurement services thailand include damage notes, short-ship alerts, and repack suggestions when suppliers use weak cartons. FBA sellers receive poly-bag, label, and carton photos aligned with Amazon prep requirements before freight.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "9c0c4f9",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "f2f0cd5",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/file-shield.svg",
+                      "id": 30951
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "32bcce8",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Documentation and compliance",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "c38e9df",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Commercial invoices, packing lists, and certificate requests are prepared before courier pickup. We flag restricted goods early - batteries, supplements, food, and medical SKUs often need lane-specific paperwork. Our team references <a href=\"https://www.upu.int/en/Postal-solutions/Programmes-Services/Postal-supply-chain\" target=\"_blank\" rel=\"noopener\">UPU postal standards</a> and courier rules so your procurement services Thailand shipment does not stall at origin or destination customs.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "6991cb0",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "f79700d",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/timer.svg",
+                      "id": 31510
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "c8bbae0",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Warehousing and international dispatch",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "d12805a",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Hold inventory at Thai Nexus while you sell or consolidate. When ready, choose air express from Bangkok, economy post, or sea freight for heavy B2B lanes. Track every outbound leg in the app. Combine multiple Thai suppliers into one international shipment - the core advantage of Thai Nexus Source over standalone buying agents who stop at domestic delivery.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "cd5d806",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8"
+    },
+    "elements": [
+      {
+        "id": "76820d8",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "998eb30",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "7 steps in our Thai Nexus Source procurement services Thailand workflow",
+              "header_size": "h2",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "94017ea",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style='text-align:center;'>This is the operating sequence Thai Nexus Source follows for wholesale importers and marketplace sellers. Each step is visible in the Thai Nexus app with timestamps, photos, and coordinator notes.</p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "ba32083",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 20,
+            "column": "20",
+            "row": "20"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 5,
+            "sizes": []
+          },
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 1,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "51e48af",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "8b626b3",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-1.svg",
+                      "id": 4721
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "5d41e6b",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Submit requirements",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "dd2089f",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Log in to the app or email your procurement services Thailand brief: SKU list, target buy price, delivery deadline, and destination country. Attach supplier links or factory contacts. A bilingual coordinator confirms feasibility within one business day.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "ee7fc1e",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "4f602f0",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-2.svg",
+                      "id": 4728
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3ed4067",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Quote and approve",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "6f7293b",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">We return item cost, domestic Thai delivery, procurement fee, and estimated international freight. You approve before we pay suppliers. No hidden FX markups on quoted lines.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "3c443ce",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "5287fa9",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-3.svg",
+                      "id": 4732
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "fa1c2f7",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Purchase in Thailand",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "25940ea",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Thai Nexus Source pays the vendor, collects tax invoices where available, and schedules pickup to Hua Hin or Bangkok. Procurement services thailand cover one-off sample buys and recurring PO cycles.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "7a54039",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "fd91e39",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/circle-4.svg",
+                      "id": 30868
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "a67cddc",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Receive and photograph",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "734c608",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Staff scan barcodes, weigh cartons, and upload gallery photos. You receive push notifications when goods hit our warehouse floor.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "cdfb0d6",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "2f74423",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/circle-4.svg",
+                      "id": 30868
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "b92355d",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "QC and repack",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "71fe9fd",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Damaged units are quarantined. Accepted stock is repacked for export - bubble mailers, double cartons, or pallet wrap as your lane requires.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "aef5e17",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "0e662dc",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-1.svg",
+                      "id": 4721
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "aa75271",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Export paperwork",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "bbe4c49",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Commercial invoice values match physical contents. HS codes are reviewed for common Thai exports: wellness, textiles, homeware, and food gifts.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "e56abeb",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "e84844e",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-2.svg",
+                      "id": 4728
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3531399",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Ship worldwide",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "0103b54",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Choose courier or sea line. Express international freight departs from Bangkok; Hua Hin receipt still feeds the same export pipeline. Tracking syncs to your dashboard until delivery.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "2b3a3c2",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 0,
+            "column": "0",
+            "row": "0"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "30",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "flex_justify_content": "center"
+        },
+        "elements": [
+          {
+            "id": "89b2836",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Get Your Thai Mailing Address",
+              "link": {
+                "url": "/en/mailbox-pricing/",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "__globals__": {
+                "background_color": "globals/colors?id=secondary",
+                "button_background_hover_color": "globals/colors?id=primary",
+                "button_text_color": "globals/colors?id=6664088",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "4df602c",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8"
+    },
+    "elements": [
+      {
+        "id": "43faf7f",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Who uses procurement services Thailand on Thai Nexus Source",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "efb5125",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"text-align:center;\">If you source from Thailand but cannot be on the ground every week, Thai Nexus Source gives you a dedicated procurement desk instead of juggling agents, forwarders, and ad-hoc warehouse contacts.</p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "77d25e3",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 24,
+            "column": "24",
+            "row": "24"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "80",
+            "right": "20",
+            "bottom": "80",
+            "left": "20",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "e08e067",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "0381fe0",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Amazon FBA and marketplace sellers",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 29,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "951405f",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\">Source Thai wellness, homeware, and fashion SKUs. We prep labels and cartons before US, UK, or EU FBA inbound shipments.</p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "b0fe184",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "111ca9f",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Importers and distributors",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 29,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "7e0d365",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\">Consolidate multiple factories into one FCL or LCL move. Negotiate MOQ in Thai baht with local staff who know regional suppliers.</p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "2245276",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "984ec9d",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Hotels, spas, and retailers abroad",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 29,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "a297b88",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\">Buy linens, amenities, and decor from Thai manufacturers. Photography confirms colour and finish before ocean freight.</p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "da04c97",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "e80e1ae",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Remote founders and e-commerce brands",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 24,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 29,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "2a419f5",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\">Use Thai Nexus Source when Thai websites reject foreign cards. Hold stock at Thai Nexus until your launch date, then export in one consolidated shipment.</p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "f037a64",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "3875e65",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "B2B use cases for procurement services Thailand on Thai Nexus Source",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "52eda64",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Wholesale importers use Thai Nexus Source when they visit Thailand twice a year but need weekly purchase orders executed locally. We confirm spec sheets, negotiate baht pricing, and hold goods until your container booking window opens. You review photos remotely, approve export, and receive one consolidated commercial invoice.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "4b58539",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Marketplace operators scale faster when procurement and freight share data. SKU weights captured during QC feed directly into shipping quotes, so you are not surprised by dimensional weight after cartons reach Bangkok airport. Recurring clients store preferred courier lanes, FBA prep rules, and supplier lists inside the Thai Nexus Source dashboard for repeat POs.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "28e97a3",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Hotel groups and spa retailers abroad order Thai textiles, ceramics, and wellness products in mixed lots. Procurement services thailand let you sample one carton by air, then follow with sea freight when a collection performs in your properties. Our team labels cartons by property code so your receiving dock in Dubai, Sydney, or London knows which shipment belongs where.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "a9f0eeb",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Startups testing product-market fit often begin with five to ten sample purchases before committing to MOQ factory runs. Thai Nexus Source supports that ladder: single-SKU buys, small-carton air tests, then bulk procurement when sales data justify inventory depth.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "95cd908",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Compliance-minded brands ask for photo evidence of batch codes, expiry dates, and export labels before goods leave Thailand. Procurement services thailand include those checks in standard QC for wellness, cosmetics, and packaged food SKUs. When a lane requires extra certificates, we flag the requirement before purchase so you do not buy stock that cannot fly or sail legally.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "5670b43",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Seasonal campaigns need fast purchase and hold windows. Thai Nexus receives early production batches, stores them at our hubs, and releases cartons on your launch calendar - a core Thai Nexus Source capability when suppliers use different domestic couriers.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "9a092d6",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8"
+    },
+    "elements": [
+      {
+        "id": "352008b",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Export readiness built into every purchase order",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "3d5a18f",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Successful procurement services Thailand depend on accurate HS codes, honest declared values, and supplier invoices that match physical cartons. Thai Nexus staff photograph product labels, weigh random samples, and compare factory packing lists to what arrived on the dock. Discrepancies are logged in the app before you authorize export spend. This process protects importers from customs holds abroad and from marketplace account warnings when inbound inventory does not match listing details.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "28db8cd",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Dual-use goods, plant products, and lithium batteries trigger different rules on US, EU, and Gulf lanes. Our coordinators maintain lane-specific checklists updated from courier bulletins and postal advisories. When a SKU is borderline, we pause export and request your written approval with alternative routing options. That transparency is why recurring B2B clients keep purchase history inside one Thai Nexus account instead of spreading orders across informal agents.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "3c41f08",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>After goods ship, you retain digital records: purchase receipts, QC galleries, packing lists, and tracking events. Finance teams use those files for landed-cost analysis and supplier scorecards. Operations teams reuse approved specs for the next Thai Nexus Source cycle without renegotiating from scratch. Learn more about Thai Nexus at <a href=\"/en/\">thainexus.co.th</a> - the parent platform behind Thai Nexus Source logistics, shipping, and sourcing tools.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "007b169",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Whether you import one pallet per quarter or run weekly marketplace replenishment, procurement services Thailand from Thai Nexus Source scale on the same platform. Volume discounts on handling, preferred courier contracts, and dedicated coordinator assignment unlock as monthly throughput grows. When you are ready to compare lanes, use our <a href=\"/en/shipping-calculator/\">shipping calculator</a> or review <a href=\"/en/international-shipping/\">international shipping</a> options on the main Thai Nexus site.</p>",
+          "align": "left",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "4089b9d",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "__globals__": {
+        "background_color": "globals/colors?id=primary"
+      }
+    },
+    "elements": [
+      {
+        "id": "2e49e83",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Thai Nexus Source: sourcing and export in one chain",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 50,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "fa33b76",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style='text-align:center;'><b>Couriers move parcels. Procurement services thailand on Thai Nexus Source cover purchase through delivery so you never split responsibility between a Bangkok agent and an overseas forwarder.</b></p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "cb62f76",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 30,
+            "column": "30",
+            "row": "30"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "20",
+            "right": "20",
+            "bottom": "20",
+            "left": "20",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "c584470",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "6d9f33f",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "DDP (Delivered Duty Paid)",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "276c570",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>Single invoice for purchase, handling, and freight</b></p><p><b>One warehouse address for all Thai suppliers</b></p><p><b>Photos and QC before you pay export charges</b></p><p><b>English-speaking coordinators in Hua Hin and Bangkok</b></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "40be8a2",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "c89f5e4",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "DAP (Delivered At Place)",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "8a70254",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>Scale from sample buys to recurring POs</b></p><p><b>Hand off to Thai Nexus international shipping when ready</b></p><p><b>Estimate freight with the shipping calculator before dispatch</b></p><p><b>Escalate to sea freight when air rates spike</b></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "5d9bf0b",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 20,
+        "column": "20",
+        "row": "20"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "ddd6561",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "What B2B clients say about Thai Nexus Source",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "a95ae0a",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 24,
+            "column": "24",
+            "row": "24"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "80",
+            "right": "20",
+            "bottom": "80",
+            "left": "20",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "671334f",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "33b51bf",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\"><em>\"Thai Nexus Source handles our entire procurement process - sourcing, supplier negotiation, quality inspection - and ships FCL to Hamburg. We cut logistics costs by 35% versus separate agents.\"</em></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3dd908b",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\"><strong>European food importer</strong></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "ab8cc15",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "eae5992",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\"><em>\"They know FBA prep requirements perfectly - labelling, poly bags, carton sizes. Shipments pass Amazon receiving inspection every time.\"</em></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "740d5ed",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p style=\"text-align:center;\"><strong>US marketplace seller</strong></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "bc06972",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "__globals__": {
+        "background_color": "globals/colors?id=primary"
+      }
+    },
+    "elements": [
+      {
+        "id": "3d6da8b",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "From Thai supplier to your warehouse abroad",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 42,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 47,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 37,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "b3e7b4b",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style=\"text-align:center;\">Thai Nexus Source sits inside the Thai Nexus platform. Start with a small sourcing request, scale to container loads when SKUs prove demand, and export through the same account. Your team keeps purchase history, QC photos, and freight quotes in one dashboard built for cross-border trade. Visit https://source.thainexus.co.th when you want a dedicated B2B entry point; the workflow, staff, and procurement services Thailand pricing are the same whether you land on Source or the main Thai Nexus site.</p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "3203fca",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p><b>Sourcing dashboard for links and wholesale lists</b></p><p><b>QC photography before you approve export</b></p><p><b>Consolidation across multiple Thai suppliers</b></p><p><b>Tracked delivery to commercial, private, or FBA addresses</b></p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "6178760",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "20",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "flex_justify_content": "center"
+        },
+        "elements": [
+          {
+            "id": "3be90ed",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Submit Sourcing Request",
+              "link": {
+                "url": "https://app.thainexus.co.th/proxypurchase",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "__globals__": {
+                "background_color": "globals/colors?id=secondary",
+                "button_background_hover_color": "globals/colors?id=primary",
+                "button_text_color": "globals/colors?id=6664088",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "e35d3d8",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Shipping Calculator",
+              "link": {
+                "url": "/en/shipping-calculator/",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "__globals__": {
+                "button_text_color": "globals/colors?id=6664088",
+                "border_color": "globals/colors?id=6664088",
+                "background_color": "",
+                "button_background_hover_color": "globals/colors?id=secondary",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "f415a4f",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 12,
+        "column": "12",
+        "row": "12"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "519ef34",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Where Thai Nexus Source receives supplier deliveries",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "7f29f4e",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style='text-align:center;'>Both Thai Nexus hubs accept inbound stock for procurement services Thailand. Express export is coordinated from Bangkok; Hua Hin offers extended receiving hours for nationwide domestic couriers. When your suppliers ask where to ship in Thailand, give them the Thai Nexus Source receiving address tied to your account - we log every carton against your procurement services Thailand file so finance and operations teams see the same timeline.</p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "f4a6fb2",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_gap": {
+            "unit": "px",
+            "size": 24,
+            "column": "24",
+            "row": "24"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "24",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "364acc5",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "b039adf",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Hua Hin",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 26,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 31,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "24ee681",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>Flagship Logistics Hub</b></p><p>39/743 Soi Mooban Hua Na, Nong Kae, Hua Hin, Prachuap Khiri Khan 77110</p><p>Mon-Sun: 8 AM - 9 PM</p><p>+66 92 327 7723</p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "c940bba",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Branch Details",
+                  "link": {
+                    "url": "/en/locations/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "34bcb45",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "3135270",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Bangkok",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 26,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 31,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3d8a4b9",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>Bangkok Logistics Hub</b></p><p>3/3 Inthamara 35 Alley, Ratchadaphisek, Din Daeng, Bangkok 10400</p><p>Mon-Sat: 8 AM - 5 PM \u00b7 Sun: Closed</p><p>+66 61 606 2446</p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "d5f2699",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Branch Details",
+                  "link": {
+                    "url": "/en/locations/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "46db21a",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 20,
+        "column": "20",
+        "row": "20"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "45eea61",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Thai Nexus Source and procurement services Thailand FAQs",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "c09952e",
+        "elType": "widget",
+        "widgetType": "html",
+        "settings": {
+          "html": "<script type=\"application/ld+json\">\r\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What is Thai Nexus Source?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"<p>Thai Nexus Source is the B2B sourcing and procurement services Thailand desk of Thai Nexus. We purchase from Thai suppliers on your behalf, inspect goods at Hua Hin or Bangkok, and export through the same logistics platform at <a href=\\\"/en/\\\">thainexus.co.th</a>.</p>\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How do procurement services Thailand work on Thai Nexus Source?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"<p>Submit product details via the <a href=\\\"https://app.thainexus.co.th/proxypurchase\\\">sourcing dashboard</a>. We quote, buy locally, receive at our hubs, photograph goods, and ship internationally on your instruction.</p>\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Can you buy from Lazada, Shopee, or Thai wholesalers?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"<p>Yes. The Thai Nexus Source team purchases from marketplaces, brand stores, and factories that require Thai payment rails. Send the listing URL or invoice PDF and we confirm stock before payment.</p>\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Do procurement services Thailand include quality inspection?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Every inbound order includes visual inspection, quantity check, and photo set. Advanced QC checklists are available for recurring B2B programs.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Where are goods stored in Thailand?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"<p>Inventory is received at Thai Nexus Point in Hua Hin (Soi 102) or Bangkok (Inthamara 35). See <a href=\\\"/en/locations/\\\">branch hours and addresses</a> before suppliers dispatch.</p>\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How does export work after procurement?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"<p>When QC is approved, Thai Nexus Source coordinates export via <a href=\\\"/en/international-shipping/\\\">international shipping</a>. Use the <a href=\\\"/en/shipping-calculator/\\\">shipping calculator</a> for freight estimates before you approve dispatch.</p>\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Are there minimum order values?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Sample buys and single-carton proxy orders are welcome. Wholesale programs may qualify for lower per-SKU handling when monthly volume is predictable.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How is pricing structured?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"You see product cost, domestic Thai delivery, procurement fee, and export freight separately before approval. No charge is captured until you confirm the quote in the app. Recurring B2B clients receive tiered handling rates when monthly procurement services Thailand volume is forecast in advance.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Why choose Thai Nexus Source over a standalone buying agent?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"<p>A buying agent stops at purchase. Procurement services thailand on Thai Nexus Source continue through warehousing, consolidation, export documentation, and tracked international delivery - one login and one English-speaking coordinator from factory floor to foreign doorstep.</p>\"\n      }\n    }\n  ]\n}\r\n</script>\r\n"
+        },
+        "elements": []
+      },
+      {
+        "id": "b04a4da",
+        "elType": "widget",
+        "widgetType": "nested-accordion",
+        "settings": {
+          "items": [
+            {
+              "item_title": " What is Thai Nexus Source?",
+              "_id": "b8926a8"
+            },
+            {
+              "item_title": " How do procurement services Thailand work on Thai Nexus Source?",
+              "_id": "07d80dd"
+            },
+            {
+              "item_title": " Can you buy from Lazada, Shopee, or Thai wholesalers?",
+              "_id": "7153698"
+            },
+            {
+              "item_title": " Do procurement services Thailand include quality inspection?",
+              "_id": "2ba4f0d"
+            },
+            {
+              "item_title": " Where are goods stored in Thailand?",
+              "_id": "bca3fe9"
+            },
+            {
+              "item_title": " How does export work after procurement?",
+              "_id": "eb59749"
+            },
+            {
+              "item_title": " Are there minimum order values?",
+              "_id": "98a6fba"
+            },
+            {
+              "item_title": " How is pricing structured?",
+              "_id": "1ac6fcf"
+            },
+            {
+              "item_title": " Why choose Thai Nexus Source over a standalone buying agent?",
+              "_id": "107602c"
+            }
+          ]
+        },
+        "elements": [
+          {
+            "id": "20d3a39",
+            "elType": "container",
+            "settings": {
+              "_title": "What is Thai Nexus Source?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "ed1e1f5",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "b6ca325",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\"><p>Thai Nexus Source is the B2B sourcing and procurement services Thailand desk of Thai Nexus. We purchase from Thai suppliers on your behalf, inspect goods at Hua Hin or Bangkok, and export through the same logistics platform at <a href=\"/en/\">thainexus.co.th</a>.</p></span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "f05a919",
+            "elType": "container",
+            "settings": {
+              "_title": "How do procurement services Thailand work on Tha",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "67424e1",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "6715be4",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\"><p>Submit product details via the <a href=\"https://app.thainexus.co.th/proxypurchase\">sourcing dashboard</a>. We quote, buy locally, receive at our hubs, photograph goods, and ship internationally on your instruction.</p></span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "e0c9d4e",
+            "elType": "container",
+            "settings": {
+              "_title": "Can you buy from Lazada, Shopee, or Thai wholesa",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "3d81a13",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "fc7b782",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\"><p>Yes. The Thai Nexus Source team purchases from marketplaces, brand stores, and factories that require Thai payment rails. Send the listing URL or invoice PDF and we confirm stock before payment.</p></span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "d750de5",
+            "elType": "container",
+            "settings": {
+              "_title": "Do procurement services Thailand include quality",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "ca69c4a",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "4491364",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Every inbound order includes visual inspection, quantity check, and photo set. Advanced QC checklists are available for recurring B2B programs.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "c26d62f",
+            "elType": "container",
+            "settings": {
+              "_title": "Where are goods stored in Thailand?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "0dbdf5b",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "3ac9549",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\"><p>Inventory is received at Thai Nexus Point in Hua Hin (Soi 102) or Bangkok (Inthamara 35). See <a href=\"/en/locations/\">branch hours and addresses</a> before suppliers dispatch.</p></span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "9cfa98f",
+            "elType": "container",
+            "settings": {
+              "_title": "How does export work after procurement?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "188ff75",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "bb85e3d",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\"><p>When QC is approved, Thai Nexus Source coordinates export via <a href=\"/en/international-shipping/\">international shipping</a>. Use the <a href=\"/en/shipping-calculator/\">shipping calculator</a> for freight estimates before you approve dispatch.</p></span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "d395b35",
+            "elType": "container",
+            "settings": {
+              "_title": "Are there minimum order values?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "87c0de1",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "e9fd327",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Sample buys and single-carton proxy orders are welcome. Wholesale programs may qualify for lower per-SKU handling when monthly volume is predictable.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "2cbb78a",
+            "elType": "container",
+            "settings": {
+              "_title": "How is pricing structured?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "e93a964",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "377423a",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">You see product cost, domestic Thai delivery, procurement fee, and export freight separately before approval. No charge is captured until you confirm the quote in the app. Recurring B2B clients receive tiered handling rates when monthly procurement services Thailand volume is forecast in advance.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "2f86553",
+            "elType": "container",
+            "settings": {
+              "_title": "Why choose Thai Nexus Source over a standalone b",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "322019b",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "c336996",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\"><p>A buying agent stops at purchase. Procurement services thailand on Thai Nexus Source continue through warehousing, consolidation, export documentation, and tracked international delivery - one login and one English-speaking coordinator from factory floor to foreign doorstep.</p></span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ]
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "45aa16f",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "__globals__": {
+        "background_color": "globals/colors?id=primary"
+      }
+    },
+    "elements": [
+      {
+        "id": "b4d2780",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Start sourcing with Thai Nexus Source",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 42,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 47,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 37,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "48ad513",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "Tell us what you want to buy in Thailand and where it must land. The Thai Nexus Source team will reply with a clear procurement services Thailand quote covering purchase, QC, and export options.",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "7ebd329",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "16",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "flex_justify_content": "center"
+        },
+        "elements": [
+          {
+            "id": "0226f4d",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Submit Sourcing Request",
+              "link": {
+                "url": "https://app.thainexus.co.th/proxypurchase",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "__globals__": {
+                "background_color": "globals/colors?id=secondary",
+                "button_background_hover_color": "globals/colors?id=primary",
+                "button_text_color": "globals/colors?id=6664088",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "18e1ee7",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "WhatsApp Our Team",
+              "link": {
+                "url": "https://wa.me/message/222T4QU4U3ICF1",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "__globals__": {
+                "button_text_color": "globals/colors?id=6664088",
+                "border_color": "globals/colors?id=6664088",
+                "background_color": "",
+                "button_background_hover_color": "globals/colors?id=secondary",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

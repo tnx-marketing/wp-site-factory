@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/app.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <div>
+          <strong>Design Studio</strong>
+          <small>Enterprise · v2</small>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-btn active" data-view="gallery">Shots</button>
+        <button class="nav-btn" data-view="styles">Design Styles</button>
+        <button class="nav-btn" data-view="agent">Create with AI</button>
+        <button class="nav-btn" data-view="sites">Site DNA</button>
+      </nav>
+      <div class="sidebar-foot">
+        <p id="agent-status-foot">Staff design and SEO here. Owner publishes after approval.</p>
+        <button type="button" id="admin-unlock-btn" class="btn-muted" style="width:100%;margin-top:10px">Unlock publish (owner)</button>
+        <p id="admin-status" class="muted" style="font-size:11px;margin-top:8px"></p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="view-title">Templates</h1>
+          <p id="view-subtitle">Saved designs ready for review</p>
+        </div>
+        <div class="topbar-actions" id="topbar-actions"></div>
+      </header>
+
+      <!-- Gallery -->
+      <section id="gallery-view" class="view active">
+        <div id="template-grid" class="grid"></div>
+        <div id="empty-state" class="empty hidden">
+          <h2>No templates yet</h2>
+          <p>Open <strong>Create with AI</strong> and describe the page you want. Or seed a style first.</p>
+        </div>
+      </section>
+
+      <!-- Design Styles -->
+      <section id="styles-view" class="view">
+        <div class="styles-layout">
+          <div class="styles-list-panel">
+            <div class="panel-head">
+              <h2>Design Styles</h2>
+              <button id="new-style-btn" class="btn-sm">New style</button>
+            </div>
+            <div id="styles-list"></div>
+            <div class="assign-block">
+              <h3>Assign to website</h3>
+              <div class="assign-row">
+                <select id="assign-site"></select>
+                <select id="assign-style"></select>
+                <button id="assign-btn" class="btn-sm">Assign</button>
+              </div>
+              <ul id="assignments-list" class="assignments"></ul>
+            </div>
+          </div>
+          <div class="styles-detail-panel editor-panel" id="style-detail">
+            <p class="muted">Select a style to view tokens and widget library.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Agent -->
+      <section id="agent-view" class="view">
+        <div class="agent-layout">
+          <div class="agent-chat">
+            <div class="agent-head">
+              <h2>Design Agent</h2>
+              <span id="agent-model-badge" class="badge draft">Loading...</span>
+            </div>
+            <div id="agent-messages" class="agent-messages"></div>
+            <form id="agent-form" class="agent-form">
+              <label>
+                <span>Website</span>
+                <select id="agent-site" required></select>
+              </label>
+              <label>
+                <span>Design style</span>
+                <select id="agent-style"></select>
+              </label>
+              <textarea id="agent-prompt" rows="4" placeholder="Describe the page you want. Example: B2B procurement landing for Thai Nexus Source with hero, 4 pillars, timeline, FAQ, and CTA." required></textarea>
+              <button type="submit" class="btn-create">Create page</button>
+            </form>
+          </div>
+          <div class="agent-hints">
+            <h3>How it works</h3>
+            <ol>
+              <li>Pick a website and its assigned design style (tokens + widgets).</li>
+              <li>Describe the page in plain English - the agent thinks through layout for you.</li>
+              <li>Opus builds the full HTML shot when <code>ANTHROPIC_API_KEY</code> is in <code>.env</code>.</li>
+              <li>Open the shot, switch Desktop / Tablet / Mobile, leave comments, iterate.</li>
+              <li>When approved, ask Cursor to deploy to WordPress Elementor.</li>
+            </ol>
+            <h3>Widget library includes</h3>
+            <p class="muted">Buttons (primary, secondary, ghost), nav, hero centered/split, card grids, bento, stats, timeline, FAQ, pricing, CTA, footer - all token-driven.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Site DNA -->
+      <section id="sites-view" class="view">
+        <div class="styles-layout">
+          <div class="styles-list-panel">
+            <div class="panel-head"><h2>Sites</h2></div>
+            <div id="sites-list"></div>
+          </div>
+          <div class="styles-detail-panel editor-panel" id="dna-editor">
+            <p class="muted">Select a site to edit its DNA - brand voice, colors, typography.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Full-screen canvas for template preview -->
+  <div id="canvas-overlay" class="canvas-overlay hidden">
+    <header class="canvas-toolbar">
+      <div class="canvas-title">
+        <button id="canvas-close" class="icon-btn" aria-label="Close">←</button>
+        <div>
+          <p class="eyebrow" id="canvas-site"></p>
+          <h2 id="canvas-title"></h2>
+        </div>
+      </div>
+      <div class="viewport-switcher" role="tablist">
+        <button type="button" class="vp-btn active" data-viewport="desktop">Desktop · 1440</button>
+        <button type="button" class="vp-btn" data-viewport="tablet">Tablet · 768</button>
+        <button type="button" class="vp-btn" data-viewport="mobile">Mobile · 390</button>
+      </div>
+      <select id="canvas-status">
+        <option value="draft">Draft</option>
+        <option value="review">In review</option>
+        <option value="approved">Approved</option>
+      </select>
+      <button type="button" id="canvas-delete" class="btn-danger" title="Delete shot">Delete</button>
+    </header>
+    <div class="canvas-body">
+      <div class="canvas-preview-area">
+        <div id="device-shell" class="device-shell" data-viewport="desktop">
+          <iframe id="canvas-frame" title="Template preview"></iframe>
+        </div>
+      </div>
+      <aside class="canvas-sidebar">
+        <div id="canvas-redesign-mount"></div>
+        <hr class="sidebar-divider" />
+        <h3>Publish workflow</h3>
+        <p class="muted" style="font-size:12px;margin-bottom:10px">Staff design and set SEO here. Only the owner publishes live after approval.</p>
+        <div class="field">
+          <label>Target page</label>
+          <select id="deploy-page-mode">
+            <option value="existing">Existing WordPress page</option>
+            <option value="new">New page (create on publish)</option>
+          </select>
+        </div>
+        <div id="deploy-existing-fields">
+          <div class="field">
+            <label for="deploy-post-id">WordPress post ID</label>
+            <input id="deploy-post-id" type="number" placeholder="e.g. 5095" />
+          </div>
+        </div>
+        <div id="deploy-new-fields" class="hidden">
+          <div class="field">
+            <label for="deploy-new-title">New page title</label>
+            <input id="deploy-new-title" type="text" placeholder="Contact Us" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="deploy-slug">Slug</label>
+          <input id="deploy-slug" type="text" placeholder="contact-us" />
+        </div>
+        <div class="field">
+          <label for="deploy-canonical">Canonical path</label>
+          <input id="deploy-canonical" type="text" placeholder="/contact-us/" />
+        </div>
+        <div class="field">
+          <label for="deploy-seo-title">SEO title</label>
+          <input id="deploy-seo-title" type="text" />
+        </div>
+        <div class="field">
+          <label for="deploy-seo-keyword">Focus keyword</label>
+          <input id="deploy-seo-keyword" type="text" />
+        </div>
+        <div class="field">
+          <label for="deploy-seo-desc">Meta description</label>
+          <textarea id="deploy-seo-desc" rows="2"></textarea>
+        </div>
+        <div class="field">
+          <label for="deploy-review-note">Note for reviewer (optional)</label>
+          <textarea id="deploy-review-note" rows="2" placeholder="Ready for publish - contact page refresh"></textarea>
+        </div>
+        <p id="deploy-live-link" class="muted" style="font-size:12px"></p>
+        <button type="button" id="deploy-submit-btn" class="btn-save" style="width:100%;margin-bottom:8px">Submit for approval</button>
+        <button type="button" id="deploy-apply-btn" class="btn-save hidden" style="width:100%;margin-bottom:20px">Publish to WordPress</button>
+        <p id="deploy-admin-hint" class="muted" style="font-size:11px">Owner: unlock publish in the sidebar footer.</p>
+        <hr class="sidebar-divider" />
+        <h3>Comments</h3>
+        <select id="canvas-comment-section">
+          <option value="">Whole page</option>
+        </select>
+        <ul id="canvas-comment-list"></ul>
+        <form id="canvas-comment-form" class="comment-form">
+          <input id="canvas-comment-author" type="text" value="Pawel" />
+          <textarea id="canvas-comment-text" rows="3" placeholder="Feedback on this viewport..."></textarea>
+          <button type="submit">Post comment</button>
+        </form>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>

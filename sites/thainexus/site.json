@@ -1,0 +1,23 @@
+{
+  "id": "thainexus",
+  "name": "Thai Nexus",
+  "url": "https://thainexus.co.th",
+  "mcp_server": "elementor-mcp",
+  "mu_plugin_namespace": "thainexus/v1",
+  "language": "en",
+  "brand_voice": "Thailand logistics, mailbox, forwarding, shipping, and expat services - English-first, Hua Hin and Bangkok",
+  "design_reference": "sites/thainexus/design-reference-pages.json",
+  "locations": "sites/thainexus/locations.json",
+  "topic_clusters": "sites/thainexus/topic-clusters.json",
+  "llms_txt": "sites/thainexus/llms.txt",
+  "exports_dir": "sites/thainexus/exports",
+  "builds_dir": "sites/thainexus/builds",
+  "seo_min_score": 80,
+  "seo_target_score": 95,
+  "seo_gate": {
+    "min_internal_links": 3,
+    "min_external_links": 1,
+    "long_form_words": 2500,
+    "standard_words": 600
+  }
+}

@@ -1,0 +1,76 @@
+---
+description: Booty Center crawlability, Rank Math SEO, and agent discoverability (bootycenter.com only)
+alwaysApply: false
+---
+
+# Booty Center Crawlability and Discoverability
+
+Apply when optimizing **bootycenter.com** for Google, Rank Math, and browsing/AI agents.
+
+Site config: `sites/bootycenter/site.json`. Design + SEO together: `bootycenter-content-design.mdc`.
+
+## SEO score policy
+
+- **Minimum publish score:** 90
+- **Target score:** 100 (as achieved on `/glute-expert-coaches/`, post **871**)
+- Score is earned through on-page signals, not meta-only changes. After Elementor import, wait for `post_content` sync before recalculating.
+
+### Rank Math signal checklist (post 871 pattern)
+
+| Signal | Requirement |
+|--------|-------------|
+| Focus keyword | In title, description, slug (hyphenated), first 10% of body, 3+ times in content, at least one H2 |
+| Title | 30-60 chars; include a number and power word (e.g. Proven, Complete, Ultimate) where natural |
+| Length | 2,500+ words on pillar/guide pages |
+| Links | Relative internal (`/shop/`, `/articles/`) + external authority (ACSM, ISSA, etc.) |
+| Images | Featured image set; alt text includes focus keyword on hero or first content image |
+| Robots | `index, follow` + canonical URL |
+| Density | ~0.3-2.5% for focus keyword |
+
+API: `POST /wp-json/thainexus/v1/rankmath-optimize/{id}` then `POST /wp-json/thainexus/v1/recalculate-seo/{id}`, then **`python3 scripts/seo_publish_gate.py {id} --site bootycenter`**. Never pass `score: 100` unless gate passes.
+
+## Semantic HTML
+
+- One H1 (hero). Section titles H2. Card/coach names H2. FAQ questions H3.
+- Never skip heading levels.
+- No icon-only blocks without readable sentences for crawlers.
+- Internal links: descriptive anchor text ("personalized glute training homepage", not "click here").
+
+## Structured data
+
+- Use Rank Math schema where relevant (`/wp-json/rankmath/v1/updateSchemas`).
+- FAQ sections: visible accordion or text-editor HTML must match FAQPage JSON-LD exactly. No duplicate FAQPage on one URL.
+
+| Page type | Schema |
+|-----------|--------|
+| Homepage / program | WebPage + Organization |
+| Coaches / about | AboutPage or WebPage + Person mentions |
+| Long-form guide | Article + FAQPage + BreadcrumbList |
+| Shop adjacent | WebPage + BreadcrumbList |
+
+## AI and browsing agents
+
+- First paragraph: **who** (Booty Center), **what** (glute expert coaching), **where** (online + in-person, global clients).
+- Plain entity names: "glute expert", "personalized glute training", "fitness coaches".
+- Avoid hiding facts in tabs-only or image-only sections.
+- Add or update `/llms.txt` on bootycenter.com when publishing pillars (coaches, programs, shop hub).
+
+## Technical checks
+
+- Sitemap: Rank Math `sitemap_index.xml` after publish.
+- `robots.txt`: allow crawling.
+- Canonical: one URL per page; 301 old slugs after slug changes (e.g. `coach-panel` -> `glute-expert-coaches`).
+- NitroPack: critical copy must be in initial HTML (Elementor server-side render).
+- Wordfence: whitelist `/wp-json/mcp/*`, `/wp-json/thainexus/v1/*`, `/wp-json/rankmath/v1/*`.
+
+## Design + SEO integration (non-negotiable)
+
+SEO content ships as **designed Elementor bands**, not raw text dumps:
+
+1. **Intro band** - `#F5FDEF`, H2 with keyword, 2 short paragraphs, internal links
+2. **Core designed content** - cloned from reference (cards, coaches, programs)
+3. **Credentials / proof band** - icon-list or text on mint background
+4. **FAQ band** - H3 questions, visible answers
+5. **CTA band** - H2 + button or text links to `/`
+
+If score is below 90 after recalculate, add content inside existing band styles - never publish a plain HTML wall.

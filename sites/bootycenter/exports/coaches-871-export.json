@@ -1,0 +1,2233 @@
+{
+  "json": [
+    {
+      "id": "c6bd992",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0"
+        },
+        "content_width": "full",
+        "padding": {
+          "unit": "px",
+          "top": "0",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": true
+        }
+      },
+      "elements": [
+        {
+          "id": "c336fab",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 100
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "2d25ac0",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://bootycenter.com/wp-content/uploads/2025/12/BC-Coach-Panel-Hero-Image.webp",
+                  "id": 874,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full"
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "e8533c8",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center"
+      },
+      "elements": [
+        {
+          "id": "f692844",
+          "elType": "widget",
+          "settings": {
+            "title": "Meet the World-Class Experts Behind Your Transformation",
+            "header_size": "h1",
+            "align": "center",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto Condensed",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 60,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 48,
+              "sizes": []
+            },
+            "typography_font_weight": "500",
+            "typography_line_height": {
+              "unit": "px",
+              "size": 60,
+              "sizes": []
+            },
+            "_padding_widescreen": {
+              "unit": "px",
+              "top": "0",
+              "right": "60",
+              "bottom": "0",
+              "left": "60",
+              "isLinked": false
+            },
+            "_padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": true
+            },
+            "__globals__": {
+              "typography_typography": "",
+              "title_color": "globals/colors?id=secondary"
+            },
+            "_animation": "fadeInUp"
+          },
+          "elements": [],
+          "widgetType": "heading"
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "b26ac2f",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0"
+        },
+        "background_background": "classic",
+        "background_color_b": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "10",
+          "bottom": "50",
+          "left": "10",
+          "isLinked": false
+        },
+        "__globals__": {
+          "background_color": ""
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "50",
+          "right": "10",
+          "bottom": "50",
+          "left": "10",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "51b7781",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            },
+            "flex_direction_laptop": "column"
+          },
+          "elements": [
+            {
+              "id": "db73432",
+              "elType": "widget",
+              "settings": {
+                "title": "Navid Moravej",
+                "align": "left",
+                "title_color": "#111827",
+                "__globals__": {
+                  "typography_typography": "",
+                  "title_color": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "px",
+                  "size": 55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "27a58b5",
+              "elType": "widget",
+              "settings": {
+                "title": "CEO & Founder\n",
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "-10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "__globals__": {
+                  "typography_typography": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto Condensed",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "title_color": "#FFBAA7",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "035404a",
+              "elType": "widget",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-facebook",
+                      "library": "fa-brands"
+                    },
+                    "_id": "d30f2f1",
+                    "link": {
+                      "url": "https://www.facebook.com/navid.mj",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  },
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "ac34eb9",
+                    "link": {
+                      "url": "https://www.instagram.com/nvd.mj/",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "item_icon_primary_color": "#C13584",
+                    "__globals__": {
+                      "item_icon_primary_color": ""
+                    }
+                  }
+                ],
+                "align": "left",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "icon_primary_color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "social-icons"
+            },
+            {
+              "id": "b5092cc",
+              "elType": "widget",
+              "settings": {
+                "text": "Divider",
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 5,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "divider"
+            },
+            {
+              "id": "ac41186",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>As President, CEO, and Chairman of Booty Center, Navid Moravej brings over 20 years of extensive and multifaceted expertise in the fitness, wellness, and sports science industries. His foundation in exercise physiology and sports science is supported by academic excellence, including advanced studies at Stanford Medical School in Exercise Physiology, Harvard Medical School in Pharmaceutical and Human Physiology, and a PhD-level research focus in Sports Science. This rigorous academic training is complemented by his real-world experience, working hands-on with some of the world's most elite athletes, including Mr. and Ms. Olympia competitors, UFC fighters, and other top-tier professionals. He is also a World qualifier at Spartan Race!</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "4494c74",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            },
+            "flex_justify_content_laptop": "center",
+            "animation": "fadeInRight"
+          },
+          "elements": [
+            {
+              "id": "b940ad6",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://bootycenter.com/wp-content/uploads/2025/12/Navid-Image.jpg",
+                  "id": 886,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "right",
+                "width": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "d79c612",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "100"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "dbe5573",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>In 2022, he successfully launched a prototypical program at Tiger Muay Thai in Southeast Asia, a globally recognized fitness facility. This unique program focused on glutes and lower body training quickly became a favorite among fitness enthusiasts, drawing over 95% of clients from across the globe for a one-of-a-kind training experience. The program's overwhelming success in international fitness tourism speaks to his ability to create high-impact fitness solutions that transcend geographic and cultural boundaries.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "5b4199c",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1732965181569\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>In addition to his leadership in the fitness industry, Navid Moravej is a Certified Glute Expert and an advocate for evidence-based fitness and nutrition practices, striving to integrate cutting-edge scientific research into every aspect of training and product development. His vision for advancing industry standards and providing education to professionals and fitness enthusiasts makes him a transformative figure in modern fitness. Navid's unwavering commitment to improving human health, body mechanics, and overall wellness has positioned him as an industry leader blending scientific expertise, business acumen, and a passion for athletic performance.\u00a0</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "__globals__": {
+                  "link_color": ""
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "03b7353",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1732965181569\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>Throughout his career, Navid has consistently demonstrated exceptional leadership, operational insight, and strategic business development. He has served in senior leadership positions such as Managing Director and VP of Sales and Marketing for well-known fitness organizations, including LA Fitness, Tiger Muay Thai, Steve Nash Fitness, GoodLife, Extreme Fitness, and 24 Hour Fitness. His leadership roles have not only included day-to-day operations but also spearheading efforts in market expansion, product development, and growth strategies for these global brands.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "eb3b665",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1732965181569\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><div id=\"container-widget-1732965181571\" class=\"grid-row column-reverse stretched-mobile stretched-tablet\" data-type=\"Container\" data-delay=\"\"><div class=\"grid-content \"><div class=\"grid-column \"><div class=\"widget-row \"><div id=\"text-widget-1732965181565\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>Navid Moravej is also the founder of the Booty Center and a highly regarded Glutes Specialist, blending scientific fitness methodology with hands-on training. His specialized knowledge and innovation in glutes training have earned him a reputation as one of the leading experts in the field. Beyond his professional ventures, Navid actively supports the broader fitness community, frequently engaging with and contributing insights to the online <a href=\"https://www.reddit.com/r/GluteTraining/\">glute training</a> community to help enthusiasts worldwide achieve science-backed results.</p></div></div></div></div></div></div></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "link_color": "#F68F72",
+                "__globals__": {
+                  "link_color": ""
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "dba3d1e",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0"
+        },
+        "flex_direction_laptop": "row",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color_b": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "10",
+          "bottom": "50",
+          "left": "10",
+          "isLinked": false
+        },
+        "__globals__": {
+          "background_color": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "785fc18",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            },
+            "animation": "fadeInLeft"
+          },
+          "elements": [
+            {
+              "id": "ff0bf51",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://bootycenter.com/wp-content/uploads/2025/12/Maryam-Bamdad-Image.jpg",
+                  "id": 911,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "right",
+                "width": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "acd9312",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "06a36a1",
+              "elType": "widget",
+              "settings": {
+                "title": "Maryam Bamdad",
+                "align": "left",
+                "title_color": "#111827",
+                "__globals__": {
+                  "typography_typography": "",
+                  "title_color": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "px",
+                  "size": 55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "937fd20",
+              "elType": "widget",
+              "settings": {
+                "title": "IFBB Pro",
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "-10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "__globals__": {
+                  "typography_typography": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto Condensed",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "title_color": "#FFBAA7",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "bd640c6",
+              "elType": "widget",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "ac34eb9",
+                    "link": {
+                      "url": "https://www.instagram.com/maryam_ifbbpro",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  }
+                ],
+                "align": "left",
+                "icon_primary_color": "#C13584",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "icon_primary_color": ""
+                }
+              },
+              "elements": [],
+              "widgetType": "social-icons"
+            },
+            {
+              "id": "7c762d6",
+              "elType": "widget",
+              "settings": {
+                "text": "Divider",
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 5,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "divider"
+            },
+            {
+              "id": "d10374e",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Maryam\u2019s fitness journey began in 2013 when she weighed over 200 pounds. After six months of dedication to training and disciplined nutrition, she lost 70 pounds naturally. This transformation sparked her passion for bodybuilding, and in 2014, she entered her first competition. From there, she went on to earn multiple Canadian National Championship titles and her pro card in Italy in 2018. Maryam continued to excel, securing prestigious titles across Canada, the U.S., and Europe, and reached a milestone in 2020 by qualifying for and competing in both the Arnold Classic and Olympia\u2014two of bodybuilding\u2019s most renowned stages.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "3f91e97",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "100"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "991cd5c",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>Alongside her bodybuilding career, Maryam is a senior IT engineer, bringing a unique combination of technical expertise and strategic thinking to everything she does. Her problem-solving skills, discipline, and focus in the tech world seamlessly translate to her approach to fitness and coaching.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "e227fa4",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1732965181569\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><div id=\"container-widget-1731600424933\" class=\"grid-row bg-color-primary stretched-mobile stretched-tablet\" data-type=\"Container\" data-delay=\"\"><div class=\"grid-content \"><div class=\"grid-column \"><div class=\"widget-row \"><div id=\"text-widget-1732965181596\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>At Booty Center, Maryam combines her professional knowledge, personal transformation, and competitive experience to inspire and guide others. Her journey is a testament to the power of perseverance, hard work, and balancing multiple passions. Maryam is committed to helping members reach their goals through a holistic approach, blending strength, strategy, and dedication.</p></div></div></div></div></div></div></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "be2e9ea",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0"
+        },
+        "flex_direction_laptop": "row",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color_b": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "10",
+          "bottom": "50",
+          "left": "10",
+          "isLinked": false
+        },
+        "__globals__": {
+          "background_color": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "b021616",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "02cd027",
+              "elType": "widget",
+              "settings": {
+                "title": "Alireza",
+                "align": "left",
+                "title_color": "#111827",
+                "__globals__": {
+                  "typography_typography": "",
+                  "title_color": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "px",
+                  "size": 55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "077f6ac",
+              "elType": "widget",
+              "settings": {
+                "title": "IFBB Pro ",
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "-10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "__globals__": {
+                  "typography_typography": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto Condensed",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "title_color": "#FFBAA7",
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "974df3d",
+              "elType": "widget",
+              "settings": {
+                "title": " Co-Founder & MD\n",
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "-10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "__globals__": {
+                  "typography_typography": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto Condensed",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "title_color": "#FFBAA7",
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "63f985b",
+              "elType": "widget",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "ac34eb9",
+                    "link": {
+                      "url": "https://www.instagram.com/alirezashirin.ifbbpro",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  }
+                ],
+                "align": "left",
+                "icon_primary_color": "#C13584",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "icon_primary_color": ""
+                },
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "social-icons"
+            },
+            {
+              "id": "fbdf5fc",
+              "elType": "widget",
+              "settings": {
+                "text": "Divider",
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 5,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "color": "globals/colors?id=primary"
+                }
+              },
+              "elements": [],
+              "widgetType": "divider"
+            },
+            {
+              "id": "6083b39",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Alireza is a highly accomplished co-founder of Booty Center, bringing over 17 years of expertise in bodybuilding, fitness, and sports science to the company. With a robust foundation in exercise physiology, Alireza holds academic qualifications in coaching, online coaching, glute training, and nutrition, acquired from prestigious institutions such as ISSA College. Additionally, he holds a Specialist Phlebotomy Certification from NHCO, along with certifications in EQAS External Quality Assurance and Scientific Pathology from Phlebotomy School.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "545efbe",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "3b81095",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://bootycenter.com/wp-content/uploads/2025/12/Alireza-Image.jpg",
+                  "id": 939,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "right",
+                "width": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "f085513",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "100"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "c1be0e2",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>Before establishing Booty Center, Alireza built a remarkable athletic and professional career. Holding the title of IFBB Pro speaks by itself! He achieved notable victories in Asia and the United States, including three-time overall champion at the NPC Colorado Championship, four-time runner-up in North America, and two top-four finishes in the Olympia Amateur competition. In 2023, he was recognized as the first-place winner of the Natural Worldwide Ben Weider Championship.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "994f84c",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>Alireza\u2019s industry knowledge and entrepreneurial drive fuel Booty Center\u2019s strategic growth initiatives, from expanding operations to exploring innovative collaborations within the health and wellness sector. His senior-level experience includes consulting for major fitness brands and advising on growth strategies, operational efficiency, and market expansion. Through Booty Center, Alireza is committed to setting new standards in glute training and holistic fitness, aiming to position the brand as a leader in specialized fitness solutions.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "0777de4",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0"
+        },
+        "flex_direction_laptop": "row",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color_b": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "10",
+          "bottom": "50",
+          "left": "10",
+          "isLinked": false
+        },
+        "__globals__": {
+          "background_color": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "cce35ce",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "fedaa9a",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://bootycenter.com/wp-content/uploads/2025/12/Paul-Wu-Image.jpg",
+                  "id": 946,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "right",
+                "width": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "e7c3456",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "6aa85f1",
+              "elType": "widget",
+              "settings": {
+                "title": "Paul Wu",
+                "align": "left",
+                "title_color": "#111827",
+                "__globals__": {
+                  "typography_typography": "",
+                  "title_color": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "px",
+                  "size": 55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "217d329",
+              "elType": "widget",
+              "settings": {
+                "title": "Strategic Online Growth Advisor\n",
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "-10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "__globals__": {
+                  "typography_typography": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto Condensed",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "title_color": "#FFBAA7",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "42eee59",
+              "elType": "widget",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "ac34eb9",
+                    "link": {
+                      "url": "https://www.instagram.com/grow_with_paul",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "item_icon_primary_color": "#C13584"
+                  },
+                  {
+                    "social_icon": {
+                      "value": "fab fa-facebook",
+                      "library": "fa-brands"
+                    },
+                    "link": {
+                      "url": "https://www.facebook.com/growwithpaulwu",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "_id": "c2722cd"
+                  }
+                ],
+                "align": "left",
+                "icon_primary_color": "#FFBAA7",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "icon_primary_color": ""
+                },
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "social-icons"
+            },
+            {
+              "id": "74f0690",
+              "elType": "widget",
+              "settings": {
+                "text": "Divider",
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 5,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "divider"
+            },
+            {
+              "id": "589c853",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Paul Wu brings over 20 years of experience as a fitness enthusiast and 17 years of expertise in online business, making him a valuable part of Booty Centre as a Strategic Online Growth Advisor. With a proven track record of building and scaling businesses, including one generating 8-figure monthly turnover, Paul specializes in creating high-converting fitness websites, designing sales funnels, and optimizing digital marketing strategies to help fitness professionals succeed.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "e3aaa2b",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>At Booty Centre, Paul focuses on improving the online systems that attract new clients and keep current ones engaged. By implementing tools like client management systems, automated email campaigns, and membership websites, he ensures Booty Centre has a strong, efficient digital platform to support its personalized glute and body transformation programs. His strategies make it easier for clients to connect with Booty Centre, book sessions, and stay committed to their fitness goals.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "1ae336d",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "100"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "animation": "fadeInUp"
+          },
+          "elements": [
+            {
+              "id": "6340ab5",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><div id=\"container-widget-1732965181617\" class=\"grid-row bg-color-secondary1 stretched-mobile stretched-tablet\" data-type=\"Container\" data-delay=\"\"><div class=\"grid-content \"><div class=\"grid-column \"><div class=\"widget-row \"><div id=\"text-widget-1732965181556\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>Through his role, Booty Centre benefits from cutting-edge techniques in online growth, helping the program reach more people and deliver better results. Paul\u2019s expertise aligns with Booty Centre\u2019s vision to transform lives through fitness, while his connection to Gymfao brings insights from a leading platform that helps fitness professionals grow their businesses online.</p></div></div></div></div></div></div></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "b38d93e",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0"
+        },
+        "flex_direction_laptop": "row",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color_b": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "10",
+          "bottom": "50",
+          "left": "10",
+          "isLinked": false
+        },
+        "__globals__": {
+          "background_color": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "f6e9d80",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "5340efc",
+              "elType": "widget",
+              "settings": {
+                "title": "Lida",
+                "align": "left",
+                "title_color": "#111827",
+                "__globals__": {
+                  "typography_typography": "",
+                  "title_color": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "px",
+                  "size": 55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "8bbde8f",
+              "elType": "widget",
+              "settings": {
+                "title": "Medical & Sports Nutritionist\u200b",
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "-10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "__globals__": {
+                  "typography_typography": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto Condensed",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "title_color": "#FFBAA7",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "b681c23",
+              "elType": "widget",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "ac34eb9",
+                    "link": {
+                      "url": "https://www.instagram.com/lidafitlife",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "item_icon_primary_color": "#C13584"
+                  }
+                ],
+                "align": "left",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "icon_primary_color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "social-icons"
+            },
+            {
+              "id": "e932679",
+              "elType": "widget",
+              "settings": {
+                "text": "Divider",
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 5,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "divider"
+            },
+            {
+              "id": "1c72f47",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Lida has been immersed in the bodybuilding industry for over 22 years. Her competitive journey began in 2014 when she started competing in various divisions, with her most recent appearance as a figure competitor in the IFBB Pro League Australia in 2022. Throughout her career, Lida has continuously refined her skills and deepened her expertise, earning a Certificate IV in Fitness and establishing herself as a professional personal trainer and coach with a remarkable track record of transforming clients\u2019 bodies.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "19eda7e",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>In addition to her coaching expertise, Lida is also a certified medical and sports nutritionist. She has helped many clients overcome nutritional challenges and achieve their fitness goals through a combination of personalized coaching and effective nutrition strategies.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInLeft"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "e335d9c",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "50"
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            },
+            "animation": "fadeInRight"
+          },
+          "elements": [
+            {
+              "id": "108311d",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://bootycenter.com/wp-content/uploads/2025/12/Lida-Image.jpg",
+                  "id": 960,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "right",
+                "width": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "483a898",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": "100"
+            },
+            "margin": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "59bfd0b",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>At Booty Center, Lida brings a wealth of knowledge and experience to help members reach their full potential. Her passion for fitness, dedication to results, and holistic approach to training and nutrition make her a trusted mentor and guide for those seeking to transform their bodies and their lives.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "a329285",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+          "unit": "px",
+          "size": 0,
+          "column": "0",
+          "row": "0"
+        },
+        "flex_direction_laptop": "row",
+        "flex_align_items": "center",
+        "background_background": "classic",
+        "background_color_b": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "50",
+          "right": "10",
+          "bottom": "100",
+          "left": "10",
+          "isLinked": false
+        },
+        "__globals__": {
+          "background_color": ""
+        }
+      },
+      "elements": [
+        {
+          "id": "413f480",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 40
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            }
+          },
+          "elements": [
+            {
+              "id": "b88cc73",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://bootycenter.com/wp-content/uploads/2025/12/IMG_3981-1601537.webp",
+                  "id": 970,
+                  "size": "",
+                  "alt": "",
+                  "source": "library"
+                },
+                "image_size": "full",
+                "align": "right",
+                "width": {
+                  "unit": "%",
+                  "size": 100,
+                  "sizes": []
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                }
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": true
+        },
+        {
+          "id": "a473d9d",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 60
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": "",
+              "sizes": []
+            },
+            "_flex_size": "none",
+            "_element_width": "initial"
+          },
+          "elements": [
+            {
+              "id": "becd57a",
+              "elType": "widget",
+              "settings": {
+                "title": "Ali",
+                "align": "left",
+                "title_color": "#111827",
+                "__globals__": {
+                  "typography_typography": "",
+                  "title_color": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 48,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 60,
+                  "sizes": []
+                },
+                "typography_line_height_mobile": {
+                  "unit": "px",
+                  "size": 55,
+                  "sizes": []
+                },
+                "typography_letter_spacing": {
+                  "unit": "px",
+                  "size": -1.2,
+                  "sizes": []
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "1a543a1",
+              "elType": "widget",
+              "settings": {
+                "title": "Elite Program Design Coach & Hypertrophy Expert",
+                "align": "left",
+                "_margin": {
+                  "unit": "px",
+                  "top": "-10",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "__globals__": {
+                  "typography_typography": ""
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto Condensed",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 30,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "title_color": "#FFBAA7",
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "ae1a4f3",
+              "elType": "widget",
+              "settings": {
+                "social_icon_list": [
+                  {
+                    "social_icon": {
+                      "value": "fab fa-instagram",
+                      "library": "fa-brands"
+                    },
+                    "_id": "ac34eb9",
+                    "link": {
+                      "url": "https://www.instagram.com/ali.saaaheb",
+                      "is_external": "true",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    }
+                  }
+                ],
+                "align": "left",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "icon_primary_color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "social-icons"
+            },
+            {
+              "id": "19e768b",
+              "elType": "widget",
+              "settings": {
+                "text": "Divider",
+                "weight": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "gap": {
+                  "unit": "px",
+                  "size": 5,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "divider"
+            },
+            {
+              "id": "ed0b910",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Ali\u2019s journey in the fitness industry began at the age of 16, earning his Personal Trainer (PT) certification from ISSA. By 25, he had achieved multiple milestones, including a CSCS coaching and a Nutritionist certification from ISSA. He has also completed specialized training in biomechanics under Conor Harris, studied hypertrophy through JBU, Also he has undergone injury rehabilitation training with David Grey, and has attended advanced courses with some of the world\u2019s leading experts in exercise science.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "23500ad",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>With over a decade of experience, Ali has worked with more than 500 athletes across all levels, from beginners to professionals, specializing in hypertrophy training. His expertise extends to functional training, having worked with over 100 athletes, including beginners and professionals up to nationals and international level. Ali has also designed specialized training programs for women aiming to compete, as well as rehabilitation plans for injured athletes and elderly individuals.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "614cf55",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>In addition to his coaching and training experience, Ali has successfully conducted over 13 training workshops in the past six years and has completed a specialized course in designing training and nutrition cycles for women through J3U, where he ranked 93.</p></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "a828e6d",
+              "elType": "widget",
+              "settings": {
+                "editor": "<div class=\"grid-column justify-flex-start \"><div class=\"widget-row \"><div id=\"text-widget-1731600424929\" class=\"widget widgetResponsive textWidget col16\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><div id=\"container-widget-1732965181617\" class=\"grid-row bg-color-secondary1 stretched-mobile stretched-tablet\" data-type=\"Container\" data-delay=\"\"><div class=\"grid-content \"><div class=\"grid-column \"><div class=\"widget-row \"><div id=\"text-widget-1732965181556\" class=\"widget widgetResponsive textWidget col20\" data-type=\"TextWidget\" data-delay=\"\" data-animation-duration=\"\" data-animation-delay=\"\" data-animation=\"lazyAnimation-\"><div class=\"text-widget-content\"><p>Ali brings over 10 years of professional coaching experience to Booty Center, combining his extensive academic background, practical knowledge, and dedication to delivering exceptional results for every individual he works with.</p></div></div></div></div></div></div></div></div></div></div>",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 20,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "_animation": "fadeInRight"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    }
+  ]
+}

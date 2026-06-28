@@ -1,0 +1,20 @@
+{
+  "id": "bootycenter",
+  "name": "Booty Center",
+  "url": "https://bootycenter.com",
+  "mcp_server": "elementor-mcp-bootycenter",
+  "mu_plugin_namespace": "thainexus/v1",
+  "language": "en",
+  "brand_voice": "Premium women's glute training - science-backed, personalized, confident without hype",
+  "design_reference": "sites/bootycenter/design-reference-pages.json",
+  "exports_dir": "sites/bootycenter/exports",
+  "redirects": "sites/bootycenter/redirects.json",
+  "seo_min_score": 90,
+  "seo_target_score": 100,
+  "seo_gate": {
+    "min_internal_links": 3,
+    "min_external_links": 1,
+    "long_form_words": 2500,
+    "standard_words": 600
+  }
+}

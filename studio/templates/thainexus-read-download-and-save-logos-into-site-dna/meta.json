@@ -1,0 +1,37 @@
+{
+  "title": "read, download and save logos into site dna",
+  "site_id": "thainexus",
+  "status": "draft",
+  "created_at": "2026-06-27T18:39:08+00:00",
+  "updated_at": "2026-06-27T18:39:08+00:00",
+  "sections": [
+    "nav",
+    "hero",
+    "trust",
+    "offerings",
+    "stats",
+    "pricing",
+    "cta",
+    "footer",
+    "features",
+    "process",
+    "faq"
+  ],
+  "notes": "Created by studio agent (opus). Style: thainexus-logistics-pro. Prompt: read, download and save logos into site dna",
+  "palette": {
+    "brand": "#272262",
+    "accent": "#BF1E2E",
+    "ink": "#272262",
+    "body": "#454545",
+    "muted": "#6B7280",
+    "bg": "#FFFFFF",
+    "surface": "#F1F4F8",
+    "surface_alt": "#F9F9F9",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "thainexus-read-download-and-save-logos-into-site-dna",
+  "style_id": "thainexus-logistics-pro",
+  "agent_engine": "opus"
+}

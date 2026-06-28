@@ -1,0 +1,42 @@
+{
+  "name": "Booty Center Premium Flat",
+  "description": "Mint bands, pink CTAs, Roboto Condensed + Open Sans. Flat, high-contrast fitness premium.",
+  "created_at": "2026-06-25T12:00:00+00:00",
+  "updated_at": "2026-06-27T18:31:07+00:00",
+  "tokens": {
+    "color": {
+      "brand": "#FF0080",
+      "ink": "#111827",
+      "body": "#4B5563",
+      "muted": "#9CA3AF",
+      "bg": "#FFFFFF",
+      "surface": "#F8F9FA",
+      "surface_alt": "#FFFFFF",
+      "border": "#E5E7EB",
+      "on_brand": "#FFFFFF"
+    },
+    "font": {
+      "heading": "\"Roboto Condensed\", system-ui, sans-serif",
+      "body": "\"Open Sans\", system-ui, sans-serif",
+      "accent": "\"ABeeZee\", system-ui, sans-serif"
+    },
+    "radius": {
+      "sm": "6px",
+      "md": "10px",
+      "lg": "16px",
+      "pill": "999px"
+    },
+    "space": {
+      "section_y": "80px",
+      "section_x": "24px",
+      "container": "1400px"
+    },
+    "type": {
+      "h1": "56px",
+      "h2": "40px",
+      "h3": "20px",
+      "body": "18px",
+      "small": "14px"
+    }
+  }
+}

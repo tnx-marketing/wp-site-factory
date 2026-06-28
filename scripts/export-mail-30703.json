@@ -1,0 +1,4304 @@
+[
+  {
+    "id": "2fb24f6",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "background_image": {
+        "url": "https://thainexus.co.th/wp-content/uploads/2025/09/man-preparing-parcel-delivery-online-selling-business-office-ecommerce-drop-shipping-1.webp",
+        "id": 35163,
+        "size": "",
+        "alt": "Thai Nexus Banner background",
+        "source": "library"
+      },
+      "background_position": "center center",
+      "background_attachment": "scroll",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "padding": {
+        "unit": "px",
+        "top": "200",
+        "right": "40",
+        "bottom": "200",
+        "left": "40",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_color": "globals/colors?id=primary",
+        "background_overlay_color": "globals/colors?id=accent"
+      },
+      "background_overlay_opacity": {
+        "unit": "px",
+        "size": 0.6,
+        "sizes": []
+      },
+      "background_motion_fx_motion_fx_scrolling": "yes",
+      "background_motion_fx_translateY_speed": {
+        "unit": "px",
+        "size": 2,
+        "sizes": []
+      }
+    },
+    "elements": [
+      {
+        "id": "a28f594",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "100"
+          }
+        },
+        "elements": [
+          {
+            "id": "4ccf87c",
+            "elType": "widget",
+            "settings": {
+              "title": "Thailand Mail Forwarding Service",
+              "header_size": "h1",
+              "typography_typography": "custom",
+              "typography_font_family": "Roboto Condensed",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 60,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=6664088",
+                "typography_typography": ""
+              },
+              "align": "center",
+              "text_stroke_text_stroke_type": "yes",
+              "title_color": "#FFFFFF"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "60fa21b",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>Secure, Fast, and Easy Mail Forwarding from Thailand to Anywhere in the World</p>",
+              "align": "center",
+              "__globals__": {
+                "text_color": "globals/colors?id=6664088",
+                "link_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "307651a",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "padding": {
+                "unit": "px",
+                "top": "20",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "c4992d4",
+                "elType": "widget",
+                "settings": {
+                  "text": "Rent Address and Start Shipping Worldwide",
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=6664088",
+                    "background_color": "globals/colors?id=secondary",
+                    "hover_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=6664088",
+                    "button_hover_border_color": "globals/colors?id=primary",
+                    "border_color": "globals/colors?id=primary"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "border_border": "none",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "/mailbox-pricing/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "button_text_color": "#FFFFFF",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#BF1E2E",
+                  "button_hover_border_color": "#BF1E2E",
+                  "border_color": "#272262",
+                  "align": "center"
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "2f79317",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_overlay_background": "classic",
+      "background_overlay_image": {
+        "url": "",
+        "id": "",
+        "size": "",
+        "alt": "",
+        "source": "library"
+      },
+      "background_overlay_position": "center center",
+      "background_overlay_attachment": "scroll",
+      "background_overlay_repeat": "no-repeat",
+      "background_overlay_size": "cover",
+      "background_overlay_opacity": {
+        "unit": "px",
+        "size": 0.4,
+        "sizes": []
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "flex_direction_mobile": "row",
+      "flex_align_items": "center"
+    },
+    "elements": [
+      {
+        "id": "0d9349a",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 45
+          }
+        },
+        "elements": [
+          {
+            "id": "54cadde",
+            "elType": "widget",
+            "settings": {
+              "title": "What Is Thai Nexus Mail Forwarding?",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "bc90b1c",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p><span style=\"font-weight: 400;\">Thai Nexus makes it easy to receive and send mail or packages from Thailand - no matter where you live. We give you a </span><b>real Thai mailing address</b><span style=\"font-weight: 400;\"> that you can use for personal mail, online shopping, or business deliveries. When your items arrive, we can </span><b>store, scan, or forward them to you anywhere in the world</b><span style=\"font-weight: 400;\">.</span></p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 26,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "122ff1f",
+            "elType": "widget",
+            "settings": {
+              "editor": "Our service is perfect for:",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 26,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "fa3e50a",
+            "elType": "widget",
+            "settings": {
+              "icon_list": [
+                {
+                  "text": "Expats who live abroad but still need a Thai address",
+                  "selected_icon": {
+                    "value": "fas fa-check-circle",
+                    "library": "fa-solid"
+                  },
+                  "_id": "96ff77d"
+                },
+                {
+                  "text": "Online shoppers buying from Thai stores like Lazada and Shopee",
+                  "selected_icon": {
+                    "value": "fas fa-check-circle",
+                    "library": "fa-solid"
+                  },
+                  "_id": "6f71970"
+                },
+                {
+                  "text": "Small businesses that sell products internationally",
+                  "selected_icon": {
+                    "value": "fas fa-check-circle",
+                    "library": "fa-solid"
+                  },
+                  "_id": "e893150"
+                },
+                {
+                  "text": "Dropshippers who want a trusted Thai location for orders",
+                  "selected_icon": {
+                    "value": "fas fa-check-circle",
+                    "library": "fa-solid"
+                  },
+                  "_id": "c63fa11"
+                }
+              ],
+              "space_between": {
+                "unit": "px",
+                "size": 6,
+                "sizes": []
+              },
+              "icon_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "icon_typography_typography": "custom",
+              "icon_typography_font_family": "Montserrat",
+              "icon_typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "icon_typography_font_weight": "400",
+              "__globals__": {
+                "icon_color": "globals/colors?id=secondary",
+                "text_color": "globals/colors?id=text"
+              },
+              "icon_color": "#BF1E2E"
+            },
+            "elements": [],
+            "widgetType": "icon-list"
+          },
+          {
+            "id": "73cd694",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_justify_content": "flex-start",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "b536f9d",
+                "elType": "widget",
+                "settings": {
+                  "text": "Contact Us",
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=6664088",
+                    "background_color": "",
+                    "hover_color": "globals/colors?id=6664088",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "button_hover_border_color": "globals/colors?id=secondary",
+                    "border_color": "globals/colors?id=primary"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "link": {
+                    "url": "https://wa.me/message/222T4QU4U3ICF1",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "button_text_color": "#FFFFFF",
+                  "background_color": "#272262",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#BF1E2E",
+                  "button_hover_border_color": "#BF1E2E",
+                  "border_color": "#272262"
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "ae053a9",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 5
+          }
+        },
+        "elements": [],
+        "isInner": true
+      },
+      {
+        "id": "94f4fc6",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "50"
+          },
+          "flex_justify_content_laptop": "center",
+          "flex_direction_tablet": "row"
+        },
+        "elements": [
+          {
+            "id": "72c24d9",
+            "elType": "widget",
+            "settings": {
+              "image": {
+                "url": "https://thainexus.co.th/wp-content/uploads/2025/07/Rent-a-Private-Mailbox-Image.png",
+                "id": 10858,
+                "size": "",
+                "alt": "",
+                "source": "library"
+              },
+              "image_size": "full",
+              "align": "left",
+              "width_laptop": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              },
+              "width_tablet_extra": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              },
+              "width_tablet": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              },
+              "width_mobile_extra": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              },
+              "width_mobile": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              },
+              "_flex_align_self": "flex-start",
+              "_z_index": 1,
+              "align_tablet": "left"
+            },
+            "elements": [],
+            "widgetType": "image"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "2f14a97",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8",
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "505faae",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "100"
+          },
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "7f977b7",
+            "elType": "widget",
+            "settings": {
+              "title": "How Our Mail Forwarding Works",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "align": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "76d692d",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          }
+        },
+        "elements": [
+          {
+            "id": "6f66bb9",
+            "elType": "container",
+            "settings": {
+              "container_type": "grid",
+              "presetTitle": "Grid",
+              "presetIcon": "eicon-container-grid",
+              "content_width": "full",
+              "grid_columns_grid": {
+                "unit": "fr",
+                "size": 4,
+                "sizes": []
+              },
+              "grid_rows_grid": {
+                "unit": "fr",
+                "size": 1,
+                "sizes": []
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "77039c9",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "28a0681",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-1.svg",
+                          "id": 4721
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "2314dcf",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Rent a Thai Nexus Mailbox",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "9cc3b9c",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Get your own Hua Hin mailing address.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "5ca3c2c",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "04b6770",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-2.svg",
+                          "id": 4728
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "6a223a6",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Receive Your Mail or Packages",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "4ec0044",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">We notify you when items arrive.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "3717212",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "9814b68",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-3.svg",
+                          "id": 4732
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "3e580b2",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Choose What to Do Next",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "ee2c869",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">We can hold it, scan it, or forward it.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "b70421f",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "4a3e285",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/08/circle-4.svg",
+                          "id": 30868
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "7c2b730",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "We Ship It to You",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "20a4de2",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Anywhere in the world, using trusted couriers branded with Thai Nexus Express.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "a3e64f2",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "margin": {
+            "unit": "px",
+            "top": "20",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "8fb5019",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>Ready to start forwarding your mail from Thailand?</p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "500"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "06a7774",
+            "elType": "widget",
+            "settings": {
+              "text": "Renta a Mailbox",
+              "__globals__": {
+                "button_text_color": "globals/colors?id=6664088",
+                "background_color": "",
+                "hover_color": "globals/colors?id=6664088",
+                "button_background_hover_color": "globals/colors?id=secondary",
+                "button_hover_border_color": "globals/colors?id=secondary",
+                "border_color": "globals/colors?id=primary"
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "link": {
+                "url": "/mailbox-pricing/",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "button_text_color": "#FFFFFF",
+              "background_color": "#272262",
+              "hover_color": "#FFFFFF",
+              "button_background_hover_color": "#BF1E2E",
+              "button_hover_border_color": "#BF1E2E",
+              "border_color": "#272262",
+              "align": "center"
+            },
+            "elements": [],
+            "widgetType": "button"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "09455b8",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "9a1727d",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "100"
+          },
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "9e0dd61",
+            "elType": "widget",
+            "settings": {
+              "title": "What Are Our Limits?",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "align": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "73323f2",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>At Thai Nexus, we aim to make mail forwarding from Thailand simple and flexible. But like all shipping and mailbox services, there are a few limits you should know:</p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "500"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "9919993",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          }
+        },
+        "elements": [
+          {
+            "id": "c443958",
+            "elType": "container",
+            "settings": {
+              "container_type": "grid",
+              "presetTitle": "Grid",
+              "presetIcon": "eicon-container-grid",
+              "content_width": "full",
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "e8a76b6",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "49587cc",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/08/weight-hanging.svg",
+                          "id": 31505
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "f7a246a",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Size & Weight Limits",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "6346b1b",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>We can forward most parcels, but oversized or very heavy items may have extra costs or special shipping rules. If your package is over 30kg or very large, contact us first for options.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "26b4216",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "e379b54",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/08/ban.svg",
+                          "id": 31506
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "a57a26c",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Prohibited Items",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "4de7ca1",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>We follow Thai customs and international shipping laws. We cannot forward restricted goods like dangerous chemicals, weapons, illegal items, or anything banned in your destination country.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "357928d",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "458586e",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/08/timer.svg",
+                          "id": 31510
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "1c3fb4d",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Storage Time",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "e7bc1b7",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>We can hold your mail or packages for a limited time. Long-term storage may have extra fees to keep your items safe until you\u2019re ready to ship.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "5a4e214",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "8378a27",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/08/money-check-dollar-pen.svg",
+                          "id": 31514
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "411e6f3",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Customs & Import Taxes",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "c0c7bc0",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p>All international shipments must follow customs rules. You are responsible for any import taxes or duties charged by your country\u2019s customs office. If you are shipping to Amazon or need duties and taxes inclusive shipping, which is also an option, please let us know.</p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "da1f0b7",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "93f9bce",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/08/box-open.svg",
+                          "id": 31518
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "f76bb37",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Service Availability",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "f4ed2b2",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">While we forward to most countries, some destinations may have limited shipping options or restrictions due to courier policies.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "d91f2e8",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "25",
+                    "right": "25",
+                    "bottom": "25",
+                    "left": "25",
+                    "isLinked": true
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "b1a82c0",
+                    "elType": "widget",
+                    "settings": {
+                      "selected_icon": {
+                        "value": {
+                          "url": "https://thainexus.co.th/wp-content/uploads/2025/08/hand-holding-dollar.svg",
+                          "id": 31520
+                        },
+                        "library": "svg"
+                      },
+                      "align": "left",
+                      "size": {
+                        "unit": "px",
+                        "size": 60,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "primary_color": "globals/colors?id=secondary",
+                        "secondary_color": "globals/colors?id=6664088",
+                        "hover_primary_color": "globals/colors?id=primary",
+                        "hover_secondary_color": "globals/colors?id=6664088"
+                      },
+                      "size_mobile": {
+                        "unit": "px",
+                        "size": 50,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "icon"
+                  },
+                  {
+                    "id": "80a95dd",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Insurance Coverage",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "700",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  },
+                  {
+                    "id": "89eb0d7",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Standard shipments are not automatically insured. We recommend adding shipping insurance for valuable items to protect against loss or damage.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "500",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "ee3ba37",
+            "elType": "widget",
+            "settings": {
+              "editor": "We keep our limits clear so you always know what to expect before you send. If you\u2019re unsure about an item, size, or destination, just ask us - we\u2019ll help you find the best way to ship.",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "500",
+              "_margin": {
+                "unit": "px",
+                "top": "30",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "310a6cf",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "flex_align_items": "center",
+      "background_background": "classic",
+      "background_color": "#F1F4F8"
+    },
+    "elements": [
+      {
+        "id": "5a7ce79",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 45
+          }
+        },
+        "elements": [
+          {
+            "id": "dfb45be",
+            "elType": "widget",
+            "settings": {
+              "image": {
+                "url": "https://thainexus.co.th/wp-content/uploads/2025/09/IMG_5596-Edit.webp",
+                "id": 35168,
+                "size": "",
+                "alt": "Thai Nexus for Mail Forwarding",
+                "source": "library"
+              },
+              "image_size": "full",
+              "image_border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              }
+            },
+            "elements": [],
+            "widgetType": "image"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "7345821",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 5
+          }
+        },
+        "elements": [],
+        "isInner": true
+      },
+      {
+        "id": "8bdd69c",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "50"
+          }
+        },
+        "elements": [
+          {
+            "id": "0a125f7",
+            "elType": "widget",
+            "settings": {
+              "title": "Why Choose Thai Nexus for Mail Forwarding?",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "align": "left",
+              "_margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "20",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "f7d1c04",
+            "elType": "widget",
+            "settings": {
+              "selected_icon": {
+                "value": {
+                  "url": "https://thainexus.co.th/wp-content/uploads/2025/08/user-shield.svg",
+                  "id": 30945
+                },
+                "library": "svg"
+              },
+              "view": "stacked",
+              "title_text": "Trusted Service",
+              "description_text": "We\u2019re based in Hua Hin and serve customers worldwide.",
+              "position": "left",
+              "content_vertical_alignment": "middle",
+              "title_bottom_space": {
+                "unit": "px",
+                "size": 10,
+                "sizes": []
+              },
+              "primary_color": "#BF1E2E0F",
+              "secondary_color": "#BF1E2E",
+              "icon_size": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Montserrat",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 22,
+                "sizes": []
+              },
+              "title_typography_font_weight": "600",
+              "title_color": "#272262",
+              "description_typography_typography": "custom",
+              "description_typography_font_family": "Montserrat",
+              "description_typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "description_color": "#454545",
+              "_border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "_box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary",
+                "description_color": "globals/colors?id=text",
+                "primary_color": "",
+                "secondary_color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": [],
+            "widgetType": "icon-box"
+          },
+          {
+            "id": "66f7b16",
+            "elType": "widget",
+            "settings": {
+              "selected_icon": {
+                "value": {
+                  "url": "https://thainexus.co.th/wp-content/uploads/2025/08/file-shield.svg",
+                  "id": 30951
+                },
+                "library": "svg"
+              },
+              "view": "stacked",
+              "title_text": "Secure Handling",
+              "description_text": "Your mail and packages are safe with us.",
+              "position": "left",
+              "content_vertical_alignment": "middle",
+              "title_bottom_space": {
+                "unit": "px",
+                "size": 10,
+                "sizes": []
+              },
+              "primary_color": "#BF1E2E0F",
+              "secondary_color": "#BF1E2E",
+              "icon_size": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Montserrat",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 22,
+                "sizes": []
+              },
+              "title_typography_font_weight": "600",
+              "title_color": "#272262",
+              "description_typography_typography": "custom",
+              "description_typography_font_family": "Montserrat",
+              "description_typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "description_color": "#454545",
+              "_border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "_box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary",
+                "description_color": "globals/colors?id=text",
+                "primary_color": "",
+                "secondary_color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": [],
+            "widgetType": "icon-box"
+          },
+          {
+            "id": "abe927b",
+            "elType": "widget",
+            "settings": {
+              "selected_icon": {
+                "value": {
+                  "url": "https://thainexus.co.th/wp-content/uploads/2025/08/expand-wide.svg",
+                  "id": 30955
+                },
+                "library": "svg"
+              },
+              "view": "stacked",
+              "title_text": "Flexible Options",
+              "description_text": "Forward, store, or scan your mail as needed.",
+              "position": "left",
+              "content_vertical_alignment": "middle",
+              "title_bottom_space": {
+                "unit": "px",
+                "size": 10,
+                "sizes": []
+              },
+              "primary_color": "#BF1E2E0F",
+              "secondary_color": "#BF1E2E",
+              "icon_size": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Montserrat",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 22,
+                "sizes": []
+              },
+              "title_typography_font_weight": "600",
+              "title_color": "#272262",
+              "description_typography_typography": "custom",
+              "description_typography_font_family": "Montserrat",
+              "description_typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "description_color": "#454545",
+              "_border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "_box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary",
+                "description_color": "globals/colors?id=text",
+                "primary_color": "",
+                "secondary_color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": [],
+            "widgetType": "icon-box"
+          },
+          {
+            "id": "983aa0e",
+            "elType": "widget",
+            "settings": {
+              "selected_icon": {
+                "value": {
+                  "url": "https://thainexus.co.th/wp-content/uploads/2025/08/badge-dollar.svg",
+                  "id": 30960
+                },
+                "library": "svg"
+              },
+              "view": "stacked",
+              "title_text": "Competitive Rates",
+              "description_text": "Clear pricing with no hidden fees.",
+              "position": "left",
+              "content_vertical_alignment": "middle",
+              "title_bottom_space": {
+                "unit": "px",
+                "size": 10,
+                "sizes": []
+              },
+              "primary_color": "#BF1E2E0F",
+              "secondary_color": "#BF1E2E",
+              "icon_size": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Montserrat",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 22,
+                "sizes": []
+              },
+              "title_typography_font_weight": "600",
+              "title_color": "#272262",
+              "description_typography_typography": "custom",
+              "description_typography_font_family": "Montserrat",
+              "description_typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "description_color": "#454545",
+              "_border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "_box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary",
+                "description_color": "globals/colors?id=text",
+                "primary_color": "",
+                "secondary_color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": [],
+            "widgetType": "icon-box"
+          },
+          {
+            "id": "80143fb",
+            "elType": "widget",
+            "settings": {
+              "selected_icon": {
+                "value": {
+                  "url": "https://thainexus.co.th/wp-content/uploads/2025/08/bullseye-pointer.svg",
+                  "id": 30966
+                },
+                "library": "svg"
+              },
+              "view": "stacked",
+              "title_text": "One-Stop Service",
+              "description_text": "We also offer visa help, printing, scanning, and shipping.",
+              "position": "left",
+              "content_vertical_alignment": "middle",
+              "title_bottom_space": {
+                "unit": "px",
+                "size": 10,
+                "sizes": []
+              },
+              "primary_color": "#BF1E2E0F",
+              "secondary_color": "#BF1E2E",
+              "icon_size": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Montserrat",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 22,
+                "sizes": []
+              },
+              "title_typography_font_weight": "600",
+              "title_color": "#272262",
+              "description_typography_typography": "custom",
+              "description_typography_font_family": "Montserrat",
+              "description_typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "description_color": "#454545",
+              "_border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "_box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary",
+                "description_color": "globals/colors?id=text",
+                "primary_color": "",
+                "secondary_color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": [],
+            "widgetType": "icon-box"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "4ef9724",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "flex_align_items": "center",
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "124993d",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "50"
+          }
+        },
+        "elements": [
+          {
+            "id": "649f087",
+            "elType": "widget",
+            "settings": {
+              "title": "Perfect for Online Shopping and Dropshipping",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "align": "left"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "815b0d9",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>Order from any Thai store or marketplace and have it sent to your Thai Nexus mailbox. We can combine multiple packages into one shipment to save you money, and forward it to your home or customers overseas.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 26,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "9929124",
+            "elType": "widget",
+            "settings": {
+              "text": "Divider",
+              "color": "#DADADA"
+            },
+            "elements": [],
+            "widgetType": "divider"
+          },
+          {
+            "id": "cad4ba6",
+            "elType": "widget",
+            "settings": {
+              "title": "We Ship Worldwide\u200b",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "align": "left"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "67879fb",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p>We work with trusted courier partners to deliver your items safely and on time. Whether you\u2019re in the USA, UK, Australia, Europe, or Asia, we can forward your mail quickly and securely.</p>",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 26,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "7f2d624",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 5
+          }
+        },
+        "elements": [],
+        "isInner": true
+      },
+      {
+        "id": "d54e6d6",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 45
+          }
+        },
+        "elements": [
+          {
+            "id": "a6d63d1",
+            "elType": "widget",
+            "settings": {
+              "image": {
+                "url": "https://thainexus.co.th/wp-content/uploads/2025/09/International-Shipping-Thai-Nexus-Express.webp",
+                "id": 35172,
+                "size": "",
+                "alt": "Thai Nexus shipping ",
+                "source": "library"
+              }
+            },
+            "elements": [],
+            "widgetType": "image"
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "e4db8e7",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8",
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "56ccc2d",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "100"
+          },
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "197a915",
+            "elType": "widget",
+            "settings": {
+              "title": "Get Started Today",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "align": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "4db3a00",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          }
+        },
+        "elements": [
+          {
+            "id": "92852ed",
+            "elType": "container",
+            "settings": {
+              "container_type": "grid",
+              "presetTitle": "Grid",
+              "presetIcon": "eicon-container-grid",
+              "content_width": "full",
+              "grid_rows_grid": {
+                "unit": "fr",
+                "size": 1,
+                "sizes": []
+              },
+              "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": true
+              }
+            },
+            "elements": [
+              {
+                "id": "58f4ae3",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "35",
+                    "right": "25",
+                    "bottom": "35",
+                    "left": "25",
+                    "isLinked": false
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "d2193fa",
+                    "elType": "widget",
+                    "settings": {
+                      "text": "Step 01",
+                      "link": {
+                        "url": "",
+                        "is_external": "",
+                        "nofollow": "",
+                        "custom_attributes": ""
+                      },
+                      "selected_icon": {
+                        "value": "fas fa-arrow-circle-right",
+                        "library": "fa-solid"
+                      },
+                      "icon_align": "row-reverse",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 20,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "button_text_color": "globals/colors?id=6664088",
+                        "background_color": "globals/colors?id=secondary"
+                      },
+                      "align": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                  },
+                  {
+                    "id": "655824e",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Contact Thai Nexus to open your mailbox.",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "600",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      },
+                      "align": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "193bdaa",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "35",
+                    "right": "25",
+                    "bottom": "35",
+                    "left": "25",
+                    "isLinked": false
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "8d8d903",
+                    "elType": "widget",
+                    "settings": {
+                      "text": "Step 02",
+                      "link": {
+                        "url": "",
+                        "is_external": "",
+                        "nofollow": "",
+                        "custom_attributes": ""
+                      },
+                      "selected_icon": {
+                        "value": "fas fa-arrow-circle-right",
+                        "library": "fa-solid"
+                      },
+                      "icon_align": "row-reverse",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 20,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "button_text_color": "globals/colors?id=6664088",
+                        "background_color": "globals/colors?id=secondary"
+                      },
+                      "align": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                  },
+                  {
+                    "id": "5c45733",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Start using your new Thai address right away.",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "600",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      },
+                      "align": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  }
+                ],
+                "isInner": true
+              },
+              {
+                "id": "074d9de",
+                "elType": "container",
+                "settings": {
+                  "content_width": "full",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "border_color": "#ECECEC",
+                  "padding": {
+                    "unit": "px",
+                    "top": "35",
+                    "right": "25",
+                    "bottom": "35",
+                    "left": "25",
+                    "isLinked": false
+                  },
+                  "hover_parallax": [
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 30
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 40
+                      },
+                      "_id": "a7c9970"
+                    },
+                    {
+                      "layer_position_vr": {
+                        "unit": "%",
+                        "size": 60
+                      },
+                      "layer_position_hr": {
+                        "unit": "%",
+                        "size": 20
+                      },
+                      "_id": "d928f0e"
+                    }
+                  ],
+                  "background_background": "classic",
+                  "border_radius": {
+                    "unit": "px",
+                    "top": "10",
+                    "right": "10",
+                    "bottom": "10",
+                    "left": "10",
+                    "isLinked": true
+                  },
+                  "box_shadow_box_shadow_type": "yes",
+                  "box_shadow_box_shadow": {
+                    "horizontal": 0,
+                    "vertical": 0,
+                    "blur": 20,
+                    "spread": 0,
+                    "color": "rgba(0, 0, 0, 0.04)"
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": [
+                  {
+                    "id": "050f67a",
+                    "elType": "widget",
+                    "settings": {
+                      "text": "Step 03",
+                      "link": {
+                        "url": "",
+                        "is_external": "",
+                        "nofollow": "",
+                        "custom_attributes": ""
+                      },
+                      "selected_icon": {
+                        "value": "fas fa-arrow-circle-right",
+                        "library": "fa-solid"
+                      },
+                      "icon_align": "row-reverse",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 20,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "button_text_color": "globals/colors?id=6664088",
+                        "background_color": "globals/colors?id=secondary"
+                      },
+                      "align": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                  },
+                  {
+                    "id": "cd14fe0",
+                    "elType": "widget",
+                    "settings": {
+                      "title": "Enjoy safe and reliable mail forwarding from Thailand.",
+                      "header_size": "h3",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 25,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "600",
+                      "typography_line_height": {
+                        "unit": "px",
+                        "size": 30,
+                        "sizes": []
+                      },
+                      "typography_font_size_laptop": {
+                        "unit": "px",
+                        "size": 22,
+                        "sizes": []
+                      },
+                      "align": "center"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "4b0c3b6",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "flex_align_items": "center",
+      "background_background": "classic",
+      "background_gradient_angle": {
+        "unit": "deg",
+        "size": 90,
+        "sizes": []
+      },
+      "background_overlay_background": "classic",
+      "background_overlay_image": {
+        "url": "https://thainexus.co.th/wp-content/uploads/2025/09/Mail-Forwarding-Partner-CTA-BG.avif",
+        "id": 35174,
+        "size": "",
+        "alt": "thai Nexus Mail forwarding background ",
+        "source": "library"
+      },
+      "background_overlay_position": "center center",
+      "background_overlay_attachment": "scroll",
+      "background_overlay_repeat": "no-repeat",
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_color": "globals/colors?id=primary",
+        "background_color_b": "globals/colors?id=secondary"
+      },
+      "background_overlay_opacity": {
+        "unit": "px",
+        "size": 0.2,
+        "sizes": []
+      },
+      "background_overlay_size": "cover"
+    },
+    "elements": [
+      {
+        "id": "1e79cd4",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 100
+          }
+        },
+        "elements": [
+          {
+            "id": "970cb78",
+            "elType": "widget",
+            "settings": {
+              "title": "Thai Nexus \u2013 Your Trusted Thailand Mail Forwarding Partner\n",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "__globals__": {
+                "title_color": "globals/colors?id=6664088"
+              },
+              "typography_font_size_laptop": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "align": "center"
+            },
+            "elements": [],
+            "widgetType": "heading"
+          },
+          {
+            "id": "6ea963c",
+            "elType": "widget",
+            "settings": {
+              "editor": "<p><i><span style=\"font-weight: 400;\">Mailbox rental, mail forwarding, shipping, and expat services - serving customers in Thailand and around the world.</span></i></p>",
+              "text_color": "#FFFFFF",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "align": "center"
+            },
+            "elements": [],
+            "widgetType": "text-editor"
+          },
+          {
+            "id": "870452f",
+            "elType": "container",
+            "settings": {
+              "flex_direction": "row",
+              "content_width": "full",
+              "width": {
+                "unit": "%",
+                "size": 100
+              },
+              "flex_justify_content": "center",
+              "flex_justify_content_mobile": "center"
+            },
+            "elements": [
+              {
+                "id": "6331191",
+                "elType": "widget",
+                "settings": {
+                  "text": "Visit Our Office",
+                  "link": {
+                    "url": "https://maps.app.goo.gl/7Hoir6nZWyYJLu6u5",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "hover_color": "globals/colors?id=6664088",
+                    "button_text_color": "globals/colors?id=primary"
+                  },
+                  "background_color": "#FFFFFF",
+                  "hover_color": "#FFFFFF",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_weight": "600",
+                  "typography_text_decoration": "none",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "button_background_hover_color": "#BF1E2E"
+                },
+                "elements": [],
+                "widgetType": "button"
+              },
+              {
+                "id": "92e746e",
+                "elType": "widget",
+                "settings": {
+                  "text": "Message Us",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=6664088",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "hover_color": "globals/colors?id=6664088",
+                    "button_text_color": "globals/colors?id=primary"
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_weight": "600",
+                  "typography_text_decoration": "none",
+                  "link": {
+                    "url": "https://wa.me/message/222T4QU4U3ICF1",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "background_color": "#FFFFFF",
+                  "hover_color": "#FFFFFF",
+                  "button_background_hover_color": "#BF1E2E"
+                },
+                "elements": [],
+                "widgetType": "button"
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "b98af0f",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_wrap": "wrap",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0",
+        "isLinked": true
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "padding_laptop": {
+        "unit": "px",
+        "top": "80",
+        "right": "25",
+        "bottom": "100",
+        "left": "25",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "b2e3ef3",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": "100"
+          },
+          "margin": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          },
+          "margin_tablet": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "20",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "a5dfe95",
+            "elType": "widget",
+            "settings": {
+              "title": "Frequently Asked Questions - Thailand Mail Forwarding",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "align": "center",
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 30,
+                "sizes": []
+              },
+              "typography_line_height_mobile": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_size_laptop": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_line_height_laptop": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              }
+            },
+            "elements": [],
+            "widgetType": "heading"
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "84adc72",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 20
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          }
+        },
+        "elements": [],
+        "isInner": true
+      },
+      {
+        "id": "9630876",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 60
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          }
+        },
+        "elements": [
+          {
+            "id": "1960a21",
+            "elType": "widget",
+            "settings": {
+              "html": "<script type=\"application/ld+json\">\r\n{\r\n  \"@context\": \"https://schema.org\",\r\n  \"@type\": \"FAQPage\",\r\n  \"mainEntity\": [\r\n    {\r\n      \"@type\": \"Question\",\r\n      \"name\": \"How can I forward packages from Thailand to another country?\",\r\n      \"acceptedAnswer\": {\r\n        \"@type\": \"Answer\",\r\n        \"text\": \"Use a mail forwarding service that gives you a Thai address and ships to your destination. Thai Nexus provides a secure Thai address, receives your parcels, and forwards them worldwide using trusted couriers at competitive rates.\"\r\n      }\r\n    },\r\n    {\r\n      \"@type\": \"Question\",\r\n      \"name\": \"Can I get a virtual mailbox in Thailand for international shipping?\",\r\n      \"acceptedAnswer\": {\r\n        \"@type\": \"Answer\",\r\n        \"text\": \"Yes. A virtual mailbox in Thailand lets you receive letters and packages without being in the country. Thai Nexus offers a real Thai mailing address, with options to store, scan, or forward your items anywhere in the world.\"\r\n      }\r\n    },\r\n    {\r\n      \"@type\": \"Question\",\r\n      \"name\": \"How do I ship items I buy online from Thai stores to my country?\",\r\n      \"acceptedAnswer\": {\r\n        \"@type\": \"Answer\",\r\n        \"text\": \"Use a Thai mailing address for deliveries and then forward them internationally. With Thai Nexus, you can shop from Lazada, Shopee, or any Thai store, send items to your Thai address, and we will forward them to your home.\"\r\n      }\r\n    },\r\n    {\r\n      \"@type\": \"Question\",\r\n      \"name\": \"Can I combine several packages into one shipment from Thailand?\",\r\n      \"acceptedAnswer\": {\r\n        \"@type\": \"Answer\",\r\n        \"text\": \"Yes. Thai Nexus offers package consolidation. We can receive multiple packages at your Thai address, re-pack them into one box, and send them as a single shipment to save on shipping costs.\"\r\n      }\r\n    },\r\n    {\r\n      \"@type\": \"Question\",\r\n      \"name\": \"Is there a way to set up a Thai address for dropshipping?\",\r\n      \"acceptedAnswer\": {\r\n        \"@type\": \"Answer\",\r\n        \"text\": \"Yes. Thai Nexus can act as your Thai address for suppliers and customers. We handle incoming stock and forward orders directly to buyers, which works well for dropshipping businesses sourcing from Thailand.\"\r\n      }\r\n    },\r\n    {\r\n      \"@type\": \"Question\",\r\n      \"name\": \"How much does it cost to forward a package from Thailand?\",\r\n      \"acceptedAnswer\": {\r\n        \"@type\": \"Answer\",\r\n        \"text\": \"Costs depend on size, weight, and destination. Thai Nexus provides clear, upfront pricing with no hidden fees. Share your package details and we will offer the best available shipping options.\"\r\n      }\r\n    },\r\n    {\r\n      \"@type\": \"Question\",\r\n      \"name\": \"How can I track a forwarded package from Thailand?\",\r\n      \"acceptedAnswer\": {\r\n        \"@type\": \"Answer\",\r\n        \"text\": \"Thai Nexus provides tracking numbers for all forwarded packages, so you can follow each step of the delivery until it reaches its destination.\"\r\n      }\r\n    }\r\n  ]\r\n}\r\n</script>\r\n"
+            },
+            "elements": [],
+            "widgetType": "html"
+          },
+          {
+            "id": "7b9d91e",
+            "elType": "widget",
+            "widgetType": "nested-accordion",
+            "settings": {
+              "items": [
+                {
+                  "item_title": " How can I forward packages from Thailand to another country?",
+                  "_id": "b422e9a"
+                },
+                {
+                  "item_title": "Where can I get a virtual mailbox in Thailand for international shipping?",
+                  "_id": "fa5686a"
+                },
+                {
+                  "item_title": "How do I ship items I buy online from Thai stores to my country?",
+                  "_id": "996af66"
+                },
+                {
+                  "item_title": "Can I combine several packages into one shipment from Thailand?",
+                  "_id": "e3de9fb"
+                },
+                {
+                  "item_title": "Is there a way to set up a Thai address for drop shipping?",
+                  "_id": "3d229e1"
+                },
+                {
+                  "item_title": "How much does it cost to forward a package from Thailand?",
+                  "_id": "137017b"
+                },
+                {
+                  "item_title": "How can I track a forwarded package from Thailand?",
+                  "_id": "db1c679"
+                }
+              ],
+              "default_state": "all_collapsed",
+              "accordion_item_title_space_between": {
+                "unit": "px",
+                "size": 20,
+                "sizes": []
+              },
+              "title_typography_typography": "custom",
+              "title_typography_font_family": "Montserrat",
+              "title_typography_font_size": {
+                "unit": "px",
+                "size": 20,
+                "sizes": []
+              },
+              "title_typography_font_weight": "600",
+              "__globals__": {
+                "normal_icon_color": "globals/colors?id=primary"
+              }
+            },
+            "elements": [
+              {
+                "id": "f6580f2",
+                "elType": "container",
+                "settings": {
+                  "_title": "item #1",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "c11aa09",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">\u00a0If you need to forward packages from Thailand, you can use a </span><b>mail forwarding service</b><span style=\"font-weight: 400;\"> that gives you a Thai address and ships to your destination. Thai Nexus offers a secure address in Thailand, receives your parcels, and forwards them worldwide using trusted couriers at competitive rates.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "135aa04",
+                "elType": "container",
+                "settings": {
+                  "_title": "item #1",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "6e70bf6",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">A virtual mailbox in Thailand lets you receive letters and packages without being in the country. Thai Nexus provides a real Thai mailing address, not just a P.O. box, so you can receive items, store them, scan them, or forward them anywhere in the world.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "8f63120",
+                "elType": "container",
+                "settings": {
+                  "_title": "item #1",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "7b1751c",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Many Thai e-commerce sites and local stores don\u2019t ship internationally. With Thai Nexus, you can shop from Lazada, Shopee, or any Thai store, have the items sent to your Thai mailing address, and then we\u2019ll forward them directly to your home.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "3635df7",
+                "elType": "container",
+                "settings": {
+                  "_title": "item #1",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "2de250e",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Yes. This is called </span><b>package consolidation</b><span style=\"font-weight: 400;\"> and it can save a lot on shipping costs. Thai Nexus can receive multiple packages at your Thai address, re-pack them into one box, and send them as a single shipment to your country.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "d1f84b5",
+                "elType": "container",
+                "settings": {
+                  "_title": "item #1",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "5667978",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Yes. If you sell products online and need a Thai address for suppliers or customers, Thai Nexus can handle your incoming stock and forward orders directly to your buyers. This works well for dropshipping businesses looking to source products from Thailand.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "649234b",
+                "elType": "container",
+                "settings": {
+                  "_title": "item #1",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "3f0b72e",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Costs vary depending on the size, weight, and destination. Thai Nexus offers clear, upfront pricing with no hidden fees. Contact us with your package details and we\u2019ll give you the best available shipping options.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              },
+              {
+                "id": "2392435",
+                "elType": "container",
+                "settings": {
+                  "_title": "item #1",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "8f3c8ff",
+                    "elType": "widget",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">When you forward mail or packages through Thai Nexus, we provide a tracking number so you can follow every step of the delivery until it arrives at its destination.</span></p>",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                  }
+                ],
+                "isInner": true,
+                "isLocked": true
+              }
+            ]
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "1f2ec17",
+        "elType": "container",
+        "settings": {
+          "flex_direction": "column",
+          "content_width": "full",
+          "width": {
+            "unit": "%",
+            "size": 20
+          },
+          "width_tablet": {
+            "unit": "%",
+            "size": 100,
+            "sizes": []
+          },
+          "width_mobile": {
+            "unit": "%",
+            "size": "",
+            "sizes": []
+          }
+        },
+        "elements": [],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

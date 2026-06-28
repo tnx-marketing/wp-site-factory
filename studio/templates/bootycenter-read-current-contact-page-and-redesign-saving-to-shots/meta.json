@@ -1,0 +1,32 @@
+{
+  "title": "read current contact page and redesign saving to shots",
+  "site_id": "bootycenter",
+  "status": "draft",
+  "created_at": "2026-06-27T18:33:54+00:00",
+  "updated_at": "2026-06-27T18:33:54+00:00",
+  "sections": [
+    "nav",
+    "hero",
+    "trust",
+    "cta",
+    "footer",
+    "contact-form",
+    "faq"
+  ],
+  "notes": "Created by studio agent (opus). Style: bootycenter-premium-flat. Prompt: read current contact page and redesign saving to shots",
+  "palette": {
+    "brand": "#FF0080",
+    "ink": "#111827",
+    "body": "#4B5563",
+    "muted": "#9CA3AF",
+    "bg": "#FFFFFF",
+    "surface": "#F8F9FA",
+    "surface_alt": "#FFFFFF",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "bootycenter-read-current-contact-page-and-redesign-saving-to-shots",
+  "style_id": "bootycenter-premium-flat",
+  "agent_engine": "opus"
+}

@@ -1,0 +1,49 @@
+{
+  "site_id": "bootycenter",
+  "site_name": "Booty Center",
+  "site_url": "https://bootycenter.com",
+  "synced_at": "2026-06-27T18:57:20+00:00",
+  "assets": {
+    "primary": {
+      "filename": "primary.png",
+      "source_url": "https://bootycenter.com/wp-content/uploads/2026/01/3f5eb25d2_IMG_68652.png",
+      "resolved_url": "https://media.bootycenter.com/wp-content/uploads/2026/01/3f5eb25d2_IMG_68652.png",
+      "alt": "Booty Center",
+      "studio_path": "/assets/sites/bootycenter/primary.png",
+      "bytes": 185170
+    },
+    "favicon": {
+      "filename": "favicon.png",
+      "source_url": "https://bootycenter.com/wp-content/uploads/2025/12/Booty-Center-Favicon.png",
+      "resolved_url": "https://media.bootycenter.com/wp-content/uploads/2025/12/Booty-Center-Favicon.png",
+      "alt": "Booty Center favicon",
+      "studio_path": "/assets/sites/bootycenter/favicon.png",
+      "bytes": 39356
+    },
+    "footer": {
+      "filename": "footer.webp",
+      "source_url": "https://media.bootycenter.com/wp-content/uploads/2025/12/booty_centre_footer-2190203.webp",
+      "resolved_url": "https://media.bootycenter.com/wp-content/uploads/2025/12/booty_centre_footer-2190203.webp",
+      "alt": "bootycenter footer logo",
+      "studio_path": "/assets/sites/bootycenter/footer.webp",
+      "bytes": 165782
+    }
+  },
+  "trust_labels": [
+    {
+      "name": "Harvard Medical School (HMX)",
+      "alt": "Harvard Medical School HMX",
+      "type": "text"
+    },
+    {
+      "name": "Stanford Medicine",
+      "alt": "Stanford Medicine",
+      "type": "text"
+    },
+    {
+      "name": "Stanford Center for Health Education",
+      "alt": "Stanford Center for Health Education",
+      "type": "text"
+    }
+  ]
+}

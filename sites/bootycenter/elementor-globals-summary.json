@@ -1,0 +1,145 @@
+{
+  "site_id": "bootycenter",
+  "fetched_at": "2026-06-26T04:22:55Z",
+  "source_tool": "elementor-mcp-get-global-settings",
+  "kit_name": "Default Kit",
+  "site_name": "Booty Center",
+  "container_width_px": 1400,
+  "breakpoints": {
+    "mobile": 768,
+    "tablet": 1025,
+    "active": [
+      "viewport_mobile",
+      "viewport_mobile_extra",
+      "viewport_tablet",
+      "viewport_tablet_extra",
+      "viewport_laptop",
+      "viewport_widescreen"
+    ]
+  },
+  "system_colors": [
+    {
+      "id": "primary",
+      "title": "Primary",
+      "hex": "#FF0080",
+      "global_ref": "globals/colors?id=primary"
+    },
+    {
+      "id": "secondary",
+      "title": "Secondary",
+      "hex": "#111827",
+      "global_ref": "globals/colors?id=secondary"
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "hex": "#555555",
+      "global_ref": "globals/colors?id=text"
+    },
+    {
+      "id": "accent",
+      "title": "Accent",
+      "hex": "#000000",
+      "global_ref": "globals/colors?id=accent"
+    }
+  ],
+  "custom_colors": [
+    {
+      "id": "4f59518",
+      "title": "White",
+      "hex": "#FFFFFF",
+      "global_ref": "globals/colors?id=4f59518"
+    },
+    {
+      "id": "a8a5a5a",
+      "title": "New Global Color",
+      "hex": "#000000",
+      "global_ref": "globals/colors?id=a8a5a5a"
+    },
+    {
+      "id": "a44eedb",
+      "title": "main black",
+      "hex": "#111827",
+      "global_ref": "globals/colors?id=a44eedb"
+    },
+    {
+      "id": "5043161",
+      "title": "text main",
+      "hex": "#4B5563",
+      "global_ref": "globals/colors?id=5043161"
+    },
+    {
+      "id": "3b17505",
+      "title": "gray",
+      "hex": "#4B5563",
+      "global_ref": "globals/colors?id=3b17505"
+    },
+    {
+      "id": "7c496bd",
+      "title": "gray light",
+      "hex": "#E5E5E5",
+      "global_ref": "globals/colors?id=7c496bd"
+    },
+    {
+      "id": "348b518",
+      "title": "Pink",
+      "hex": "#FF0080",
+      "global_ref": "globals/colors?id=348b518"
+    },
+    {
+      "id": "7f53d69",
+      "title": "Global Color",
+      "hex": "#FF0080",
+      "global_ref": "globals/colors?id=7f53d69"
+    }
+  ],
+  "system_typography": [
+    {
+      "id": "primary",
+      "title": "Primary",
+      "font": "Montserrat",
+      "weight": "700",
+      "size_px": 50,
+      "global_ref": "globals/typography?id=primary"
+    },
+    {
+      "id": "secondary",
+      "title": "Secondary",
+      "font": "ABeeZee",
+      "weight": "300",
+      "size_px": 48,
+      "global_ref": "globals/typography?id=secondary"
+    },
+    {
+      "id": "text",
+      "title": "Text",
+      "font": "Montserrat",
+      "weight": "400",
+      "size_px": 18,
+      "global_ref": "globals/typography?id=text"
+    },
+    {
+      "id": "accent",
+      "title": "Accent",
+      "font": "Montserrat",
+      "weight": "600",
+      "size_px": 25,
+      "global_ref": "globals/typography?id=accent"
+    }
+  ],
+  "custom_typography": [],
+  "site_logo": {
+    "url": "https://bootycenter.com/wp-content/uploads/2026/01/3f5eb25d2_IMG_68652.png",
+    "id": 3348,
+    "size": "",
+    "alt": "",
+    "source": "library"
+  },
+  "site_favicon": {
+    "url": "https://bootycenter.com/wp-content/uploads/2025/12/Booty-Center-Favicon.png",
+    "id": 164,
+    "size": "",
+    "alt": "",
+    "source": "library"
+  }
+}

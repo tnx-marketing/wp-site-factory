@@ -1,0 +1,76 @@
+{
+  "updated": "2026-06-24",
+  "source_page": {
+    "post_id": 6173,
+    "title": "TN Locations",
+    "url": "https://thainexus.co.th/en/locations/",
+    "export": "sites/thainexus/exports/export-locations-6173.json"
+  },
+  "scope": {
+    "include": "Thai Nexus Point logistics and mailing hubs only (Hua Hin and Bangkok).",
+    "exclude": "Do not mention Thai Nexus Residency (visa, immigration, property) on mail forwarding, shipping, mailbox, or general logistics pages unless the page topic is visa or property."
+  },
+  "logistics_locations": [
+    {
+      "id": "hua-hin",
+      "short_name": "Hua Hin",
+      "display_name": "Thai Nexus Point - Hua Hin (Soi 102)",
+      "legacy_names": ["Thai Nexus HQ (P1)", "Thai Nexus HQ"],
+      "badge": "Flagship Logistics Hub",
+      "address": {
+        "line1": "39/743 Soi Mooban Hua Na",
+        "line2": "Nong Kae, Hua Hin, Prachuap Khiri Khan 77110",
+        "country": "Thailand"
+      },
+      "phone": "+66 92 327 7723",
+      "hours": "Mon-Sun: 8 AM - 9 PM",
+      "services": [
+        "International Shipping",
+        "Domestic Shipping",
+        "Mailbox Rental",
+        "Packing Supplies",
+        "Printing and Scanning",
+        "Passport Photos"
+      ]
+    },
+    {
+      "id": "bangkok",
+      "short_name": "Bangkok",
+      "display_name": "Thai Nexus Point - Bangkok (Inthamara 35)",
+      "legacy_names": ["Thai Nexus P2"],
+      "badge": "Bangkok Logistics Hub",
+      "address": {
+        "line1": "3/3 Inthamara 35 Alley",
+        "line2": "Ratchadaphisek, Din Daeng, Bangkok 10400",
+        "country": "Thailand"
+      },
+      "phone": "+66 61 606 2446",
+      "hours": "Mon-Sat: 8 AM - 5 PM · Sun: Closed",
+      "services": [
+        "International Shipping",
+        "Domestic Shipping",
+        "Mailbox Rental",
+        "Packing Supplies",
+        "Printing and Scanning"
+      ]
+    }
+  ],
+  "copy_snippets": {
+    "two_locations_short": "Hua Hin and Bangkok",
+    "mail_received": "Thai Nexus receives your items at our Hua Hin or Bangkok locations, then forwards them worldwide with tracked couriers.",
+    "mailbox_step": "Get your own Thai Nexus mailing address in Hua Hin or Bangkok.",
+    "trusted_service": "Two Thai Nexus Point locations in Hua Hin and Bangkok serve customers worldwide. See our <a href=\"/en/locations/\">branch locations</a> for addresses and hours.",
+    "one_stop_logistics": "Mailbox rental, consolidation, printing, and international shipping at both locations.",
+    "express_departure": "Express air freight from Bangkok often reaches major destinations in roughly five to eight days, depending on the lane."
+  },
+  "design_reference": {
+    "page_id": 6173,
+    "use_for": ["location card layout", "branch addresses", "hours", "service chips per branch", "logistics hub badges"],
+    "note": "Clone location presentation from the locations page or Home section with Hua Hin + Bangkok cards. Never add Thai Nexus Residency cards to logistics generators."
+  },
+  "llms_txt": {
+    "url": "https://thainexus.co.th/llms.txt",
+    "maintain_on_live_wordpress": true,
+    "rule": "When publishing a pillar, hub, or major guide, add an EN entry with URL and one-line summary. Always list both Hua Hin and Bangkok for logistics services."
+  }
+}

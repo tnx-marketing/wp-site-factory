@@ -1,0 +1,3847 @@
+[
+  {
+    "id": "75b3324",
+    "elType": "container",
+    "settings": {
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "background_background": "classic",
+      "background_image": {
+        "url": "https://thainexus.co.th/wp-content/uploads/2025/05/Thainexus-benner.jpg",
+        "id": 5868,
+        "size": "",
+        "alt": "Thai Nexus logistics team preparing Thailand to UK mail forwarding",
+        "source": "library"
+      },
+      "background_position": "center center",
+      "background_repeat": "no-repeat",
+      "background_size": "cover",
+      "background_overlay_background": "classic",
+      "background_overlay_opacity": {
+        "unit": "px",
+        "size": 0.72,
+        "sizes": []
+      },
+      "padding": {
+        "unit": "px",
+        "top": "180",
+        "right": "20",
+        "bottom": "180",
+        "left": "20",
+        "isLinked": false
+      },
+      "padding_mobile": {
+        "unit": "px",
+        "top": "60",
+        "right": "20",
+        "bottom": "60",
+        "left": "20",
+        "isLinked": false
+      },
+      "__globals__": {
+        "background_overlay_color": "globals/colors?id=accent"
+      }
+    },
+    "elements": [
+      {
+        "id": "a5bb3ec",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 16,
+            "column": "16",
+            "row": "16"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "10",
+            "right": "150",
+            "bottom": "10",
+            "left": "150",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "1d2dfa6",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Mail Forwarding from Thailand to the United Kingdom",
+              "header_size": "h1",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Roboto Condensed",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 55,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "b6ee020",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p><span style=\"font-weight: 400;\">British expats and UK shoppers keep a real Thai street address, buy from domestic-only sellers, and forward to England, Scotland, Wales, or Northern Ireland with HMRC-ready declarations and optional DDP pricing.</span></p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "89eebda",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_gap": {
+                "unit": "px",
+                "size": 12,
+                "column": "12",
+                "row": "12"
+              },
+              "padding": {
+                "unit": "px",
+                "top": "16",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              },
+              "flex_justify_content": "center"
+            },
+            "elements": [
+              {
+                "id": "6410dc3",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Get Your Thai Mailing Address",
+                  "link": {
+                    "url": "/en/mailbox-pricing/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "4f569e5",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "All Destination Guides",
+                  "link": {
+                    "url": "/en/mail-forwarding-from-thailand/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "border_border": "solid",
+                  "border_width": {
+                    "unit": "px",
+                    "top": "2",
+                    "right": "2",
+                    "bottom": "2",
+                    "left": "2",
+                    "isLinked": true
+                  },
+                  "__globals__": {
+                    "button_text_color": "globals/colors?id=6664088",
+                    "border_color": "globals/colors?id=6664088",
+                    "background_color": "",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "6719263",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "a358223",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "50",
+            "right": "50",
+            "bottom": "50",
+            "left": "50",
+            "isLinked": false
+          },
+          "width": {
+            "unit": "%",
+            "size": 45
+          }
+        },
+        "elements": [
+          {
+            "id": "5d1c71d",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Post-Brexit UK Imports: What Changes When You Forward from Thailand",
+              "header_size": "h2",
+              "align": "left",
+              "typography_typography": "custom",
+              "typography_font_family": "Roboto Condensed",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 50,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "c4675c0",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p><span style=\"font-weight: 400;\"><strong>mail forwarding Thailand to UK</strong> Parcels from Thailand no longer enter the UK under EU customs union rules. HMRC expects accurate contents, declared value, and recipient details before your box leaves Hua Hin or Bangkok.</span></p>",
+              "align": "left",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "a176a9d",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p><b>Thai Nexus prepares export paperwork and flags restricted goods that UK Border Force often stops. <a href=\"/en/mailbox-pricing/\">See mailbox plans</a> or <a href=\"https://thainexus.co.th/en/locations/\">branch hours</a>.</b></p>",
+              "align": "left",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "62af8ba",
+            "elType": "widget",
+            "widgetType": "divider",
+            "settings": {
+              "text": "Divider",
+              "__globals__": {
+                "color": "globals/colors?id=secondary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "c5628da",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "flex_direction": "row",
+              "flex_gap": {
+                "unit": "px",
+                "size": 12,
+                "column": "12",
+                "row": "12"
+              },
+              "padding": {
+                "unit": "px",
+                "top": "20",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+              }
+            },
+            "elements": [
+              {
+                "id": "ee8346d",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Rent a Thai Mailbox",
+                  "link": {
+                    "url": "/en/mailbox-pricing/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=secondary",
+                    "button_background_hover_color": "globals/colors?id=primary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "291e38c",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Contact Our Team",
+                  "link": {
+                    "url": "https://wa.me/message/222T4QU4U3ICF1",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "9dff1b4",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 0,
+            "column": "0",
+            "row": "0"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "width": {
+            "unit": "%",
+            "size": 5
+          }
+        },
+        "elements": [],
+        "isInner": true
+      },
+      {
+        "id": "4564de5",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 0,
+            "column": "0",
+            "row": "0"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "width": {
+            "unit": "%",
+            "size": 50
+          },
+          "flex_justify_content": "center"
+        },
+        "elements": [
+          {
+            "id": "d5eecf7",
+            "elType": "widget",
+            "widgetType": "image",
+            "settings": {
+              "image": {
+                "url": "https://thainexus.co.th/wp-content/uploads/2025/05/IMG_3580-2-Edit-01.jpg",
+                "id": 3322,
+                "size": "",
+                "alt": "Mail forwarding Thailand to UK with Thai Nexus international shipping",
+                "source": "library"
+              },
+              "image_size": "large",
+              "height": {
+                "unit": "px",
+                "size": 500,
+                "sizes": []
+              },
+              "object-fit": "cover",
+              "width": {
+                "unit": "%",
+                "size": 100,
+                "sizes": []
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "c8619f0",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8"
+    },
+    "elements": [
+      {
+        "id": "52a1bbe",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "3bc4d53",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "Brexit Planning: Four UK Forwarding Checkpoints",
+              "header_size": "h2",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "90e4d0e",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style='text-align:center;'>Review these HMRC and delivery rules before you consolidate a multi-seller cart bound for Britain.</p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "d646950",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 30,
+            "column": "30",
+            "row": "30"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "edd0a33",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "ca4a05e",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/file-shield.svg",
+                      "id": 30951
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "c8162b4",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "HMRC Import VAT After Brexit",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "4ee72e0",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Most commercial parcels from Thailand to Great Britain attract UK import VAT. Gift relief is limited and declared value is checked against marketplace receipts. DDP quotes can include VAT so your recipient pays nothing extra at the door.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "0d13cdf",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "7dc39e5",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/box-open.svg",
+                      "id": 31518
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3e65dd7",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Royal Mail and Courier Last Mile",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "b3113ac",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">After customs release, UK delivery may continue via Royal Mail, Parcelforce, or a courier partner. Accurate UK postcodes and mobile numbers reduce failed attempts.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "d42e49a",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "33f001e",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/weight-hanging.svg",
+                      "id": 31505
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "d00b2bf",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Commercial Invoices and Contents",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "c7277d8",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Marketplace orders need honest commercial descriptions - not a generic gift label when the box contains retail goods.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "21e989a",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "534cc83",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/timer.svg",
+                      "id": 31510
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 48,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3eef1b0",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "UK Border Restricted Goods",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 22,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 27,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "de911d2",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Certain foods, plant products, medicines, and counterfeit goods are restricted at the UK border. Thai snacks, herbal products, and cosmetics should be checked before purchase.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "120eae0",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 0,
+        "column": "0",
+        "row": "0"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "background_color": "#F1F4F8"
+    },
+    "elements": [
+      {
+        "id": "274759f",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "30",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "1181050",
+            "elType": "widget",
+            "widgetType": "heading",
+            "settings": {
+              "title": "How Thailand-to-UK Mail Forwarding Works",
+              "header_size": "h2",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 40,
+                "sizes": []
+              },
+              "typography_font_weight": "700",
+              "typography_line_height": {
+                "unit": "px",
+                "size": 45,
+                "sizes": []
+              },
+              "typography_font_size_mobile": {
+                "unit": "px",
+                "size": 35,
+                "sizes": []
+              },
+              "__globals__": {
+                "title_color": "globals/colors?id=primary"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "d65336c",
+            "elType": "widget",
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p style='text-align:center;'>Five steps from Thai checkout to UK doorstep - the same clear flow Thai Nexus uses on service pages.</p>",
+              "align": "center",
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "400",
+              "typography_line_height": {
+                "unit": "em",
+                "size": 1.55,
+                "sizes": []
+              },
+              "__globals__": {
+                "text_color": "globals/colors?id=text"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "85b3e46",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 20,
+            "column": "20",
+            "row": "20"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "0",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 5,
+            "sizes": []
+          },
+          "grid_rows_grid": {
+            "unit": "fr",
+            "size": 1,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "baabae6",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "3f15697",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-1.svg",
+                      "id": 4721
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "a71254f",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Open a UK Forwarding Mailbox",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "e984555",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Choose a Thai Nexus plan and receive a street address in Hua Hin or Bangkok for domestic checkout.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "3f5f2d6",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "fcd0169",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-2.svg",
+                      "id": 4728
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "2ac4f48",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Shop Thai Sellers and Marketplaces",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3afc134",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">We receive, photograph, and store each parcel until you request consolidation.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "563feac",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "6b3e3c3",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/05/circle-3.svg",
+                      "id": 4732
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "7ee71c5",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Declare Contents for HMRC",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "05f70a3",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Customs paperwork uses honest value and product descriptions - UK import VAT follows declared contents.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "a37a5f4",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "392bf0c",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/circle-4.svg",
+                      "id": 30868
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "d0230a5",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Dispatch on a UK Express Lane",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "3b3f7a2",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">Express air leaves Bangkok or Hua Hin with tracking. DDP is available when you want VAT in the quote.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "5a6d8b4",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "59d4901",
+                "elType": "widget",
+                "widgetType": "icon",
+                "settings": {
+                  "selected_icon": {
+                    "value": {
+                      "url": "https://thainexus.co.th/wp-content/uploads/2025/08/circle-4.svg",
+                      "id": 30868
+                    },
+                    "library": "svg"
+                  },
+                  "align": "left",
+                  "size": {
+                    "unit": "px",
+                    "size": 60,
+                    "sizes": []
+                  },
+                  "size_mobile": {
+                    "unit": "px",
+                    "size": 50,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "primary_color": "globals/colors?id=secondary",
+                    "secondary_color": "globals/colors?id=6664088",
+                    "hover_primary_color": "globals/colors?id=primary",
+                    "hover_secondary_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "45293f6",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Royal Mail or Courier Finish",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 25,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 30,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "950ee52",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><span style=\"font-weight: 400;\">After UK customs release, delivery continues to your postcode via Royal Mail, Parcelforce, or courier.</span></p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      },
+      {
+        "id": "837a5f6",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 0,
+            "column": "0",
+            "row": "0"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "30",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "flex_justify_content": "center"
+        },
+        "elements": [
+          {
+            "id": "90dbead",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Get Your Thai Mailing Address",
+              "link": {
+                "url": "/en/mailbox-pricing/",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "__globals__": {
+                "background_color": "globals/colors?id=secondary",
+                "button_background_hover_color": "globals/colors?id=primary",
+                "button_text_color": "globals/colors?id=6664088",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "0d5cf04",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "__globals__": {
+        "background_color": "globals/colors?id=primary"
+      }
+    },
+    "elements": [
+      {
+        "id": "62d5814",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "DDP vs DAP on the Thailand-to-UK Lane",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 50,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "d9856c4",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style='text-align:center;'><b>British recipients notice the difference at the doorstep. Choose landed-cost clarity before dispatch.</b></p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "2828487",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "flex_gap": {
+            "unit": "px",
+            "size": 30,
+            "column": "30",
+            "row": "30"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "20",
+            "right": "20",
+            "bottom": "20",
+            "left": "20",
+            "isLinked": false
+          },
+          "container_type": "grid",
+          "grid_columns_grid": {
+            "unit": "fr",
+            "size": 2,
+            "sizes": []
+          },
+          "grid_gaps": {
+            "column": "30",
+            "row": "30",
+            "isLinked": true,
+            "unit": "px"
+          }
+        },
+        "elements": [
+          {
+            "id": "485a984",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "e8b4caf",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "DDP (Delivered Duty Paid)",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "1d6a8bf",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>HMRC import VAT can be settled before the parcel leaves Thailand.</b></p><p><b>Ideal when you send gifts to family who should not pay at the door.</b></p><p><b>Common for consolidated carts with a known declared value.</b></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "7c8d9bf",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "50",
+                "right": "50",
+                "bottom": "50",
+                "left": "50",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "3",
+                "right": "3",
+                "bottom": "3",
+                "left": "3",
+                "isLinked": true
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "ff2f4fe",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "DAP (Delivered At Place)",
+                  "header_size": "h3",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Roboto Condensed",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 33,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "c1da806",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>UK VAT and any duties are paid by the recipient on delivery.</b></p><p><b>Royal Mail or the courier may hold the parcel until payment clears.</b></p><p><b>Can work for low-value personal mail when a customs charge is expected.</b></p>",
+                  "align": "center",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "53d030d",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 12,
+        "column": "12",
+        "row": "12"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "40",
+        "bottom": "80",
+        "left": "40",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "4479192",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Where Your UK-Bound Mail Is Received in Thailand",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "552e3ca",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p style='text-align:center;'>Two Thai Nexus Point branches - Hua Hin flagship and Bangkok logistics hub. Both are valid receiving addresses for Thailand-to-UK forwarding.</p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=text"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "f5a72b0",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_gap": {
+            "unit": "px",
+            "size": 24,
+            "column": "24",
+            "row": "24"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "24",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          }
+        },
+        "elements": [
+          {
+            "id": "54ec059",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "6532a40",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Hua Hin",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 26,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 31,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "32eded5",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>Flagship Logistics Hub</b></p><p>39/743 Soi Mooban Hua Na, Nong Kae, Hua Hin, Prachuap Khiri Khan 77110</p><p>Mon-Sun: 8 AM - 9 PM</p><p>+66 92 327 7723</p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "54a5ee0",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Branch Details",
+                  "link": {
+                    "url": "https://thainexus.co.th/en/locations/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "89c73d3",
+            "elType": "container",
+            "settings": {
+              "content_width": "full",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "border_color": "#ECECEC",
+              "padding": {
+                "unit": "px",
+                "top": "25",
+                "right": "25",
+                "bottom": "25",
+                "left": "25",
+                "isLinked": true
+              },
+              "background_background": "classic",
+              "border_radius": {
+                "unit": "px",
+                "top": "10",
+                "right": "10",
+                "bottom": "10",
+                "left": "10",
+                "isLinked": true
+              },
+              "box_shadow_box_shadow_type": "yes",
+              "box_shadow_box_shadow": {
+                "horizontal": 0,
+                "vertical": 0,
+                "blur": 20,
+                "spread": 0,
+                "color": "rgba(0, 0, 0, 0.04)"
+              },
+              "__globals__": {
+                "background_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": [
+              {
+                "id": "dab59ed",
+                "elType": "widget",
+                "widgetType": "heading",
+                "settings": {
+                  "title": "Bangkok",
+                  "header_size": "h3",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 26,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "700",
+                  "typography_line_height": {
+                    "unit": "px",
+                    "size": 31,
+                    "sizes": []
+                  },
+                  "typography_font_size_mobile": {
+                    "unit": "px",
+                    "size": 28,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "title_color": "globals/colors?id=primary"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "49a200a",
+                "elType": "widget",
+                "widgetType": "text-editor",
+                "settings": {
+                  "editor": "<p><b>Bangkok Logistics Hub</b></p><p>3/3 Inthamara 35 Alley, Ratchadaphisek, Din Daeng, Bangkok 10400</p><p>Mon-Sat: 8 AM - 5 PM \u00b7 Sun: Closed</p><p>+66 61 606 2446</p>",
+                  "align": "left",
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "400",
+                  "typography_line_height": {
+                    "unit": "em",
+                    "size": 1.55,
+                    "sizes": []
+                  },
+                  "__globals__": {
+                    "text_color": "globals/colors?id=text"
+                  }
+                },
+                "elements": []
+              },
+              {
+                "id": "c07372c",
+                "elType": "widget",
+                "widgetType": "button",
+                "settings": {
+                  "text": "Branch Details",
+                  "link": {
+                    "url": "https://thainexus.co.th/en/locations/",
+                    "is_external": "",
+                    "nofollow": "",
+                    "custom_attributes": ""
+                  },
+                  "typography_typography": "custom",
+                  "typography_font_family": "Montserrat",
+                  "typography_font_size": {
+                    "unit": "px",
+                    "size": 18,
+                    "sizes": []
+                  },
+                  "typography_font_weight": "600",
+                  "__globals__": {
+                    "background_color": "globals/colors?id=primary",
+                    "button_background_hover_color": "globals/colors?id=secondary",
+                    "button_text_color": "globals/colors?id=6664088",
+                    "hover_color": "globals/colors?id=6664088"
+                  }
+                },
+                "elements": []
+              }
+            ],
+            "isInner": true
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "3774a01",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 20,
+        "column": "20",
+        "row": "20"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      }
+    },
+    "elements": [
+      {
+        "id": "45d640a",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Frequently Asked Questions: Mail Forwarding Thailand to UK",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 40,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 45,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 35,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=primary"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "1978bd4",
+        "elType": "widget",
+        "widgetType": "html",
+        "settings": {
+          "html": "<script type=\"application/ld+json\">\r\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How does mail forwarding from Thailand to the UK work?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Rent a Thai Nexus mailbox in Hua Hin or Bangkok and receive a real Thai street address. Shop Thai sellers or marketplaces that ship domestically only, then forward to your UK address with Thai Nexus Express. We handle packing, export paperwork, and tracked delivery to Royal Mail or courier partners for final mile delivery in the United Kingdom.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Do I pay VAT on parcels forwarded from Thailand to the UK?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Most commercial parcels sent from Thailand to the UK are subject to UK import VAT. Since Brexit, goods entering Great Britain follow HMRC rules rather than EU free movement. Declared value, product type, and whether duties apply all affect the total landed cost. Thai Nexus Express can quote DDP service so VAT and duties are included upfront when available.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What changed for UK imports after Brexit?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"The UK no longer applies EU customs union rules to goods arriving from Thailand. Parcels clear through HMRC with commercial invoices or customs declarations as required. Low-value gift rules and VAT treatment differ from pre-2021 EU imports. Read this guide before you consolidate multiple Thai orders into one UK-bound shipment.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Can I use Thai Nexus to shop Lazada Thailand and Shopee Thailand for UK delivery?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. Use your Thai Nexus mailing address at checkout on Lazada Thailand, Shopee Thailand, or any Thai store that ships domestically. When all packages arrive in Hua Hin or Bangkok, request consolidation and forward a single shipment to your UK home or business address.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How long does mail forwarding from Thailand to the UK take?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Express air freight from Bangkok often reaches major destinations in roughly five to eight days, depending on the lane. Express air to the United Kingdom typically takes 5-8 business days after dispatch. Economy and sea options cost less for heavy shipments but take longer. Peak seasons and UK public holidays can add buffer time you should plan for.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Royal Mail or courier for final delivery in the UK?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"After your parcel clears UK customs, final delivery may be through Royal Mail, Parcelforce, or a courier partner depending on the service level and postcode. Thai Nexus Express uses tracked lanes end to end so you can follow the shipment from Thailand to your UK door.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What items are restricted when forwarding mail to the UK?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"HMRC and UK border rules restrict or ban certain goods including some foods, plant products, medicines, weapons, and counterfeit items. Cosmetics, supplements, and snacks often need extra checks. Contact Thai Nexus before you buy if you are unsure whether your items can enter the UK.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Can Thai Nexus consolidate multiple Thai orders for one UK shipment?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. We hold packages at your mailbox in Hua Hin or Bangkok, repack them into one carton, and send a single international shipment to the UK. Consolidation lowers per-parcel handling and air freight. UK import VAT still applies to the combined declared value.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"What is proxy shopping for UK customers?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Proxy shopping means Thai Nexus buys items for you when a Thai seller will not accept your foreign payment card or ship outside Thailand. Share the product link; we purchase, receive at your mailbox, and forward to your UK address through Thai Nexus Express.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"DDP vs DAP for mail forwarding to the UK\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"With DDP (Delivered Duty Paid), Thai Nexus can include UK VAT and import charges in your quote so the recipient pays nothing extra on delivery. With DAP (Delivered at Place), the recipient may pay VAT and customs fees when the parcel arrives. DDP suits the UK lane when you want predictable landed cost.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Do gifts from Thailand to the UK need a commercial invoice?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Even personal gifts usually need accurate customs declarations showing contents and value. HMRC uses declared value to assess VAT. Mislabeling a commercial order as a gift can cause delays or penalties. Thai Nexus prepares honest paperwork before your parcel leaves Thailand.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Can I forward bank letters and documents to the UK?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. Bank correspondence, visa paperwork, and contracts often need tracked express service with the correct UK recipient name and postcode. Document-only shipments may qualify for faster handling than mixed retail parcels. Tell us the contents when you request forwarding.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How should I declare value for UK customs?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Declare the price you paid for goods, including domestic Thai shipping where relevant. Under-declaring to reduce VAT creates HMRC risk including holds, fees, or return to sender. Our team in Hua Hin and Bangkok reviews common UK lane mistakes before dispatch.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Which Thai Nexus location should I use for UK forwarding?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Use either Thai Nexus Point Hua Hin or Bangkok. Both receive mail and parcels for international forwarding. Express freight to the UK typically departs from Bangkok. See our branch locations page for hours and phone numbers.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Is mail forwarding Thailand to UK different from shipping a single parcel?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Mail forwarding includes an ongoing Thai mailing address, storage, optional consolidation, and repeat shipments from the same mailbox. One-off courier shipping suits a single parcel without a rental address. Most UK customers who shop Thai marketplaces regularly choose mailbox rental plus forwarding.\"\n      }\n    }\n  ]\n}\r\n</script>\r\n"
+        },
+        "elements": []
+      },
+      {
+        "id": "f57ab2b",
+        "elType": "widget",
+        "widgetType": "nested-accordion",
+        "settings": {
+          "items": [
+            {
+              "item_title": " How does mail forwarding from Thailand to the UK work?",
+              "_id": "4b9b847"
+            },
+            {
+              "item_title": " Do I pay VAT on parcels forwarded from Thailand to the UK?",
+              "_id": "f1cea68"
+            },
+            {
+              "item_title": " What changed for UK imports after Brexit?",
+              "_id": "bef69e6"
+            },
+            {
+              "item_title": " Can I use Thai Nexus to shop Lazada Thailand and Shopee Thailand for UK delivery?",
+              "_id": "533e39b"
+            },
+            {
+              "item_title": " How long does mail forwarding from Thailand to the UK take?",
+              "_id": "5daa0ab"
+            },
+            {
+              "item_title": " Royal Mail or courier for final delivery in the UK?",
+              "_id": "1b9d618"
+            },
+            {
+              "item_title": " What items are restricted when forwarding mail to the UK?",
+              "_id": "a1b7e1e"
+            },
+            {
+              "item_title": " Can Thai Nexus consolidate multiple Thai orders for one UK shipment?",
+              "_id": "3d226a8"
+            },
+            {
+              "item_title": " What is proxy shopping for UK customers?",
+              "_id": "b9731b1"
+            },
+            {
+              "item_title": " DDP vs DAP for mail forwarding to the UK",
+              "_id": "68d03b0"
+            },
+            {
+              "item_title": " Do gifts from Thailand to the UK need a commercial invoice?",
+              "_id": "609276a"
+            },
+            {
+              "item_title": " Can I forward bank letters and documents to the UK?",
+              "_id": "50d328d"
+            },
+            {
+              "item_title": " How should I declare value for UK customs?",
+              "_id": "f07ac64"
+            },
+            {
+              "item_title": " Which Thai Nexus location should I use for UK forwarding?",
+              "_id": "04b781d"
+            },
+            {
+              "item_title": " Is mail forwarding Thailand to UK different from shipping a single parcel?",
+              "_id": "5371ad8"
+            }
+          ]
+        },
+        "elements": [
+          {
+            "id": "ce9e7ee",
+            "elType": "container",
+            "settings": {
+              "_title": "How does mail forwarding from Thailand to the UK",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "21424fa",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "91e438d",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Rent a Thai Nexus mailbox in Hua Hin or Bangkok and receive a real Thai street address. Shop Thai sellers or marketplaces that ship domestically only, then forward to your UK address with Thai Nexus Express. We handle packing, export paperwork, and tracked delivery to Royal Mail or courier partners for final mile delivery in the United Kingdom.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "d82647e",
+            "elType": "container",
+            "settings": {
+              "_title": "Do I pay VAT on parcels forwarded from Thailand ",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "51f04ec",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "fbc8391",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Most commercial parcels sent from Thailand to the UK are subject to UK import VAT. Since Brexit, goods entering Great Britain follow HMRC rules rather than EU free movement. Declared value, product type, and whether duties apply all affect the total landed cost. Thai Nexus Express can quote DDP service so VAT and duties are included upfront when available.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "b4cb895",
+            "elType": "container",
+            "settings": {
+              "_title": "What changed for UK imports after Brexit?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "a2b1e69",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "9b899f9",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">The UK no longer applies EU customs union rules to goods arriving from Thailand. Parcels clear through HMRC with commercial invoices or customs declarations as required. Low-value gift rules and VAT treatment differ from pre-2021 EU imports. Read this guide before you consolidate multiple Thai orders into one UK-bound shipment.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "e1462eb",
+            "elType": "container",
+            "settings": {
+              "_title": "Can I use Thai Nexus to shop Lazada Thailand and",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "81a6405",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "6dee95d",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Yes. Use your Thai Nexus mailing address at checkout on Lazada Thailand, Shopee Thailand, or any Thai store that ships domestically. When all packages arrive in Hua Hin or Bangkok, request consolidation and forward a single shipment to your UK home or business address.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "5f13658",
+            "elType": "container",
+            "settings": {
+              "_title": "How long does mail forwarding from Thailand to t",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "47ce312",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "11324e4",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Express air freight from Bangkok often reaches major destinations in roughly five to eight days, depending on the lane. Express air to the United Kingdom typically takes 5-8 business days after dispatch. Economy and sea options cost less for heavy shipments but take longer. Peak seasons and UK public holidays can add buffer time you should plan for.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "3f826a8",
+            "elType": "container",
+            "settings": {
+              "_title": "Royal Mail or courier for final delivery in the ",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "c076c37",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "2f79893",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">After your parcel clears UK customs, final delivery may be through Royal Mail, Parcelforce, or a courier partner depending on the service level and postcode. Thai Nexus Express uses tracked lanes end to end so you can follow the shipment from Thailand to your UK door.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "2dbcf58",
+            "elType": "container",
+            "settings": {
+              "_title": "What items are restricted when forwarding mail t",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "5f2dfa4",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "cd09870",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">HMRC and UK border rules restrict or ban certain goods including some foods, plant products, medicines, weapons, and counterfeit items. Cosmetics, supplements, and snacks often need extra checks. Contact Thai Nexus before you buy if you are unsure whether your items can enter the UK.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "7e227c1",
+            "elType": "container",
+            "settings": {
+              "_title": "Can Thai Nexus consolidate multiple Thai orders ",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "54cf7e5",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "3303623",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Yes. We hold packages at your mailbox in Hua Hin or Bangkok, repack them into one carton, and send a single international shipment to the UK. Consolidation lowers per-parcel handling and air freight. UK import VAT still applies to the combined declared value.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "18c5b09",
+            "elType": "container",
+            "settings": {
+              "_title": "What is proxy shopping for UK customers?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "05a5f8b",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "91f2bcf",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Proxy shopping means Thai Nexus buys items for you when a Thai seller will not accept your foreign payment card or ship outside Thailand. Share the product link; we purchase, receive at your mailbox, and forward to your UK address through Thai Nexus Express.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "ad52883",
+            "elType": "container",
+            "settings": {
+              "_title": "DDP vs DAP for mail forwarding to the UK",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "de79da1",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "b05f6a6",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">With DDP (Delivered Duty Paid), Thai Nexus can include UK VAT and import charges in your quote so the recipient pays nothing extra on delivery. With DAP (Delivered at Place), the recipient may pay VAT and customs fees when the parcel arrives. DDP suits the UK lane when you want predictable landed cost.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "b61ff77",
+            "elType": "container",
+            "settings": {
+              "_title": "Do gifts from Thailand to the UK need a commerci",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "15a18e3",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "eae3392",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Even personal gifts usually need accurate customs declarations showing contents and value. HMRC uses declared value to assess VAT. Mislabeling a commercial order as a gift can cause delays or penalties. Thai Nexus prepares honest paperwork before your parcel leaves Thailand.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "c486582",
+            "elType": "container",
+            "settings": {
+              "_title": "Can I forward bank letters and documents to the ",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "015786e",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "358bfbd",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Yes. Bank correspondence, visa paperwork, and contracts often need tracked express service with the correct UK recipient name and postcode. Document-only shipments may qualify for faster handling than mixed retail parcels. Tell us the contents when you request forwarding.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "a1514f2",
+            "elType": "container",
+            "settings": {
+              "_title": "How should I declare value for UK customs?",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "6ac845e",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "dd7fd86",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Declare the price you paid for goods, including domestic Thai shipping where relevant. Under-declaring to reduce VAT creates HMRC risk including holds, fees, or return to sender. Our team in Hua Hin and Bangkok reviews common UK lane mistakes before dispatch.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "0360fd2",
+            "elType": "container",
+            "settings": {
+              "_title": "Which Thai Nexus location should I use for UK fo",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "10d27d7",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "50605f4",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Use either Thai Nexus Point Hua Hin or Bangkok. Both receive mail and parcels for international forwarding. Express freight to the UK typically departs from Bangkok. See our branch locations page for hours and phone numbers.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          },
+          {
+            "id": "bbd4306",
+            "elType": "container",
+            "settings": {
+              "_title": "Is mail forwarding Thailand to UK different from",
+              "content_width": "full"
+            },
+            "elements": [
+              {
+                "id": "78c02ff",
+                "elType": "container",
+                "settings": {
+                  "flex_direction": "column",
+                  "content_width": "full"
+                },
+                "elements": [
+                  {
+                    "id": "9b66f15",
+                    "elType": "widget",
+                    "widgetType": "text-editor",
+                    "settings": {
+                      "editor": "<p><span style=\"font-weight: 400;\">Mail forwarding includes an ongoing Thai mailing address, storage, optional consolidation, and repeat shipments from the same mailbox. One-off courier shipping suits a single parcel without a rental address. Most UK customers who shop Thai marketplaces regularly choose mailbox rental plus forwarding.</span></p>",
+                      "align": "left",
+                      "typography_typography": "custom",
+                      "typography_font_family": "Montserrat",
+                      "typography_font_size": {
+                        "unit": "px",
+                        "size": 18,
+                        "sizes": []
+                      },
+                      "typography_font_weight": "400",
+                      "typography_line_height": {
+                        "unit": "em",
+                        "size": 1.55,
+                        "sizes": []
+                      },
+                      "__globals__": {
+                        "text_color": "globals/colors?id=text"
+                      }
+                    },
+                    "elements": []
+                  }
+                ],
+                "isInner": true
+              }
+            ],
+            "isInner": true
+          }
+        ]
+      }
+    ],
+    "isInner": false
+  },
+  {
+    "id": "62657a2",
+    "elType": "container",
+    "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_gap": {
+        "unit": "px",
+        "size": 16,
+        "column": "16",
+        "row": "16"
+      },
+      "padding": {
+        "unit": "px",
+        "top": "80",
+        "right": "20",
+        "bottom": "80",
+        "left": "20",
+        "isLinked": false
+      },
+      "background_background": "classic",
+      "__globals__": {
+        "background_color": "globals/colors?id=primary"
+      }
+    },
+    "elements": [
+      {
+        "id": "3dd5642",
+        "elType": "widget",
+        "widgetType": "heading",
+        "settings": {
+          "title": "Ready to Forward from Thailand to the United Kingdom?",
+          "header_size": "h2",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 42,
+            "sizes": []
+          },
+          "typography_font_weight": "700",
+          "typography_line_height": {
+            "unit": "px",
+            "size": 47,
+            "sizes": []
+          },
+          "typography_font_size_mobile": {
+            "unit": "px",
+            "size": 37,
+            "sizes": []
+          },
+          "__globals__": {
+            "title_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "37bb017",
+        "elType": "widget",
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p>Start with a Thai Nexus mailbox, forward when your cart is ready, and track every shipment to your UK address. <a href=\"/en/mail-forwarding-from-thailand/\">Browse other destination guides</a>.</p>",
+          "align": "center",
+          "typography_typography": "custom",
+          "typography_font_family": "Montserrat",
+          "typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+          },
+          "typography_font_weight": "400",
+          "typography_line_height": {
+            "unit": "em",
+            "size": 1.55,
+            "sizes": []
+          },
+          "__globals__": {
+            "text_color": "globals/colors?id=6664088"
+          }
+        },
+        "elements": []
+      },
+      {
+        "id": "5c8ac4c",
+        "elType": "container",
+        "settings": {
+          "content_width": "full",
+          "flex_direction": "row",
+          "flex_gap": {
+            "unit": "px",
+            "size": 12,
+            "column": "12",
+            "row": "12"
+          },
+          "padding": {
+            "unit": "px",
+            "top": "16",
+            "right": "0",
+            "bottom": "0",
+            "left": "0",
+            "isLinked": false
+          },
+          "flex_justify_content": "center"
+        },
+        "elements": [
+          {
+            "id": "aaa361a",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "Start UK Forwarding",
+              "link": {
+                "url": "/en/mailbox-pricing/",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "__globals__": {
+                "background_color": "globals/colors?id=secondary",
+                "button_background_hover_color": "globals/colors?id=primary",
+                "button_text_color": "globals/colors?id=6664088",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          },
+          {
+            "id": "7e4b77d",
+            "elType": "widget",
+            "widgetType": "button",
+            "settings": {
+              "text": "WhatsApp Our Team",
+              "link": {
+                "url": "https://wa.me/message/222T4QU4U3ICF1",
+                "is_external": "",
+                "nofollow": "",
+                "custom_attributes": ""
+              },
+              "typography_typography": "custom",
+              "typography_font_family": "Montserrat",
+              "typography_font_size": {
+                "unit": "px",
+                "size": 18,
+                "sizes": []
+              },
+              "typography_font_weight": "600",
+              "border_border": "solid",
+              "border_width": {
+                "unit": "px",
+                "top": "2",
+                "right": "2",
+                "bottom": "2",
+                "left": "2",
+                "isLinked": true
+              },
+              "__globals__": {
+                "button_text_color": "globals/colors?id=6664088",
+                "border_color": "globals/colors?id=6664088",
+                "background_color": "",
+                "button_background_hover_color": "globals/colors?id=secondary",
+                "hover_color": "globals/colors?id=6664088"
+              }
+            },
+            "elements": []
+          }
+        ],
+        "isInner": true
+      }
+    ],
+    "isInner": false
+  }
+]

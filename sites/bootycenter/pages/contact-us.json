@@ -1,0 +1,149 @@
+{
+  "page_id": "contact-us",
+  "post_id": 5095,
+  "focus_keyword": "contact us",
+  "design_version": "2026-06-25-flat-v6",
+  "industry": "fitness",
+  "style": "flat-minimal",
+  "palette": {
+    "brand": "#FF0080",
+    "background": "#FFFFFF",
+    "background_alt": "#F5FDEF",
+    "text": "#111827",
+    "body": "#4B5563",
+    "accent": "#FFBAA7"
+  },
+  "seo": {
+    "title": "Contact Us - Proven Glute Coaching in 1 Day | Booty Center",
+    "description": "Contact us for Booty Center glute coaching, program help, and shop support. Email or WhatsApp our team for a proven reply within 1 business day.",
+    "canonical_path": "/contact-us/",
+    "featured_image_alt": "Booty Center contact us page - glute coaching support team",
+    "hero_image_id": 6650,
+    "hero_image_alt": "Contact us at Booty Center for personalized glute coaching support"
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "label": "Client support",
+      "headline": "Contact Us",
+      "subline": "When you contact us, you reach real Booty Center glute coaches and support staff - not a ticket queue. Email or WhatsApp for program questions, coaching help, or shop orders. Most messages get a reply within one business day.",
+      "primary_cta": {"label": "Email team@bootycenter.com", "url": "mailto:team@bootycenter.com"},
+      "secondary_cta": {"label": "WhatsApp us", "url": "https://wa.me/573027091986"}
+    },
+    {
+      "type": "intro_seo",
+      "title": "Contact Us for Booty Center Glute Coaching",
+      "paragraphs": [
+        "Booty Center helps women worldwide with personalized glute training, expert coach matching, and clear support when plans change. This page is the fastest way to ask about programs, billing, or training-week questions before or after you enroll.",
+        "Whether you are comparing coaching options on our <a href=\"/\">personalized glute training homepage</a>, reading <a href=\"/articles/\">glute training articles</a>, or meeting <a href=\"/glute-expert-coaches/\">glute expert coaches</a>, you can reach our team here for a direct answer. Tell us your goal, time zone, and whether you train at home or in a gym so we route your message to the right specialist."
+      ]
+    },
+    {
+      "type": "offerings",
+      "title": "How we can help when you contact us",
+      "items": [
+        {
+          "title": "Program questions",
+          "body": "Learn how personalized glute training works, what equipment you need, and how coach matching fits your schedule. New clients often write before enrolling to confirm Booty Center is the right fit for hip thrust progress, glute growth, and sustainable strength blocks."
+        },
+        {
+          "title": "Coaching support",
+          "body": "Existing clients get form reviews, schedule changes, and training-week help from glute experts who know your program block and goals. For mid-block form checks, include exercise names and a short video link so coaches can reply with precise cues."
+        },
+        {
+          "title": "Shop and billing",
+          "body": "Order updates, refunds, and apparel questions for Booty Center shop purchases. Include your order number when you ask about shipping, sizing, or delivery timing so support can pull your record quickly."
+        },
+        {
+          "title": "Press and partnerships",
+          "body": "Media, affiliate, and collaboration inquiries are welcome. Share your publication, audience size, and proposed timeline. Our team reviews partnership requests weekly and replies with clear next steps."
+        }
+      ]
+    },
+    {
+      "type": "process",
+      "title": "What happens when you contact us",
+      "lead": "Every message follows the same simple path so you always know what to expect from Booty Center support.",
+      "steps": [
+        {
+          "title": "Send your message",
+          "body": "Email team@bootycenter.com or WhatsApp +57 302 7091986. Include your name, time zone, and whether you are a new or current client."
+        },
+        {
+          "title": "We route to the right coach",
+          "body": "A Booty Center team member reads your note. Program and form questions go to coaching staff. Shop and billing requests go to operations support."
+        },
+        {
+          "title": "You get a clear reply",
+          "body": "Most messages receive a reply within one business day. Complex program reviews may take slightly longer if a senior glute expert needs to review your training history."
+        },
+        {
+          "title": "Follow-up if needed",
+          "body": "If your question needs more detail, we ask once and keep the thread on the same channel. You never have to repeat your story across multiple support tickets."
+        }
+      ]
+    },
+    {
+      "type": "channels",
+      "subtitle": "Reach us directly",
+      "title": "Contact us by email, WhatsApp, or social",
+      "lead": "Pick the channel that fits your question. Every message is read by our team, not a bot. For urgent training-week clarifications, WhatsApp is usually fastest."
+    },
+    {
+      "type": "trust",
+      "title": "Why clients contact us",
+      "stats": [
+        {"value": "1 day", "label": "Typical reply time"},
+        {"value": "3,200+", "label": "Women coached worldwide"},
+        {"value": "Real coaches", "label": "No generic ticket queue"}
+      ],
+      "quote": "I had a form question mid-block and got a clear answer the same day. It felt like talking to my coach, not a help desk.",
+      "attribution": "Booty Center client",
+      "note": "Booty Center provides fitness coaching, not medical treatment. For general physical activity guidance, see the ACSM physical activity guidelines. Do not send medical emergencies through this page - use local emergency services."
+    },
+    {
+      "type": "faq",
+      "title": "Contact us FAQs",
+      "items": [
+        {
+          "q": "How fast does Booty Center reply to contact us messages?",
+          "a": "Most emails and WhatsApp messages receive a reply within one business day. Complex program questions may take slightly longer if a senior glute expert needs to review your details."
+        },
+        {
+          "q": "Can I contact Booty Center before enrolling in a program?",
+          "a": "Yes. Ask about coaching options, pricing, and whether Booty Center fits your goals before you start on the <a href=\"/\">homepage</a>."
+        },
+        {
+          "q": "Which contact method is best for coaching questions?",
+          "a": "WhatsApp is best for quick clarifications during a training week. Email works well for longer program history, photos, and onboarding documents."
+        },
+        {
+          "q": "What should I include in my message?",
+          "a": "Your goal, training experience, equipment, time zone, and whether you are a current client. Video links help coaches give better form feedback."
+        },
+        {
+          "q": "Do you offer phone support?",
+          "a": "We primarily support clients through email and WhatsApp so coaches can review messages carefully and respond with accurate program guidance."
+        },
+        {
+          "q": "Can I ask about shop orders and refunds?",
+          "a": "Yes. Include your order number and the product name. Shop requests are handled by our operations team separately from coaching messages."
+        },
+        {
+          "q": "Is Booty Center support available worldwide?",
+          "a": "Yes. We coach clients across time zones online and support in-person options where available. Share your location and schedule so we suggest the best coaching path."
+        },
+        {
+          "q": "Where can I learn more while I wait for a reply?",
+          "a": "Browse <a href=\"/articles/\">glute training articles</a>, meet <a href=\"/glute-expert-coaches/\">glute expert coaches</a>, shop <a href=\"/shop/\">Booty Center apparel</a>, or read our <a href=\"/privacy-policy/\">privacy</a> and <a href=\"/terms-and-conditions/\">terms</a>."
+        }
+      ]
+    },
+    {
+      "type": "closing_cta",
+      "title": "Ready to contact us or explore first?",
+      "subline": "Meet our coaches, compare programs, or read articles before you send a message. When you are ready, email or WhatsApp our team.",
+      "button": {"label": "Meet our coaches", "url": "/glute-expert-coaches/"}
+    }
+  ]
+}

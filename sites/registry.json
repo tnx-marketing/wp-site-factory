@@ -1,0 +1,19 @@
+{
+  "default_site": "thainexus",
+  "sites": [
+    {
+      "id": "thainexus",
+      "name": "Thai Nexus",
+      "url": "https://thainexus.co.th",
+      "mcp_server": "elementor-mcp",
+      "config": "sites/thainexus/site.json"
+    },
+    {
+      "id": "bootycenter",
+      "name": "Booty Center",
+      "url": "https://bootycenter.com",
+      "mcp_server": "elementor-mcp-bootycenter",
+      "config": "sites/bootycenter/site.json"
+    }
+  ]
+}

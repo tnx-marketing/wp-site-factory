@@ -1,0 +1,30 @@
+{
+  "title": "Contact Us - Mint Support",
+  "site_id": "bootycenter",
+  "status": "review",
+  "created_at": "2026-06-25T12:00:00+00:00",
+  "updated_at": "2026-06-27T19:29:28+00:00",
+  "sections": [
+    "nav",
+    "hero",
+    "offerings",
+    "trust",
+    "faq",
+    "cta",
+    "footer"
+  ],
+  "notes": "Flat contact page using Booty Center DNA: #FF0080 brand, #F5FDEF mint band, Roboto Condensed + Open Sans rhythm.\nRedesign: update the logo in nav and footer, download the current navbar from the website\nRedesign: Update the page per our styles and dna",
+  "palette": {
+    "primary": "#FF0080",
+    "secondary": "#111827",
+    "text": "#4B5563",
+    "surface_mint": "#F5FDEF"
+  },
+  "preview_file": "preview.html",
+  "style_id": "bootycenter-premium-flat",
+  "dna_sources": [
+    "sites/bootycenter/design-reference-pages.json",
+    "sites/bootycenter/mockups/contact-us.html"
+  ],
+  "id": "bootycenter-contact-flat"
+}
