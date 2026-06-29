@@ -3,5 +3,7 @@
 .cursor/mcp.json
 .DS_Store
 node_modules/
+__pycache__/
+*.pyc
 .wrangler/
 .dev.vars
