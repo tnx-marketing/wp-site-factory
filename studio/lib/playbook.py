@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from lib.copy_rules import CONTENT_RULES_SUMMARY
+
 ROOT = Path(__file__).resolve().parents[2]
 
 SITE_RULES: dict[str, list[str]] = {
@@ -53,6 +55,7 @@ def _read(rel: str) -> str:
 def load_playbook(site_id: str) -> str:
     chunks = [
         "# Staff playbook (mandatory for design + SEO)",
+        CONTENT_RULES_SUMMARY,
         SEO_GATE_SUMMARY,
     ]
     for rel in SITE_RULES.get(site_id, SITE_RULES.get("thainexus", [])):

@@ -7,6 +7,8 @@ import secrets
 from html import unescape
 from typing import Any
 
+from lib.copy_rules import sanitize_copy_string
+
 SECTION_BLOCK_RE = re.compile(
     r"<(nav|header|section|footer)\b([^>]*\bdata-section=\"([^\"]+)\"[^>]*)>(.*?)</\1>",
     re.DOTALL | re.IGNORECASE,
@@ -29,7 +31,7 @@ def eid() -> str:
 def _strip_html(text: str) -> str:
     text = re.sub(r"<br\s*/?>", "\n", text, flags=re.I)
     text = re.sub(r"<[^>]+>", "", text)
-    return unescape(re.sub(r"\s+", " ", text)).strip()
+    return sanitize_copy_string(unescape(re.sub(r"\s+", " ", text)).strip())
 
 
 def _parse_css_vars(html: str) -> dict[str, str]:

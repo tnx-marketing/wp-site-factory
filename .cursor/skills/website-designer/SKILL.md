@@ -26,6 +26,12 @@ The skill must trigger whenever a user asks to design a website, build a landing
 
 Always work in this order. First, read the two inputs: the industry and the color scheme. If the user gives an industry but no colors, choose a flat palette that fits that industry and explain your choice before continuing. If the user gives colors but no industry, ask one short question to learn the industry and wait for the answer. Never guess the industry silently.
 
+## Copy and icons
+
+- Never use en dashes or em dashes in any copy. Use a regular hyphen `-` only (e.g. `Mon-Fri`, `Bangkok-to-USA`).
+- Never use emojis in headings, body text, buttons, or labels.
+- Use custom icons instead: Font Awesome (`fas fa-*`) or inline SVG. Icons carry meaning; emoji characters do not belong in professional layouts.
+
 ## Context before redesign (required for existing pages)
 
 When the task is to **redesign, rebuild, or restyle** a page that already exists (WordPress, Elementor, HTML mockup, or export JSON), you must understand the page before changing it. Flat minimalism changes colors and spacing - it does **not** mean removing content.

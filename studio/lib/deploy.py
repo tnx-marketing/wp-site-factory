@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from site_config import auth_header, base_url, load_site  # noqa: E402
 
 from lib import design_styles, html_to_elementor, templates  # noqa: E402
+from lib.copy_rules import sanitize_copy_in_tree  # noqa: E402
 
 
 def _now() -> str:
@@ -239,6 +240,7 @@ def deploy_shot(
             pass
 
     elementor_json = html_to_elementor.html_shot_to_elementor(preview_html, tokens=tokens)
+    sanitize_copy_in_tree(elementor_json)
     builds_dir = ROOT / "sites" / site_id / "builds"
     builds_dir.mkdir(parents=True, exist_ok=True)
     export_path = builds_dir / f"{template_id}-elementor.json"

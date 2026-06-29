@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from lib import design_styles, templates
+from lib.copy_rules import CONTENT_RULES_SUMMARY, sanitize_html_copy
 from lib.playbook import load_playbook
 from lib.widgets_catalog import compose_page_html
 
@@ -75,6 +76,8 @@ def _build_system_prompt(style: dict[str, Any], site_dna: dict[str, Any]) -> str
 
 {playbook}
 
+{CONTENT_RULES_SUMMARY}
+
 Rules:
 - Output ONE complete self-contained HTML document only. No markdown fences.
 - Use flat solid colors from tokens only. No gradients, glow, or glass effects.
@@ -85,6 +88,7 @@ Rules:
 - Include responsive CSS with @media (max-width: 768px) stacking.
 - Minimum sections: nav, hero, two content sections, trust or FAQ, cta, footer.
 - Desktop-first design at 1440px container width.
+- Icons: Font Awesome classes (`fas fa-*`) or inline SVG from Site DNA. Never emoji characters.
 
 Site: {site_dna.get('name')} ({site_dna.get('site_id')})
 Brand voice: {site_dna.get('brand_voice') or 'Professional'}
@@ -199,13 +203,13 @@ def create_from_prompt(
     try:
         system = _build_system_prompt(style, site_dna)
         user_msg = f"Create a full page template for this brief:\n\n{prompt}\n\nSite id: {site_id}\nStyle: {style['name']}"
-        html = call_opus(system, user_msg)
+        html = sanitize_html_copy(call_opus(system, user_msg))
         message = f"Generated with {cfg['model_label']} ({cfg['model']})"
     except Exception as exc:
         if cfg["fallback"] != "compose":
             raise
         engine = "compose"
-        html = _compose_from_prompt(prompt, style, site_id, site_dna.get("name"))
+        html = sanitize_html_copy(_compose_from_prompt(prompt, style, site_id, site_dna.get("name")))
         message = f"Composed locally (set ANTHROPIC_API_KEY in .env for {cfg['model_label']}): {exc}"
 
     sections = _guess_sections(html)
@@ -376,7 +380,7 @@ User redesign request:
 Current HTML:
 {current_html[:120000]}"""
 
-    html = call_opus(system, user)
+    html = sanitize_html_copy(call_opus(system, user))
     sections = _guess_sections(html)
     templates.save_preview_html(template_id, html)
     meta["sections"] = sections

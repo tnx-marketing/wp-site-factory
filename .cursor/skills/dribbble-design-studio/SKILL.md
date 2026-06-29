@@ -102,6 +102,9 @@ When user asks you to create a page in Cursor (not only in studio UI):
 - `data-section` on every major block for comments
 - Industry-specific copy - no lorem ipsum
 - Read site `.mdc` rules + `website-designer` skill
+- **Punctuation:** regular hyphens only - never en or em dashes (`Bangkok-to-USA` not `Bangkok–USA`)
+- **Icons:** Font Awesome (`fas fa-*`) or site SVG assets - never emojis in copy, headings, or buttons
+- Studio auto-sanitizes saved shots via `studio/lib/copy_rules.py`; run `python3 scripts/studio/sanitize-shot.py --all` to fix legacy shots
 
 ## Create / assign a new style
 
@@ -121,6 +124,7 @@ Assign: PATCH `/api/registry/assignments` or UI dropdown.
 [ ] Built from widget library patterns
 [ ] Saved to studio/templates/ with style_id in meta.json
 [ ] Previewed desktop + tablet + mobile in canvas
+[ ] No en/em dashes or emojis in copy (hyphens + custom icons only)
 [ ] User approved (status: approved)
 [ ] Deployed to Elementor using elementor_map hints
 [ ] SEO gate passed

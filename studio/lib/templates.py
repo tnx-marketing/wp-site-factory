@@ -10,6 +10,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from lib.copy_rules import sanitize_html_copy
+
 ROOT = Path(__file__).resolve().parents[2]
 TEMPLATES_DIR = ROOT / "studio/templates"
 
@@ -160,7 +162,7 @@ def create_template(
     path_meta = base / "meta.json"
     path_meta.write_text(json.dumps(meta, indent=2))
     path_preview = base / "preview.html"
-    path_preview.write_text(preview_html)
+    path_preview.write_text(sanitize_html_copy(preview_html))
     _sync_path(path_meta)
     _sync_path(path_preview)
     save_comments(tid, [])
@@ -182,7 +184,7 @@ def load_preview_html(template_id: str) -> str:
 def save_preview_html(template_id: str, html: str) -> None:
     template_dir(template_id).mkdir(parents=True, exist_ok=True)
     path = template_dir(template_id) / "preview.html"
-    path.write_text(html)
+    path.write_text(sanitize_html_copy(html))
     _sync_path(path)
 
 
