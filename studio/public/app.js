@@ -752,8 +752,11 @@ function syncAgentStyleFromSite() {
 async function selectSite(siteId) {
   state.activeSite = siteId;
   await renderSitesView();
-  const dna = await api(`/api/sites/${siteId}/dna`);
-  renderDnaEditor(dna);
+  const [dna, secrets] = await Promise.all([
+    api(`/api/sites/${siteId}/dna`),
+    api(`/api/sites/${siteId}/secrets`),
+  ]);
+  renderDnaEditor(dna, secrets);
 }
 
 function bestOnLabel(bestOn) {
@@ -880,7 +883,80 @@ function wireBrandAssetEvents(dna) {
   });
 }
 
-function renderDnaEditor(dna) {
+function renderSecretsPanel(secrets) {
+  const wired = secrets.fully_wired;
+  const badge = wired
+    ? `<span class="badge approved">Connected</span>`
+    : `<span class="badge review">Needs secrets</span>`;
+
+  const fieldRows = (secrets.fields || [])
+    .map((f) => {
+      const inputType = f.sensitive ? "password" : "text";
+      const val = f.configured && !f.sensitive ? f.preview : "";
+      return `<div class="field">
+        <label for="secret-${f.key}">${escapeHtml(f.label)}</label>
+        <input id="secret-${f.key}" type="${inputType}" placeholder="${escapeHtml(f.hint)}" value="${escapeHtml(val)}" autocomplete="off" />
+      </div>`;
+    })
+    .join("");
+
+  const statusBits = [
+    secrets.env_configured ? "`.env` set" : "`.env` missing",
+    secrets.mcp_configured ? "MCP configured" : "MCP missing",
+  ].join(" · ");
+
+  return `
+    <section class="dna-secrets-block">
+      <div class="dna-brand-head">
+        <h3>Site secrets ${badge}</h3>
+      </div>
+      <p class="muted" style="font-size:12px;margin-bottom:12px">
+        WordPress Application Password for Elementor MCP. ${escapeHtml(statusBits)}
+      </p>
+      ${fieldRows}
+      <div class="editor-actions" style="margin-top:12px">
+        <button type="button" class="btn-save" id="save-secrets-btn">Save and wire MCP</button>
+        <button type="button" class="btn-muted" id="test-secrets-btn">Test connection</button>
+      </div>
+      <p id="secrets-status-msg" class="muted" style="font-size:12px;margin-top:10px"></p>
+    </section>`;
+}
+
+function wireSecretsEvents(secrets) {
+  $("#save-secrets-btn")?.addEventListener("click", async () => {
+    const payload = { site_id: secrets.site_id, apply: true };
+    for (const field of secrets.fields || []) {
+      const el = document.getElementById(`secret-${field.key}`);
+      if (el?.value.trim()) payload[field.key] = el.value.trim();
+    }
+    try {
+      const res = await api("/api/secrets", { method: "POST", body: JSON.stringify(payload) });
+      showToast("Secrets saved");
+      const msg = $("#secrets-status-msg");
+      if (msg) {
+        msg.textContent = res.status?.fully_wired
+          ? `Connected via ${res.applied?.mcp_server || secrets.mcp_server}`
+          : "Saved - complete all fields to wire MCP";
+      }
+      await selectSite(secrets.site_id);
+    } catch (err) {
+      alert(err.message || "Save failed");
+    }
+  });
+
+  $("#test-secrets-btn")?.addEventListener("click", async () => {
+    try {
+      const res = await api(`/api/sites/${secrets.site_id}/secrets/test`, { method: "POST", body: "{}" });
+      const msg = $("#secrets-status-msg");
+      if (msg) msg.textContent = res.message || (res.ok ? "OK" : "Failed");
+      showToast(res.ok ? "Connection OK" : "Connection failed");
+    } catch (err) {
+      alert(err.message || "Test failed");
+    }
+  });
+}
+
+function renderDnaEditor(dna, secrets) {
   const panel = $("#dna-editor");
   const ed = dna.editable || {};
   const swatches = Object.entries(dna.palette || {})
@@ -892,6 +968,7 @@ function renderDnaEditor(dna) {
     <h2>${escapeHtml(dna.name)}</h2>
     <p class="muted" style="margin:8px 0 12px">${escapeHtml(dna.url || "")}</p>
     <div class="palette" style="margin-bottom:16px">${swatches}</div>
+    ${secrets ? renderSecretsPanel(secrets) : ""}
     ${renderBrandAssets(dna)}
     <div id="dna-ai-mount"></div>
     <details class="advanced-toggle">
@@ -928,6 +1005,7 @@ function renderDnaEditor(dna) {
   $("#save-dna-btn").addEventListener("click", () => saveDna(dna.site_id, true));
   $("#save-dna-local-btn").addEventListener("click", () => saveDna(dna.site_id, false));
   wireBrandAssetEvents(dna);
+  if (secrets) wireSecretsEvents(secrets);
 }
 
 async function saveDna(siteId, syncToSiteFiles) {
@@ -956,7 +1034,7 @@ async function renderSitesView() {
     item.className = `style-item${state.activeSite === site.id ? " active" : ""}`;
     item.innerHTML = `
       <h4>${escapeHtml(site.name)}</h4>
-      <p>Style: ${reg[site.id] || "none"} · ${escapeHtml(site.url || site.id)}</p>`;
+      <p>Style: ${reg[site.id] || "none"} · ${site.secrets_wired ? "connected" : "needs secrets"}</p>`;
     item.addEventListener("click", () => selectSite(site.id));
     list.appendChild(item);
   }

@@ -1,0 +1,20 @@
+{
+  "id": "printshopbangkok",
+  "name": "Print Shop Bangkok",
+  "url": "https://printshopbangkok.com",
+  "mcp_server": "elementor-mcp-printshopbangkok",
+  "mu_plugin_namespace": "thainexus/v1",
+  "language": "en",
+  "brand_voice": "Bangkok print shop - business cards, banners, signage, fast turnaround, professional B2B and retail",
+  "design_reference": "sites/printshopbangkok/design-reference-pages.json",
+  "exports_dir": "sites/printshopbangkok/exports",
+  "builds_dir": "sites/printshopbangkok/builds",
+  "seo_min_score": 80,
+  "seo_target_score": 95,
+  "seo_gate": {
+    "min_internal_links": 3,
+    "min_external_links": 1,
+    "long_form_words": 2500,
+    "standard_words": 600
+  }
+}

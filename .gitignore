@@ -1,6 +1,7 @@
 .env
 .env.local
 .cursor/mcp.json
+.site-secrets/
 .DS_Store
 node_modules/
 .wrangler/

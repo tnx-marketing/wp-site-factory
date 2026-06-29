@@ -15,6 +15,17 @@ Read `sites/registry.json` then `sites/{id}/site.json` for the active site.
 |------|------------|-------|
 | Thai Nexus | `elementor-mcp` | `thainexus-content-design.mdc`, `thainexus-crawlability-seo.mdc` |
 | Booty Center | `elementor-mcp-bootycenter` | `bootycenter-content-design.mdc`, `bootycenter-crawlability-seo.mdc` |
+| Print Shop Bangkok | `elementor-mcp-printshopbangkok` | (add site rules when ready) |
+
+## New site onboarding
+
+1. Register: `python3 scripts/register_site.py --url https://example.com --name "Site Name"` or `POST /api/sites/register`.
+2. Collect secrets: `python3 scripts/site_secrets.py --site {id} --prompt` then ask the user in chat, or use Studio **Site DNA > Site secrets**.
+3. Save: `POST /api/secrets` or `python3 scripts/site_secrets.py --site {id} --from-chat "..."`.
+4. Verify: `python3 scripts/site_secrets.py --site {id} --test`.
+5. Assign a design style in Studio before page builds.
+
+Rule: `.cursor/rules/site-secrets-onboarding.mdc`.
 
 ## Before any page work
 

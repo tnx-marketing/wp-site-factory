@@ -1,0 +1,13 @@
+{
+  "updated": "2026-06-29",
+  "site": "printshopbangkok.com",
+  "mcp_server": "elementor-mcp-printshopbangkok",
+  "workflow": "Before building any Print Shop Bangkok page, export 2-4 reference pages with elementor-mcp-export-page on elementor-mcp-printshopbangkok. Save to sites/printshopbangkok/exports/. Refresh Elementor globals with: python3 scripts/fetch-elementor-globals.py --site printshopbangkok",
+  "global_kit": {
+    "container_width_px": 1200,
+    "system_colors": [],
+    "custom_colors": [],
+    "hardcoded_surfaces": {}
+  },
+  "reference_pages": []
+}

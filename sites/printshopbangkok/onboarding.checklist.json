@@ -1,0 +1,17 @@
+{
+  "site_id": "printshopbangkok",
+  "registered_at": "2026-06-29T02:50:01+00:00",
+  "wordpress": [
+    "Install Elementor (Pro if available)",
+    "Install MCP Tools for Elementor plugin",
+    "Upload wordpress/fix-rest-auth.php to wp-content/mu-plugins/",
+    "Create WordPress Application Password (Users > Profile > Application Passwords)",
+    "If Wordfence: allowlist /wp-json/mcp/* and /wp-json/thainexus/v1/*"
+  ],
+  "factory": [
+      "Set secrets via Studio Site secrets panel or: python3 scripts/site_secrets.py --site printshopbangkok --prompt",
+    "Assign a design style in Studio (Design Styles tab) or studio/registry.json",
+    "Export 2-4 reference pages to sites/printshopbangkok/exports/",
+    "Run: python3 scripts/fetch-elementor-globals.py --site printshopbangkok"
+  ]
+}

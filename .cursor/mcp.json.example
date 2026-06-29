@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "elementor-mcp": {
+      "type": "http",
+      "url": "https://thainexus.co.th/wp-json/mcp/elementor-mcp-server",
+      "headers": {
+        "Authorization": "Basic YOUR_THAINEXUS_WP_BASIC_AUTH"
+      }
+    },
+    "elementor-mcp-bootycenter": {
+      "type": "http",
+      "url": "https://bootycenter.com/wp-json/mcp/elementor-mcp-server",
+      "headers": {
+        "Authorization": "Basic YOUR_BOOTYCENTER_WP_BASIC_AUTH"
+      }
+    },
+    "elementor-mcp-printshopbangkok": {
+      "type": "http",
+      "url": "https://printshopbangkok.com/wp-json/mcp/elementor-mcp-server",
+      "headers": {
+        "Authorization": "Basic YOUR_PRINTSHOPBANGKOK_WP_BASIC_AUTH"
+      }
+    }
+  }
+}

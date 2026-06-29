@@ -17,7 +17,7 @@ ROOT = STUDIO.parent
 PUBLIC = STUDIO / "public"
 sys.path.insert(0, str(STUDIO))
 
-from lib import agent, brand_assets, dna, deploy, design_styles, templates  # noqa: E402
+from lib import agent, brand_assets, dna, deploy, design_styles, site_registry, site_secrets, templates  # noqa: E402
 from lib.studio_config import load_studio_config, verify_publish_key  # noqa: E402
 
 agent._load_env()
@@ -107,7 +107,31 @@ class StudioHandler(BaseHTTPRequestHandler):
             return
 
         if path == "/api/sites":
-            self._send_json({"sites": dna.list_sites()})
+            sites = dna.list_sites()
+            statuses = {row["site_id"]: row for row in site_secrets.list_all_statuses()}
+            for site in sites:
+                st = statuses.get(site["id"], {})
+                site["secrets_ready"] = st.get("ready", False)
+                site["secrets_wired"] = st.get("fully_wired", False)
+            self._send_json({"sites": sites})
+            return
+
+        if path == "/api/secrets":
+            self._send_json({"sites": site_secrets.list_all_statuses()})
+            return
+
+        if len(parts) >= 4 and parts[0] == "api" and parts[1] == "sites" and parts[3] == "secrets":
+            try:
+                self._send_json(site_secrets.secrets_status(parts[2]))
+            except FileNotFoundError as exc:
+                self._send_json({"error": str(exc)}, 404)
+            return
+
+        if len(parts) >= 5 and parts[0] == "api" and parts[1] == "sites" and parts[3] == "secrets" and parts[4] == "prompt":
+            try:
+                self._send_json({"prompt": site_secrets.prompt_for_chat(parts[2])})
+            except FileNotFoundError as exc:
+                self._send_json({"error": str(exc)}, 404)
             return
 
         if len(parts) >= 4 and parts[0] == "api" and parts[1] == "sites" and parts[3] == "dna":
@@ -204,6 +228,66 @@ class StudioHandler(BaseHTTPRequestHandler):
             body = self._read_json_body()
             ok = verify_publish_key(str(body.get("publish_key") or ""))
             self._send_json({"admin": ok})
+            return
+
+        if path == "/api/sites/register":
+            body = self._read_json_body()
+            try:
+                result = site_registry.register_site(
+                    url=str(body.get("url") or ""),
+                    name=str(body.get("name") or ""),
+                    site_id=body.get("site_id"),
+                    language=str(body.get("language") or "en"),
+                    brand_voice=str(body.get("brand_voice") or ""),
+                    seo_min_score=int(body.get("seo_min_score") or 80),
+                    seo_target_score=int(body.get("seo_target_score") or 95),
+                    assign_style=body.get("assign_style"),
+                )
+                result["secrets_prompt"] = site_secrets.prompt_for_chat(result["site_id"])
+                self._send_json(result, 201)
+            except (ValueError, FileNotFoundError) as exc:
+                self._send_json({"error": str(exc)}, 400)
+            return
+
+        if path == "/api/secrets":
+            body = self._read_json_body()
+            site_id = str(body.get("site_id") or "")
+            if not site_id:
+                self._send_json({"error": "site_id is required"}, 400)
+                return
+            try:
+                values = {}
+                for field in site_secrets.SECRET_FIELDS:
+                    key = field["key"]
+                    if key in body and body[key]:
+                        values[key] = str(body[key])
+                if body.get("values") and isinstance(body["values"], dict):
+                    values.update({k: str(v) for k, v in body["values"].items() if v})
+                apply = bool(body.get("apply", True))
+                result = site_secrets.save_secrets(site_id, values, apply=apply)
+                self._send_json(result)
+            except FileNotFoundError as exc:
+                self._send_json({"error": str(exc)}, 404)
+            except ValueError as exc:
+                self._send_json({"error": str(exc)}, 400)
+            return
+
+        parts = path.strip("/").split("/")
+        if len(parts) == 5 and parts[0] == "api" and parts[1] == "sites" and parts[3] == "secrets" and parts[4] == "apply":
+            site_id = parts[2]
+            try:
+                result = site_secrets.apply_secrets(site_id)
+                self._send_json(result)
+            except (FileNotFoundError, ValueError) as exc:
+                self._send_json({"error": str(exc)}, 400)
+            return
+
+        if len(parts) == 5 and parts[0] == "api" and parts[1] == "sites" and parts[3] == "secrets" and parts[4] == "test":
+            site_id = parts[2]
+            try:
+                self._send_json(site_secrets.test_connection(site_id))
+            except FileNotFoundError as exc:
+                self._send_json({"error": str(exc)}, 404)
             return
 
         if path == "/api/agent/create":
