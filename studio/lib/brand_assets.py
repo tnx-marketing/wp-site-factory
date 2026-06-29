@@ -166,9 +166,15 @@ def sync_site_brand_assets(site_id: str, *, site_name: str | None = None, site_u
     out_dir.mkdir(parents=True, exist_ok=True)
     manifest_assets: dict[str, Any] = {}
 
+    prev_path = manifest_path(site_id)
+    prev_manifest = json.loads(prev_path.read_text()) if prev_path.exists() else {}
+    excluded_logos = _excluded_logos(prev_manifest)
+
     for role, meta in assets.items():
         source = str(meta.get("source_url") or meta.get("url") or "")
         if not source:
+            continue
+        if _is_logo_excluded(prev_manifest, source_url=source):
             continue
         filename = f"{role}{_ext_from_url(source)}"
         dest = out_dir / filename
@@ -198,10 +204,18 @@ def sync_site_brand_assets(site_id: str, *, site_name: str | None = None, site_u
     for row in manifest_assets.get("trust_logos") or []:
         trust.append(row)
 
-    existing_variants: list[dict[str, Any]] = []
-    prev_path = manifest_path(site_id)
-    if prev_path.exists():
-        existing_variants = json.loads(prev_path.read_text()).get("variants") or []
+    existing_variants: list[dict[str, Any]] = prev_manifest.get("variants") or []
+
+    kept_variants = [
+        row
+        for row in existing_variants
+        if not _is_logo_excluded(
+            prev_manifest,
+            variant_id=str(row.get("id") or ""),
+            filename=str(row.get("filename") or ""),
+            source_url=str(row.get("source_url") or ""),
+        )
+    ]
 
     manifest = {
         "site_id": site_id,
@@ -210,7 +224,8 @@ def sync_site_brand_assets(site_id: str, *, site_name: str | None = None, site_u
         "synced_at": _now(),
         "assets": manifest_assets,
         "trust_labels": trust,
-        "variants": existing_variants,
+        "variants": kept_variants,
+        "excluded_logos": excluded_logos,
     }
     _sync_assets_to_variants(manifest, site_id)
     _save_manifest(site_id, manifest)
@@ -315,6 +330,53 @@ def _ensure_variants(manifest: dict[str, Any]) -> list[dict[str, Any]]:
     return []
 
 
+def _excluded_logos(manifest: dict[str, Any]) -> list[dict[str, Any]]:
+    rows = manifest.get("excluded_logos")
+    return rows if isinstance(rows, list) else []
+
+
+def _is_logo_excluded(
+    manifest: dict[str, Any],
+    *,
+    variant_id: str | None = None,
+    filename: str | None = None,
+    source_url: str | None = None,
+) -> bool:
+    for row in _excluded_logos(manifest):
+        if variant_id and row.get("id") == variant_id:
+            return True
+        if filename and row.get("filename") == filename:
+            return True
+        if source_url and row.get("source_url") == source_url:
+            return True
+    return False
+
+
+def _exclude_logo(manifest: dict[str, Any], removed: dict[str, Any]) -> None:
+    excluded = _excluded_logos(manifest)
+    entry = {
+        "id": removed.get("id"),
+        "filename": removed.get("filename"),
+        "source_url": removed.get("source_url"),
+        "excluded_at": _now(),
+    }
+    if not _is_logo_excluded(
+        manifest,
+        variant_id=str(entry.get("id") or ""),
+        filename=str(entry.get("filename") or ""),
+        source_url=str(entry.get("source_url") or ""),
+    ):
+        excluded.append(entry)
+    manifest["excluded_logos"] = excluded
+
+
+def _asset_role_for_filename(manifest: dict[str, Any], filename: str) -> str | None:
+    for role, asset in (manifest.get("assets") or {}).items():
+        if asset.get("filename") == filename:
+            return role
+    return None
+
+
 def _sync_assets_to_variants(manifest: dict[str, Any], site_id: str) -> None:
     """Mirror synced primary/footer assets into variants without duplicating uploads."""
     variants = _ensure_variants(manifest)
@@ -324,6 +386,8 @@ def _sync_assets_to_variants(manifest: dict[str, Any], site_id: str) -> None:
             continue
         fn = asset["filename"]
         if fn in existing:
+            continue
+        if _is_logo_excluded(manifest, filename=fn, source_url=str(asset.get("source_url") or "")):
             continue
         path = brand_dir(site_id) / fn
         if not path.is_file():
@@ -433,14 +497,22 @@ def delete_logo_variant(site_id: str, variant_id: str) -> dict[str, Any]:
     for row in variants:
         if row.get("id") == variant_id:
             removed = row
-            path = brand_dir(site_id) / str(row.get("filename", ""))
-            if path.is_file() and str(row.get("source")) == "upload":
+            filename = str(row.get("filename") or "")
+            path = brand_dir(site_id) / filename
+            if path.is_file():
                 path.unlink()
+
+            role = _asset_role_for_filename(manifest, filename)
+            if role and role in manifest.get("assets", {}):
+                asset = manifest["assets"][role]
+                removed.setdefault("source_url", asset.get("source_url"))
+                del manifest["assets"][role]
         else:
             kept.append(row)
     if not removed:
         raise FileNotFoundError(variant_id)
 
+    _exclude_logo(manifest, removed)
     manifest["variants"] = kept
     _save_manifest(site_id, manifest)
     return removed

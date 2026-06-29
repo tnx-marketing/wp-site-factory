@@ -783,7 +783,7 @@ function renderBrandAssets(dna) {
               <strong>${escapeHtml(v.label || v.id)}</strong>
               <span class="logo-badge">${escapeHtml(bestOnLabel(v.best_on))}</span>
               <span class="muted" style="font-size:11px">Contrast white ${v.contrast_on_white ?? "?"} · dark ${v.contrast_on_dark ?? "?"}</span>
-              ${v.source === "upload" ? `<button type="button" class="btn-danger-text logo-variant-delete" data-variant-id="${escapeHtml(v.id)}">Remove</button>` : ""}
+              <button type="button" class="btn-danger-text logo-variant-delete" data-variant-id="${escapeHtml(v.id)}" data-source="${escapeHtml(v.source || "")}">Remove</button>
             </div>
           </article>`;
         })
@@ -868,7 +868,12 @@ function wireBrandAssetEvents(dna) {
     btn.addEventListener("click", async (e) => {
       e.stopPropagation();
       const variantId = btn.dataset.variantId;
-      if (!variantId || !confirm("Remove this uploaded logo?")) return;
+      const source = btn.dataset.source || "";
+      const prompt =
+        source === "sync"
+          ? "Remove this synced logo? It will stay hidden when you sync from the live site again."
+          : "Remove this logo?";
+      if (!variantId || !confirm(prompt)) return;
       try {
         await api(`/api/sites/${dna.site_id}/brand/variants/${variantId}`, { method: "DELETE" });
         await selectSite(dna.site_id);
