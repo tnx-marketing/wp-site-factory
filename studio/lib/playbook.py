@@ -23,6 +23,15 @@ SHARED_SKILLS = [
     ".cursor/rules/wp-site-factory.mdc",
 ]
 
+STUDIO_CONTENT_RULES = """
+Studio content rules (mandatory for all generated copy):
+- Never use en dashes or em dashes. Use a regular hyphen `-` only.
+  Example: `Bangkok-to-USA` not `Bangkok–USA` or `Bangkok—USA`.
+- Never use emojis in page content, headings, buttons, or labels.
+- Use Font Awesome icons (`<i class="fas fa-*"></i>`) or site custom SVGs from the media library instead of emojis.
+- Do not use Unicode symbols as decorative stand-ins for icons (no checkmark emoji, rocket emoji, etc.).
+"""
+
 SEO_GATE_SUMMARY = """
 SEO publish gate (required before live publish):
 - Page must be published with index,follow and canonical set
@@ -53,6 +62,7 @@ def _read(rel: str) -> str:
 def load_playbook(site_id: str) -> str:
     chunks = [
         "# Staff playbook (mandatory for design + SEO)",
+        STUDIO_CONTENT_RULES,
         SEO_GATE_SUMMARY,
     ]
     for rel in SITE_RULES.get(site_id, SITE_RULES.get("thainexus", [])):

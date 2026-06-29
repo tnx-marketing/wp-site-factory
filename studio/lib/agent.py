@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from lib import design_styles, templates
+from lib.copy_sanitize import sanitize_html
 from lib.playbook import load_playbook
 from lib.widgets_catalog import compose_page_html
 
@@ -82,6 +83,8 @@ Rules:
 - Mark widgets with data-widget="{{id}}" when using library components.
 - Typography and colors MUST use the design style tokens below.
 - Write specific copy for the site industry - never lorem ipsum.
+- Never use en dashes or em dashes - regular hyphens only (e.g. Bangkok-to-USA).
+- Never use emojis. Use Font Awesome icons (`fas fa-*`) or site SVGs for visual markers.
 - Include responsive CSS with @media (max-width: 768px) stacking.
 - Minimum sections: nav, hero, two content sections, trust or FAQ, cta, footer.
 - Desktop-first design at 1440px container width.
@@ -148,7 +151,7 @@ def call_opus(system: str, user: str) -> str:
         text = re.sub(r"\n?```$", "", text)
     if "<!DOCTYPE" not in text and "<html" not in text.lower():
         raise RuntimeError("Agent did not return valid HTML")
-    return text
+    return sanitize_html(text)
 
 
 def _guess_sections(html: str) -> list[str]:

@@ -103,6 +103,13 @@ When user asks you to create a page in Cursor (not only in studio UI):
 - Industry-specific copy - no lorem ipsum
 - Read site `.mdc` rules + `website-designer` skill
 
+## Content rules (mandatory)
+
+- Never use en dashes or em dashes. Use a regular hyphen `-` only.
+- Never use emojis in headings, body copy, buttons, or labels.
+- Use Font Awesome icons (`fas fa-*`) or site custom SVGs instead of emojis or Unicode symbol stand-ins.
+- Studio auto-sanitizes saved HTML via `studio/lib/copy_sanitize.py`.
+
 ## Create / assign a new style
 
 In studio **Design Styles** tab, or:

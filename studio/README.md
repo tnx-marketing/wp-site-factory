@@ -32,6 +32,11 @@ Open **http://127.0.0.1:8765/**
 - Section-tagged feedback on any viewport
 - Draft → review → approved workflow
 
+### Content rules
+- Regular hyphens only (no en/em dashes)
+- No emojis - use Font Awesome or site SVG icons
+- Enforced in agent prompts and on save via `studio/lib/copy_sanitize.py`
+
 ## Opus setup
 
 Add to `.env`:
