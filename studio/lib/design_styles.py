@@ -14,6 +14,8 @@ STUDIO = ROOT / "studio"
 STYLES_DIR = STUDIO / "design-styles"
 REGISTRY_PATH = STUDIO / "registry.json"
 
+COLOR_TOKEN_KEY_RE = re.compile(r"^[a-z][a-z0-9_]*$")
+
 
 def _now() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
@@ -183,3 +185,97 @@ def delete_widget(style_id: str, widget_id: str) -> None:
         raise KeyError(widget_id)
     del widgets[widget_id]
     save_widgets(style_id, widgets)
+
+
+def validate_color_token_key(key: str) -> str:
+    """Normalize and validate a color token key (e.g. brand, on_brand)."""
+    normalized = key.strip().lower().replace("-", "_")
+    if not normalized or not COLOR_TOKEN_KEY_RE.match(normalized):
+        raise ValueError(
+            f"Invalid color name '{key}'. Use lowercase letters, numbers, and underscores; start with a letter."
+        )
+    return normalized
+
+
+def _replace_color_token_refs(text: str, old_key: str, new_key: str) -> str:
+    if old_key == new_key or not text:
+        return text
+    return text.replace(f"{{{{color.{old_key}}}}}", f"{{{{color.{new_key}}}}}")
+
+
+def propagate_color_renames_to_widgets(widgets: dict[str, Any], renames: dict[str, str]) -> dict[str, Any]:
+    """Update {{color.*}} placeholders in widget html/css after token renames."""
+    if not renames:
+        return widgets
+    updated = json.loads(json.dumps(widgets))
+    for widget in updated.values():
+        if not isinstance(widget, dict):
+            continue
+        for old_key, new_key in renames.items():
+            if old_key == new_key:
+                continue
+            if "html" in widget and isinstance(widget["html"], str):
+                widget["html"] = _replace_color_token_refs(widget["html"], old_key, new_key)
+            if "css" in widget and isinstance(widget["css"], str):
+                widget["css"] = _replace_color_token_refs(widget["css"], old_key, new_key)
+    return updated
+
+
+def infer_color_renames(old_colors: dict[str, Any], new_colors: dict[str, Any]) -> dict[str, str]:
+    """Guess renames when keys change but hex values stay the same (e.g. JSON edit)."""
+    if not isinstance(old_colors, dict) or not isinstance(new_colors, dict):
+        return {}
+    removed = [k for k in old_colors if k not in new_colors]
+    added = [k for k in new_colors if k not in old_colors]
+    if not removed or not added:
+        return {}
+    renames: dict[str, str] = {}
+    added_left = list(added)
+    for old_key in removed:
+        old_hex = str(old_colors.get(old_key, "")).lower()
+        match = next((nk for nk in added_left if str(new_colors.get(nk, "")).lower() == old_hex), None)
+        if match:
+            renames[old_key] = match
+            added_left.remove(match)
+    return renames
+
+
+def update_style_colors(
+    style_id: str,
+    colors: dict[str, str],
+    *,
+    renames: dict[str, str] | None = None,
+) -> dict[str, Any]:
+    """Set tokens.color and propagate renames into widget HTML/CSS."""
+    if not isinstance(colors, dict):
+        raise ValueError("colors must be an object")
+
+    normalized_colors: dict[str, str] = {}
+    for raw_key, hex_val in colors.items():
+        key = validate_color_token_key(str(raw_key))
+        if key in normalized_colors:
+            raise ValueError(f"Duplicate color name: {key}")
+        normalized_colors[key] = str(hex_val)
+
+    normalized_renames: dict[str, str] = {}
+    for old_key, new_key in (renames or {}).items():
+        old_norm = validate_color_token_key(str(old_key))
+        new_norm = validate_color_token_key(str(new_key))
+        if old_norm == new_norm:
+            continue
+        if new_norm not in normalized_colors:
+            raise ValueError(f"Rename target '{new_norm}' is not in the saved color list")
+        normalized_renames[old_norm] = new_norm
+
+    meta = load_style(style_id, include_widgets=False)
+    tokens = dict(meta.get("tokens") or {})
+    tokens["color"] = normalized_colors
+    meta["tokens"] = tokens
+    save_style(style_id, meta)
+
+    if normalized_renames:
+        widgets_path = style_dir(style_id) / "widgets.json"
+        widgets = json.loads(widgets_path.read_text()) if widgets_path.exists() else {}
+        save_widgets(style_id, propagate_color_renames_to_widgets(widgets, normalized_renames))
+
+    return load_style(style_id)

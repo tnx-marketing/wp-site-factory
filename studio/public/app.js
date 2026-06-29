@@ -537,14 +537,14 @@ function renderStyleEditor(style) {
     tabBody = Object.entries(colors)
       .map(
         ([k, hex]) => `
-      <div class="color-row" data-token-key="${escapeHtml(k)}">
-        <span>${escapeHtml(k)}</span>
+      <div class="color-row" data-original-key="${escapeHtml(k)}">
+        <input type="text" value="${escapeHtml(k)}" data-color-name class="color-name-input" aria-label="Color name" />
         <input type="color" value="${escapeHtml(hex)}" data-color-picker />
         <input type="text" value="${escapeHtml(hex)}" data-color-hex />
       </div>`
       )
       .join("");
-    tabBody += `<p class="muted" style="margin-top:12px">Edit hex values, then Save colors.</p>`;
+    tabBody += `<p class="muted" style="margin-top:12px">Edit names and hex values, then Save colors. Renaming updates widget placeholders like <code>{{color.brand}}</code>.</p>`;
   } else if (tab === "widgets") {
     const widgetEntries = Object.entries(style.widgets || {});
     tabBody = widgetEntries
@@ -640,12 +640,34 @@ function renderStyleEditor(style) {
   });
 
   $("#save-colors-btn")?.addEventListener("click", async () => {
-    const tokens = { ...(style.tokens || {}), color: { ...(style.tokens?.color || {}) } };
-    detail.querySelectorAll(".color-row").forEach((row) => {
-      tokens.color[row.dataset.tokenKey] = row.querySelector("[data-color-hex]").value;
-    });
-    await api(`/api/styles/${style.id}`, { method: "PATCH", body: JSON.stringify({ tokens }) });
-    showToast("Colors saved");
+    const colors = {};
+    const renames = {};
+    const seen = new Set();
+    const namePattern = /^[a-z][a-z0-9_]*$/;
+
+    for (const row of detail.querySelectorAll(".color-row")) {
+      const originalKey = row.dataset.originalKey;
+      const name = row.querySelector("[data-color-name]").value.trim().toLowerCase().replace(/-/g, "_");
+      const hex = row.querySelector("[data-color-hex]").value.trim();
+      if (!namePattern.test(name)) {
+        return showToast(`Invalid color name "${name}". Use lowercase letters, numbers, underscores.`);
+      }
+      if (seen.has(name)) {
+        return showToast(`Duplicate color name: ${name}`);
+      }
+      seen.add(name);
+      colors[name] = hex;
+      if (originalKey !== name) {
+        renames[originalKey] = name;
+      }
+    }
+
+    const payload = { tokens: { ...(style.tokens || {}), color: colors } };
+    if (Object.keys(renames).length) {
+      payload.color_renames = renames;
+    }
+    await api(`/api/styles/${style.id}`, { method: "PATCH", body: JSON.stringify(payload) });
+    showToast(Object.keys(renames).length ? "Colors saved (names updated in widgets)" : "Colors saved");
     selectStyle(style.id);
   });
 

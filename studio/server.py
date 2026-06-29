@@ -440,6 +440,30 @@ class StudioHandler(BaseHTTPRequestHandler):
             style_id = style_parts[2]
             try:
                 meta = design_styles.load_style(style_id, include_widgets=False)
+                if "color_renames" in body or (
+                    isinstance(body.get("tokens"), dict) and "color" in body["tokens"]
+                ):
+                    colors = (body.get("tokens") or {}).get("color")
+                    if colors is None:
+                        colors = (meta.get("tokens") or {}).get("color") or {}
+                    renames = body.get("color_renames")
+                    if renames is None and isinstance(body.get("tokens"), dict) and "color" in body["tokens"]:
+                        old_colors = (meta.get("tokens") or {}).get("color") or {}
+                        renames = design_styles.infer_color_renames(old_colors, body["tokens"]["color"])
+                    saved = design_styles.update_style_colors(
+                        style_id,
+                        colors,
+                        renames=renames if isinstance(renames, dict) else None,
+                    )
+                    for key in ("name", "description"):
+                        if key in body:
+                            patch_meta = design_styles.load_style(style_id, include_widgets=False)
+                            patch_meta[key] = body[key]
+                            design_styles.save_style(style_id, patch_meta)
+                            saved = design_styles.load_style(style_id)
+                    self._send_json(saved)
+                    return
+
                 for key in ("name", "description", "tokens"):
                     if key in body:
                         meta[key] = body[key]

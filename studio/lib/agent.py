@@ -245,11 +245,13 @@ Return ONLY valid JSON (no markdown) with this shape:
   "name": "optional new style name",
   "description": "optional new description",
   "tokens": { "optional partial token tree to merge - color, font, radius, space, type" },
+  "color_renames": { "optional old_key to new_key map when renaming color tokens" },
   "widget_updates": { "widget-id": { "optional partial widget fields: name, description only unless user asked to change button text in html" } }
 }
 
 Rules:
 - Merge tokens intelligently; keep hex colors valid (#RRGGBB).
+- When renaming a color token, include color_renames (e.g. {"brand": "primary"}) so widget placeholders update.
 - Prefer updating color.brand, color.body, color.surface, font headings, type h1/h2 when user mentions look and feel.
 - Do not remove widgets. Do not output HTML unless user explicitly asks to change button label text inside a widget html field.
 - summary must be warm and clear for someone with no technical knowledge."""
@@ -263,19 +265,30 @@ User request: {prompt}"""
 
     patch = call_opus_json(system, user)
     meta = design_styles.load_style(style_id, include_widgets=False)
+    old_colors = (meta.get("tokens") or {}).get("color") or {}
     if patch.get("name"):
         meta["name"] = str(patch["name"])
     if patch.get("description"):
         meta["description"] = str(patch["description"])
+    color_renames: dict[str, str] = {}
+    if patch.get("color_renames") and isinstance(patch["color_renames"], dict):
+        color_renames = {str(k): str(v) for k, v in patch["color_renames"].items()}
     if patch.get("tokens"):
         meta["tokens"] = _deep_merge(meta.get("tokens") or {}, patch["tokens"])
+        new_colors = (meta.get("tokens") or {}).get("color") or {}
+        if not color_renames:
+            color_renames = design_styles.infer_color_renames(old_colors, new_colors)
     design_styles.save_style(style_id, meta)
 
     widgets = style.get("widgets") or {}
+    if color_renames:
+        widgets = design_styles.propagate_color_renames_to_widgets(widgets, color_renames)
     for wid, partial in (patch.get("widget_updates") or {}).items():
         if wid in widgets and isinstance(partial, dict):
             widgets[wid] = _deep_merge(dict(widgets[wid]), partial)
     if patch.get("widget_updates"):
+        design_styles.save_widgets(style_id, widgets)
+    elif color_renames:
         design_styles.save_widgets(style_id, widgets)
 
     return {

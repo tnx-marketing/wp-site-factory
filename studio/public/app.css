@@ -515,8 +515,17 @@ body {
 .btn-danger-text { background: none; border: 0; color: #f87171; cursor: pointer; font: inherit; font-size: 12px; padding: 0; }
 .btn-danger-text:hover { text-decoration: underline; }
 .card-delete { margin-left: auto; }
-.color-row { display: grid; grid-template-columns: 120px 48px 1fr; gap: 8px; align-items: center; margin-bottom: 8px; }
+.color-row { display: grid; grid-template-columns: 140px 48px 1fr; gap: 8px; align-items: center; margin-bottom: 8px; }
 .color-row input[type="color"] { width: 48px; height: 36px; border: 0; padding: 0; background: none; cursor: pointer; }
+.color-name-input {
+  font: inherit;
+  font-size: 13px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel-2);
+  color: var(--text);
+}
 .widget-edit-item {
   border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin-bottom: 10px;
   cursor: pointer;
