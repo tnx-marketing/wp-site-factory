@@ -10,11 +10,26 @@
   "exports_dir": "sites/bootycenter/exports",
   "redirects": "sites/bootycenter/redirects.json",
   "seo_min_score": 90,
+  "seo_min_score_contact": 80,
   "seo_target_score": 100,
   "seo_gate": {
     "min_internal_links": 3,
     "min_external_links": 1,
     "long_form_words": 2500,
     "standard_words": 600
+  },
+  "wordpress": {
+    "plugins_dir": "sites/bootycenter/wordpress/plugins",
+    "mu_plugins_dir": "sites/bootycenter/wordpress/mu-plugins",
+    "required_plugins": [
+      "elementor",
+      "seo-by-rank-math",
+      "elementor-mcp-server"
+    ],
+    "recommended_plugins": [
+      "elementor-pro"
+    ],
+    "theme": "hello-elementor",
+    "mu_plugin": "fix-rest-auth.php"
   }
 }

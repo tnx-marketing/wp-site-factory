@@ -12,6 +12,8 @@ export interface Env {
   STUDIO_PUBLISH_KEY: string;
   THAINEXUS_WP_BASIC_AUTH: string;
   BOOTYCENTER_WP_BASIC_AUTH: string;
+  /** Optional JSON map of all site MCP auth keys for new clients */
+  STUDIO_SITE_SECRETS?: string;
   R2_ACCOUNT_ID: string;
   R2_ACCESS_KEY_ID: string;
   R2_SECRET_ACCESS_KEY: string;
@@ -19,7 +21,7 @@ export interface Env {
 }
 
 function studioEnv(env: Env): Record<string, string> {
-  return {
+  const out: Record<string, string> = {
     STUDIO_PUBLIC_URL: "https://studio.notifao.com",
     STUDIO_HOSTNAME: "studio.notifao.com",
     STUDIO_REQUIRE_APPROVAL: "1",
@@ -34,6 +36,10 @@ function studioEnv(env: Env): Record<string, string> {
     R2_SECRET_ACCESS_KEY: env.R2_SECRET_ACCESS_KEY ?? "",
     R2_BUCKET: env.R2_BUCKET ?? "",
   };
+  if (env.STUDIO_SITE_SECRETS) {
+    out.STUDIO_SITE_SECRETS = env.STUDIO_SITE_SECRETS;
+  }
+  return out;
 }
 
 export default {

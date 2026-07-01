@@ -66,14 +66,80 @@ def load_style(style_id: str, *, include_widgets: bool = True) -> dict[str, Any]
         raise FileNotFoundError(style_id)
     meta = json.loads(path.read_text())
     meta["id"] = style_id
+    if isinstance(meta.get("tokens"), dict):
+        meta["tokens"] = normalize_style_tokens(meta["tokens"])
     if include_widgets:
         wp = style_dir(style_id) / "widgets.json"
         meta["widgets"] = json.loads(wp.read_text()) if wp.exists() else {}
     return meta
 
 
+def _is_color_hex(value: Any) -> bool:
+    if not isinstance(value, str):
+        return False
+    v = value.strip()
+    return bool(re.match(r"^#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})$", v))
+
+
+def normalize_style_tokens(tokens: dict[str, Any] | None) -> dict[str, Any]:
+    """Keep tokens.color as hex map only; store display names in tokens.color_labels."""
+    tokens = dict(tokens or {})
+    color = dict(tokens.get("color") or {})
+    labels = dict(tokens.get("color_labels") or {})
+
+    nested = color.pop("labels", None)
+    if isinstance(nested, dict):
+        for key, label in nested.items():
+            if isinstance(label, str) and label.strip():
+                labels[key] = label.strip()
+
+    clean_color: dict[str, str] = {}
+    for key, value in color.items():
+        if _is_color_hex(value):
+            clean_color[key] = value.upper() if len(value) == 4 else value
+        elif isinstance(value, dict):
+            hex_val = value.get("hex") or value.get("value")
+            if _is_color_hex(str(hex_val or "")):
+                clean_color[key] = str(hex_val)
+            label = value.get("label") or value.get("name") or value.get("title")
+            if isinstance(label, str) and label.strip():
+                labels[key] = label.strip()
+        elif isinstance(value, str) and value.strip() and not _is_color_hex(value):
+            labels[key] = value.strip()
+
+    tokens["color"] = clean_color
+    if labels:
+        tokens["color_labels"] = labels
+    elif "color_labels" in tokens:
+        del tokens["color_labels"]
+    return tokens
+
+
+def apply_color_renames(tokens: dict[str, Any], renames: dict[str, Any]) -> dict[str, Any]:
+    """Rename token keys in tokens.color and tokens.color_labels."""
+    tokens = normalize_style_tokens(tokens)
+    color = dict(tokens.get("color") or {})
+    labels = dict(tokens.get("color_labels") or {})
+    for old_key, new_key in (renames or {}).items():
+        old_key = str(old_key)
+        new_key = str(new_key)
+        if not old_key or not new_key or old_key == new_key or old_key not in color:
+            continue
+        color[new_key] = color.pop(old_key)
+        if old_key in labels:
+            labels[new_key] = labels.pop(old_key)
+    tokens["color"] = color
+    if labels:
+        tokens["color_labels"] = labels
+    elif "color_labels" in tokens:
+        del tokens["color_labels"]
+    return tokens
+
+
 def save_style(style_id: str, meta: dict[str, Any]) -> None:
     meta = {k: v for k, v in meta.items() if k not in ("id", "widgets", "widget_count", "assigned_sites")}
+    if isinstance(meta.get("tokens"), dict):
+        meta["tokens"] = normalize_style_tokens(meta["tokens"])
     meta["updated_at"] = _now()
     style_dir(style_id).mkdir(parents=True, exist_ok=True)
     (style_dir(style_id) / "style.json").write_text(json.dumps(meta, indent=2))
@@ -140,7 +206,10 @@ def render_widget_html(widget: dict[str, Any], tokens: dict[str, Any]) -> str:
                 cur = cur[part]
             else:
                 return match.group(0)
-        return str(cur)
+        value = str(cur)
+        if parts and parts[0] == "font":
+            return value.strip().strip('"').strip("'")
+        return value
 
     html = re.sub(r"\{\{([^}]+)\}\}", replacer, html)
     css = re.sub(r"\{\{([^}]+)\}\}", replacer, css)

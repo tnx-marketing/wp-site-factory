@@ -30,6 +30,7 @@ def load_studio_config() -> dict:
         "public_url": os.environ.get("STUDIO_PUBLIC_URL", "http://127.0.0.1:8765").rstrip("/"),
         "require_approval": os.environ.get("STUDIO_REQUIRE_APPROVAL", "1").strip() not in ("0", "false", "no"),
         "publish_locked": bool(publish_key),
+        "wp_draft_only_new": True,
         "hostname": os.environ.get("STUDIO_HOSTNAME", "studio.notifao.com"),
     }
 

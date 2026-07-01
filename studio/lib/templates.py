@@ -179,11 +179,150 @@ def load_preview_html(template_id: str) -> str:
     return preview_path(template_id).read_text()
 
 
-def save_preview_html(template_id: str, html: str) -> None:
+def strip_preview_scripts(html: str) -> str:
+    """Remove script tags from iframe previews (avoids errors from missing DOM hooks)."""
+    return re.sub(r"<script\b[^>]*>.*?</script>", "", html, flags=re.IGNORECASE | re.DOTALL)
+
+
+def resolve_preview_html(template_id: str) -> str:
+    """Return preview HTML with design-system CSS applied when needed."""
+    from lib import design_styles
+    from lib.elementor_preview import is_elementor_preview_html, normalize_elementor_preview_html
+    from lib.widgets_catalog import wrap_studio_preview_document
+
+    html = load_preview_html(template_id)
+    try:
+        meta = load_meta(template_id)
+    except FileNotFoundError:
+        return html
+
+    deploy = meta.get("deploy") or {}
+    if is_elementor_preview_html(html):
+        return normalize_elementor_preview_html(
+            strip_preview_scripts(html),
+            page_url=str(deploy.get("live_url") or ""),
+            post_id=deploy.get("post_id") or deploy.get("source_post_id"),
+        )
+    style_id = meta.get("style_id")
+    site_id = meta.get("site_id")
+    if not style_id and site_id:
+        try:
+            style_id = design_styles.get_style_for_site(site_id)["id"]
+        except KeyError:
+            style_id = None
+
+    tokens: dict[str, Any] = {}
+    site_name = None
+    if style_id:
+        try:
+            style = design_styles.load_style(style_id, include_widgets=False)
+            tokens = style.get("tokens") or {}
+        except FileNotFoundError:
+            pass
+    if site_id:
+        try:
+            from lib import dna
+
+            site_dna = dna.load_site_dna(site_id)
+            site_name = site_dna.get("name")
+        except FileNotFoundError:
+            pass
+
+    return strip_preview_scripts(
+        wrap_studio_preview_document(
+        html,
+        tokens,
+        title=str(meta.get("title") or template_id),
+        site_id=site_id,
+        site_name=site_name,
+    )
+    )
+
+
+def save_preview_html(template_id: str, html: str, *, snapshot_revision: bool = True) -> None:
     template_dir(template_id).mkdir(parents=True, exist_ok=True)
     path = template_dir(template_id) / "preview.html"
+    if snapshot_revision and path.exists():
+        save_revision(template_id, path.read_text(), note="auto before save")
     path.write_text(html)
     _sync_path(path)
+
+
+def revisions_dir(template_id: str) -> Path:
+    return template_dir(template_id) / "revisions"
+
+
+def save_revision(template_id: str, html: str, *, note: str = "", actor: str = "System") -> dict[str, Any]:
+    revisions_dir(template_id).mkdir(parents=True, exist_ok=True)
+    rev_id = _now().replace(":", "-")
+    path = revisions_dir(template_id) / f"{rev_id}.html"
+    path.write_text(html)
+    index_path = revisions_dir(template_id) / "index.json"
+    rows: list[dict[str, Any]] = []
+    if index_path.exists():
+        rows = json.loads(index_path.read_text())
+    row = {"id": rev_id, "saved_at": _now(), "note": note, "actor": actor, "file": path.name}
+    rows.append(row)
+    index_path.write_text(json.dumps(rows, indent=2))
+    _sync_path(path)
+    _sync_path(index_path)
+    return row
+
+
+def list_revisions(template_id: str) -> list[dict[str, Any]]:
+    index_path = revisions_dir(template_id) / "index.json"
+    if not index_path.exists():
+        return []
+    rows = json.loads(index_path.read_text())
+    return list(reversed(rows)) if isinstance(rows, list) else []
+
+
+def load_revision_html(template_id: str, revision_id: str) -> str:
+    safe = re.sub(r"[^0-9T\-]", "", revision_id)
+    path = revisions_dir(template_id) / f"{safe}.html"
+    if not path.exists():
+        raise FileNotFoundError(revision_id)
+    return path.read_text()
+
+
+def restore_revision(template_id: str, revision_id: str) -> dict[str, Any]:
+    html = load_revision_html(template_id, revision_id)
+    save_preview_html(template_id, html, snapshot_revision=True)
+    meta = load_meta(template_id)
+    meta["sections"] = _guess_sections_from_html(html)
+    if meta.get("status") == "approved":
+        meta["status"] = "review"
+    save_meta(template_id, meta)
+    return meta
+
+
+def _guess_sections_from_html(html: str) -> list[str]:
+    found = re.findall(r'data-section=["\']([^"\']+)["\']', html, flags=re.I)
+    seen: list[str] = []
+    for name in found:
+        if name not in seen:
+            seen.append(name)
+    return seen
+
+
+def save_deploy_meta(template_id: str, deploy: dict[str, Any]) -> dict[str, Any]:
+    meta = load_meta(template_id)
+    meta["deploy"] = {**(meta.get("deploy") or {}), **deploy}
+    save_meta(template_id, meta)
+    return meta
+
+
+def reject_review(template_id: str, *, rejected_by: str = "", reason: str = "") -> dict[str, Any]:
+    meta = load_meta(template_id)
+    meta["status"] = "draft"
+    meta["approval"] = {
+        **(meta.get("approval") or {}),
+        "rejected_at": _now(),
+        "rejected_by": rejected_by.strip() or "Owner",
+        "rejection_reason": reason.strip(),
+    }
+    save_meta(template_id, meta)
+    return meta
 
 
 def delete_template(template_id: str) -> None:

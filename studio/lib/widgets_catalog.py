@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 BOOTYCENTER_TOKENS: dict[str, Any] = {
@@ -17,9 +18,9 @@ BOOTYCENTER_TOKENS: dict[str, Any] = {
         "on_brand": "#FFFFFF",
     },
     "font": {
-        "heading": '"Roboto Condensed", system-ui, sans-serif',
-        "body": '"Open Sans", system-ui, sans-serif',
-        "accent": '"ABeeZee", system-ui, sans-serif',
+        "heading": "Roboto Condensed, system-ui, sans-serif",
+        "body": "Open Sans, system-ui, sans-serif",
+        "accent": "ABeeZee, system-ui, sans-serif",
     },
     "radius": {"sm": "6px", "md": "10px", "lg": "16px", "pill": "999px"},
     "space": {"section_y": "80px", "section_x": "24px", "container": "1400px"},
@@ -46,9 +47,9 @@ THAINEXUS_TOKENS: dict[str, Any] = {
         "on_brand": "#FFFFFF",
     },
     "font": {
-        "heading": '"Roboto Condensed", system-ui, sans-serif',
-        "body": '"Open Sans", system-ui, sans-serif',
-        "accent": '"Roboto Condensed", system-ui, sans-serif',
+        "heading": "Roboto Condensed, system-ui, sans-serif",
+        "body": "Open Sans, system-ui, sans-serif",
+        "accent": "Roboto Condensed, system-ui, sans-serif",
     },
     "radius": {"sm": "4px", "md": "8px", "lg": "12px", "pill": "999px"},
     "space": {"section_y": "80px", "section_x": "40px", "container": "1400px"},
@@ -66,21 +67,21 @@ def _base_css() -> str:
     return """
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
-  font-family: {{font.body}};
+  font-family: '{{font.body}}';
   font-size: {{type.body}};
   line-height: 1.65;
   color: {{color.body}};
   background: {{color.bg}};
 }
 h1, h2, h3 {
-  font-family: {{font.heading}};
+  font-family: '{{font.heading}}';
   color: {{color.ink}};
   line-height: 1.15;
   font-weight: 500;
 }
 h1 { font-size: {{type.h1}}; }
 h2 { font-size: {{type.h2}}; }
-h3 { font-size: {{type.h3}}; font-family: {{font.accent}}; font-weight: 400; }
+h3 { font-size: {{type.h3}}; font-family: '{{font.accent}}'; font-weight: 400; }
 .wrap { max-width: {{space.container}}; margin: 0 auto; padding: 0 {{space.section_x}}; }
 .label {
   font-size: {{type.small}};
@@ -154,7 +155,8 @@ def _shared_widgets() -> dict[str, Any]:
         "nav-standard": {
             "type": "navigation",
             "name": "Standard Navigation Bar",
-            "description": "Logo left, links center-right, CTA button.",
+            "description": "Logo left, links center-right, CTA button. Elementor site template only - not used in studio shots.",
+            "studio_chrome": True,
             "html": """
 <nav data-section="nav" data-widget="nav-standard" style="display:flex;align-items:center;justify-content:space-between;padding:20px {{space.section_x}};border-bottom:1px solid {{color.border}};">
   {{brand.nav_logo_html}}
@@ -250,15 +252,15 @@ def _shared_widgets() -> dict[str, Any]:
   <div class="wrap" style="max-width:800px;">
     <h2 style="text-align:center;margin-bottom:32px;">Common questions</h2>
     <details style="border-bottom:1px solid {{color.border}};padding:18px 0;" open>
-      <summary style="cursor:pointer;font-family:{{font.accent}};font-size:{{type.h3}};color:{{color.ink}};">How does this work?</summary>
+      <summary style="cursor:pointer;font-family:'{{font.accent}}';font-size:{{type.h3}};color:{{color.ink}};">How does this work?</summary>
       <p style="margin-top:12px;">Answer with visible HTML text crawlers and readers can parse.</p>
     </details>
     <details style="border-bottom:1px solid {{color.border}};padding:18px 0;">
-      <summary style="cursor:pointer;font-family:{{font.accent}};font-size:{{type.h3}};color:{{color.ink}};">What does it cost?</summary>
+      <summary style="cursor:pointer;font-family:'{{font.accent}}';font-size:{{type.h3}};color:{{color.ink}};">What does it cost?</summary>
       <p style="margin-top:12px;">Transparent pricing structure without hidden fees.</p>
     </details>
     <details style="border-bottom:1px solid {{color.border}};padding:18px 0;">
-      <summary style="cursor:pointer;font-family:{{font.accent}};font-size:{{type.h3}};color:{{color.ink}};">How fast can we start?</summary>
+      <summary style="cursor:pointer;font-family:'{{font.accent}}';font-size:{{type.h3}};color:{{color.ink}};">How fast can we start?</summary>
       <p style="margin-top:12px;">Timeline with realistic expectations.</p>
     </details>
   </div>
@@ -339,7 +341,8 @@ def _shared_widgets() -> dict[str, Any]:
         "footer-minimal": {
             "type": "footer",
             "name": "Minimal Footer",
-            "description": "Contact line + legal links.",
+            "description": "Contact line + legal links. Elementor site template only - not used in studio shots.",
+            "studio_chrome": True,
             "html": """
 <footer data-section="footer" data-widget="footer-minimal" style="border-top:1px solid {{color.border}};padding:40px {{space.section_x}};display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:{{type.small}};">
   <div>hello@company.com · +1 555 0100</div>
@@ -374,9 +377,9 @@ def _shared_widgets() -> dict[str, Any]:
   <div class="wrap">
     <h2 style="text-align:center;">Plans that scale with you</h2>
     <div class="grid-3" style="align-items:stretch;">
-      <article class="card"><h3>Starter</h3><p style="font-size:32px;font-family:{{font.heading}};margin:16px 0;color:{{color.ink}};">$99</p><p>Per month · sample buys and light handling.</p><a class="btn btn-secondary" href="#" style="width:100%;margin-top:20px;">Choose Starter</a></article>
-      <article class="card" style="border-color:{{color.brand}};box-shadow:0 0 0 1px {{color.brand}};"><h3>Growth</h3><p style="font-size:32px;font-family:{{font.heading}};margin:16px 0;color:{{color.ink}};">$299</p><p>Recurring POs and dedicated coordinator.</p><a class="btn" href="#" style="width:100%;margin-top:20px;">Choose Growth</a></article>
-      <article class="card"><h3>Enterprise</h3><p style="font-size:32px;font-family:{{font.heading}};margin:16px 0;color:{{color.ink}};">Custom</p><p>Container loads and SLA-backed ops.</p><a class="btn btn-secondary" href="#" style="width:100%;margin-top:20px;">Contact sales</a></article>
+      <article class="card"><h3>Starter</h3><p style="font-size:32px;font-family:'{{font.heading}}';margin:16px 0;color:{{color.ink}};">$99</p><p>Per month · sample buys and light handling.</p><a class="btn btn-secondary" href="#" style="width:100%;margin-top:20px;">Choose Starter</a></article>
+      <article class="card" style="border-color:{{color.brand}};box-shadow:0 0 0 1px {{color.brand}};"><h3>Growth</h3><p style="font-size:32px;font-family:'{{font.heading}}';margin:16px 0;color:{{color.ink}};">$299</p><p>Recurring POs and dedicated coordinator.</p><a class="btn" href="#" style="width:100%;margin-top:20px;">Choose Growth</a></article>
+      <article class="card"><h3>Enterprise</h3><p style="font-size:32px;font-family:'{{font.heading}}';margin:16px 0;color:{{color.ink}};">Custom</p><p>Container loads and SLA-backed ops.</p><a class="btn btn-secondary" href="#" style="width:100%;margin-top:20px;">Contact sales</a></article>
     </div>
   </div>
 </section>""",
@@ -414,6 +417,25 @@ def thainexus_style() -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
     return meta, THAINEXUS_TOKENS, widgets
 
 
+def _google_fonts_link(tokens: dict[str, Any]) -> str:
+  fonts = tokens.get("font") or {}
+  families: list[str] = []
+  seen: set[str] = set()
+  for key in ("heading", "body", "accent"):
+    stack = str(fonts.get(key) or "")
+    first = stack.split(",")[0].strip().strip('"').strip("'")
+    if not first or first in {"system-ui", "sans-serif", "serif"}:
+      continue
+    slug = first.replace(" ", "+")
+    if slug not in seen:
+      seen.add(slug)
+      families.append(slug)
+  if not families:
+    return ""
+  query = "&".join(f"family={name}:wght@400;500;600;700" for name in families)
+  return f"<link rel='stylesheet' href='https://fonts.googleapis.com/css2?{query}&display=swap'/>"
+
+
 def compose_page_html(
     tokens: dict[str, Any],
     widget_ids: list[str],
@@ -425,14 +447,92 @@ def compose_page_html(
 ) -> str:
     from lib.brand_assets import merge_style_tokens
     from lib.design_styles import render_widget_html
+    from lib.page_chrome import filter_content_widget_ids
 
     if site_id:
         tokens = merge_style_tokens(tokens, site_id, site_name)
     parts = [f"<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'/><meta name='viewport' content='width=device-width,initial-scale=1'/><title>{title}</title>"]
+    parts.append(_google_fonts_link(tokens))
     parts.append(f"<style>{render_widget_html({'html': _base_css(), 'css': ''}, tokens)}</style></head><body>")
-    for wid in widget_ids:
+    for wid in filter_content_widget_ids(widget_ids, widgets):
         w = widgets.get(wid)
         if w:
             parts.append(render_widget_html(w, tokens))
     parts.append("</body></html>")
     return "".join(parts)
+
+
+def _studio_document_has_base_css(html: str) -> bool:
+    return bool(re.search(r"\.btn\s*\{", html, re.I))
+
+
+def is_elementor_preview_html(html: str) -> bool:
+    return "studio-elementor-import" in html or 'data-elementor-type="wp-page"' in html
+
+
+def wrap_studio_preview_document(
+    html: str,
+    tokens: dict[str, Any],
+    *,
+    title: str,
+    site_id: str | None = None,
+    site_name: str | None = None,
+) -> str:
+    """Ensure studio shot HTML has design-system head CSS for iframe preview."""
+    from lib.brand_assets import merge_style_tokens
+    from lib.design_styles import render_widget_html
+    from lib.page_chrome import strip_chrome_preserve_document
+
+    if is_elementor_preview_html(html):
+        return html
+    if _studio_document_has_base_css(html):
+        return strip_chrome_preserve_document(html)
+
+    if site_id:
+        tokens = merge_style_tokens(tokens, site_id, site_name)
+
+    body_match = re.search(r"<body[^>]*>(.*)</body>", html, re.DOTALL | re.IGNORECASE)
+    body_inner = body_match.group(1) if body_match else html
+    body_inner = re.sub(r"^<body[^>]*>|</body>$", "", body_inner.strip(), flags=re.I).strip()
+
+    head = (
+        f"<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'/>"
+        f"<meta name='viewport' content='width=device-width,initial-scale=1'/>"
+        f"<title>{title}</title>"
+        f"{_google_fonts_link(tokens)}"
+        f"<style>{render_widget_html({'html': _base_css(), 'css': ''}, tokens)}</style>"
+        f"</head><body>"
+    )
+    return f"{head}{body_inner}</body></html>"
+
+
+def compose_style_showcase_html(
+    style_id: str,
+    *,
+    site_id: str | None = None,
+    site_name: str | None = None,
+) -> str:
+    """Render every content widget in a style as a visual catalog page."""
+    from lib import design_styles
+    from lib.page_chrome import filter_content_widget_ids
+
+    style = design_styles.load_style(style_id)
+    widgets = style.get("widgets") or {}
+    type_order = {"section": 0, "button": 1, "misc": 2, "navigation": 9, "footer": 9}
+    widget_ids = sorted(
+        widgets.keys(),
+        key=lambda wid: (
+            type_order.get((widgets[wid] or {}).get("type") or "misc", 5),
+            (widgets[wid] or {}).get("name") or wid,
+        ),
+    )
+    widget_ids = filter_content_widget_ids(widget_ids, widgets)
+    title = f"{style.get('name') or style_id} - Design Style Preview"
+    return compose_page_html(
+        style.get("tokens") or {},
+        widget_ids,
+        widgets,
+        title=title,
+        site_id=site_id,
+        site_name=site_name,
+    )

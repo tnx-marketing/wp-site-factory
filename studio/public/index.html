@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Design Studio</title>
+  <link rel="icon" href="/favicon.ico" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -22,12 +23,14 @@
       <nav class="nav">
         <button class="nav-btn active" data-view="gallery">Shots</button>
         <button class="nav-btn" data-view="styles">Design Styles</button>
+        <button class="nav-btn" data-view="clients">Clients</button>
         <button class="nav-btn" data-view="agent">Create with AI</button>
+        <button class="nav-btn" data-view="studio-agent">Cursor Agent</button>
         <button class="nav-btn" data-view="sites">Site DNA</button>
       </nav>
       <div class="sidebar-foot">
-        <p id="agent-status-foot">Staff design and SEO here. Owner publishes after approval.</p>
-        <button type="button" id="admin-unlock-btn" class="btn-muted" style="width:100%;margin-top:10px">Unlock publish (owner)</button>
+        <p id="agent-status-foot">Staff design and SEO here. Owner deploys drafts after approval.</p>
+        <button type="button" id="admin-unlock-btn" class="btn-muted" style="width:100%;margin-top:10px">Unlock deploy (owner)</button>
         <p id="admin-status" class="muted" style="font-size:11px;margin-top:8px"></p>
       </div>
     </aside>
@@ -39,14 +42,42 @@
           <p id="view-subtitle">Saved designs ready for review</p>
         </div>
         <div class="topbar-actions" id="topbar-actions"></div>
+        <label class="filter search-filter hidden" id="gallery-search-wrap">
+          <span>Search</span>
+          <input id="gallery-search" type="search" placeholder="Title, site, id…" />
+        </label>
       </header>
 
       <!-- Gallery -->
       <section id="gallery-view" class="view active">
+        <div class="shot-import-panel">
+          <h2>Import live page as shot</h2>
+          <p class="muted" style="font-size:13px;margin-bottom:12px">Download a WordPress page into the studio, edit it, then publish changes back to the same page. Site header and footer are not imported (Elementor theme templates).</p>
+          <div class="style-import-row">
+            <label>
+              <span>Website</span>
+              <select id="shot-import-site"></select>
+            </label>
+            <label>
+              <span>Post ID</span>
+              <input id="shot-import-post-id" type="number" placeholder="e.g. 30703" />
+            </label>
+          </div>
+          <label class="field" style="margin-top:8px">
+            <span>Search pages by title</span>
+            <input id="shot-import-page-search" type="search" placeholder="Start typing a page title…" autocomplete="off" />
+            <ul id="shot-import-page-results" class="wp-page-results hidden"></ul>
+          </label>
+          <label class="field" style="margin-top:8px">
+            <span>Or page URL / path</span>
+            <input id="shot-import-url" type="text" placeholder="/en/mail-forwarding-service/ or full URL" />
+          </label>
+          <button type="button" class="btn-create" id="shot-import-btn" style="margin-top:12px">Import page as shot</button>
+        </div>
         <div id="template-grid" class="grid"></div>
         <div id="empty-state" class="empty hidden">
-          <h2>No templates yet</h2>
-          <p>Open <strong>Create with AI</strong> and describe the page you want. Or seed a style first.</p>
+          <h2>No shots yet</h2>
+          <p>Import a live WordPress page above, or use <strong>Create with AI</strong> to describe a new page.</p>
         </div>
       </section>
 
@@ -58,6 +89,7 @@
               <h2>Design Styles</h2>
               <button id="new-style-btn" class="btn-sm">New style</button>
             </div>
+            <div id="style-previews" class="style-previews" aria-label="Design style previews"></div>
             <div id="styles-list"></div>
             <div class="assign-block">
               <h3>Assign to website</h3>
@@ -71,6 +103,26 @@
           </div>
           <div class="styles-detail-panel editor-panel" id="style-detail">
             <p class="muted">Select a style to view tokens and widget library.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Clients hub -->
+      <section id="clients-view" class="view">
+        <div class="clients-layout">
+          <div class="clients-list-panel">
+            <div class="panel-head"><h2>WordPress clients</h2></div>
+            <form id="client-register-form" class="client-register-form">
+              <p class="muted" style="font-size:12px;margin:0 0 8px">Register a client, connect secrets in Cursor Agent, then build pages and custom plugins.</p>
+              <input id="client-register-url" type="url" placeholder="https://example.com" required />
+              <input id="client-register-name" type="text" placeholder="Client name" />
+              <input id="client-register-id" type="text" placeholder="site-id (optional)" pattern="[a-z0-9-]+" />
+              <button type="submit" class="btn-create" id="client-register-btn">Register client</button>
+            </form>
+            <div id="clients-list" class="clients-list"></div>
+          </div>
+          <div class="clients-detail-panel editor-panel" id="clients-detail">
+            <p class="muted">Select a client to manage onboarding, health, and WordPress stack.</p>
           </div>
         </div>
       </section>
@@ -90,6 +142,10 @@
                 <select id="agent-site" required></select>
               </label>
               <label>
+                <span>Page title</span>
+                <input id="agent-title" type="text" placeholder="Optional title for the shot" />
+              </label>
+              <label>
                 <span>Design style</span>
                 <select id="agent-style"></select>
               </label>
@@ -104,11 +160,74 @@
               <li>Describe the page in plain English - the agent thinks through layout for you.</li>
               <li>Opus builds the full HTML shot when <code>ANTHROPIC_API_KEY</code> is in <code>.env</code>.</li>
               <li>Open the shot, switch Desktop / Tablet / Mobile, leave comments, iterate.</li>
-              <li>When approved, ask Cursor to deploy to WordPress Elementor.</li>
+              <li>Set SEO in the canvas, pass the gate, submit for approval, then owner deploys a WordPress draft.</li>
             </ol>
             <h3>Widget library includes</h3>
-            <p class="muted">Buttons (primary, secondary, ghost), nav, hero centered/split, card grids, bento, stats, timeline, FAQ, pricing, CTA, footer - all token-driven.</p>
+            <p class="muted">Buttons (primary, secondary, ghost), heroes, card grids, bento, stats, timeline, FAQ, pricing, CTA - all token-driven. No nav or footer (Elementor site templates).</p>
           </div>
+        </div>
+      </section>
+
+      <!-- Studio Agent (Cursor-like repo agent) -->
+      <section id="studio-agent-view" class="view">
+        <div class="studio-agent-layout">
+          <div class="studio-agent-chat">
+            <div class="agent-head">
+              <h2>Cursor Agent</h2>
+              <span id="studio-agent-badge" class="badge draft">Loading...</span>
+            </div>
+            <p class="muted studio-agent-intro">Ask once, get a structured result. Tool steps stay in the activity panel - not dumped into chat.</p>
+            <div id="studio-agent-status-bar" class="agent-status-bar hidden" role="status" aria-live="polite"></div>
+            <div id="studio-agent-messages" class="agent-messages studio-agent-messages"></div>
+            <form id="studio-agent-form" class="studio-agent-form">
+              <div class="studio-agent-form-row studio-agent-context-row">
+                <label>
+                  <span>Context</span>
+                    <select id="studio-agent-context">
+                    <optgroup label="System">
+                      <option value="system">System - whole factory</option>
+                      <option value="studio">Design Studio</option>
+                      <option value="scripts">Build scripts &amp; Elementor</option>
+                      <option value="hosting">Hosting &amp; Cloudflare</option>
+                    </optgroup>
+                    <optgroup label="Sites" id="studio-agent-sites-group">
+                    </optgroup>
+                  </select>
+                </label>
+                <label>
+                  <span>Cursor settings</span>
+                  <select id="studio-agent-settings" title="Which Cursor rules/MCP/plugins to load (local SDK)">
+                    <option value="all">All Cursor settings</option>
+                    <option value="project">Project only</option>
+                    <option value="minimal">Minimal</option>
+                  </select>
+                </label>
+                <button type="button" id="studio-agent-clear" class="btn-muted">Clear chat</button>
+              </div>
+              <p id="studio-agent-context-hint" class="muted" style="font-size:12px;margin:0 0 8px"></p>
+              <textarea id="studio-agent-input" rows="3" placeholder="Same as Cursor: fix a script, build a page, deploy to WordPress, edit preview.html, run SEO gate, sync logos…" required></textarea>
+              <div class="studio-agent-form-actions">
+                <button type="submit" class="btn-create" id="studio-agent-send">Send</button>
+                <button type="button" class="btn-muted" id="studio-agent-continue">Continue</button>
+              </div>
+            </form>
+          </div>
+          <aside class="studio-agent-sidebar">
+            <h3>Site secrets</h3>
+            <p class="muted secrets-intro">Paste WordPress MCP credentials here after registering a site. Saved to local <code>.env</code> and synced to <code>.cursor/mcp.json</code>.</p>
+            <div id="studio-secrets-panel" class="secrets-panel muted">Loading…</div>
+            <button type="button" id="studio-secrets-save" class="btn-create secrets-save" hidden>Save secrets</button>
+            <h3>Tools</h3>
+            <ul id="studio-agent-tools" class="tool-list muted"></ul>
+            <h3>Run activity</h3>
+            <ul id="studio-agent-activity" class="agent-activity-list muted">
+              <li class="muted">Steps appear here while the agent works.</li>
+            </ul>
+            <h3>Recent file changes</h3>
+            <ul id="studio-agent-files" class="file-change-list muted"></ul>
+            <h3>Examples</h3>
+            <div class="chip-row" id="studio-agent-chips"></div>
+          </aside>
         </div>
       </section>
 
@@ -142,6 +261,11 @@
         <button type="button" class="vp-btn" data-viewport="tablet">Tablet · 768</button>
         <button type="button" class="vp-btn" data-viewport="mobile">Mobile · 390</button>
       </div>
+      <div class="preview-mode-switcher" role="tablist" id="canvas-preview-mode-switcher">
+        <span id="canvas-preview-badge" class="badge approved">Live Elementor</span>
+        <button type="button" class="vp-btn active" data-preview-mode="live">Live site</button>
+        <button type="button" class="vp-btn" data-preview-mode="static">Studio extract</button>
+      </div>
       <select id="canvas-status">
         <option value="draft">Draft</option>
         <option value="review">In review</option>
@@ -156,22 +280,52 @@
         </div>
       </div>
       <aside class="canvas-sidebar">
+        <div class="canvas-tabs" role="tablist">
+          <button type="button" class="canvas-tab active" data-canvas-tab="workflow">Workflow</button>
+          <button type="button" class="canvas-tab" data-canvas-tab="seo">SEO</button>
+          <button type="button" class="canvas-tab" data-canvas-tab="revisions">Revisions</button>
+          <button type="button" class="canvas-tab" data-canvas-tab="elementor">Elementor</button>
+        </div>
+        <div id="canvas-panel-workflow" class="canvas-panel active">
         <div id="canvas-redesign-mount"></div>
         <hr class="sidebar-divider" />
-        <h3>Publish workflow</h3>
-        <p class="muted" style="font-size:12px;margin-bottom:10px">Staff design and set SEO here. Only the owner publishes live after approval.</p>
+        <h3>Deploy workflow</h3>
+        <p class="muted" style="font-size:12px;margin-bottom:10px">Imported shots are linked to an existing WordPress page. Edit here, then owner publishes live. New pages save as drafts.</p>
         <div class="field">
-          <label>Target page</label>
+          <label for="deploy-elementor-mode">Elementor publish mode</label>
+          <select id="deploy-elementor-mode">
+            <option value="studio">Studio design (matches preview HTML)</option>
+            <option value="native">Native Elementor (editable widgets, factory layout)</option>
+          </select>
+          <p class="muted" style="font-size:11px;margin-top:6px">Use <strong>Studio design</strong> after Opus redesign. Use <strong>Native Elementor</strong> for standard TN lane/hub widgets you can edit in Elementor.</p>
+        </div>
+        <div class="field">
+          <label for="deploy-page-type">Page type</label>
+          <select id="deploy-page-type">
+            <option value="standard">Standard page</option>
+            <option value="service">Service page</option>
+            <option value="hub">Hub / index</option>
+            <option value="guide">Country / lane guide</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="deploy-page-mode">Target page</label>
           <select id="deploy-page-mode">
             <option value="existing">Existing WordPress page</option>
-            <option value="new">New page (create on publish)</option>
+            <option value="new">New page (create as draft on deploy)</option>
           </select>
         </div>
         <div id="deploy-existing-fields">
           <div class="field">
+            <label for="deploy-page-search">Find page by title</label>
+            <input id="deploy-page-search" type="search" placeholder="Start typing page title…" autocomplete="off" />
+            <ul id="deploy-page-results" class="wp-page-results hidden"></ul>
+          </div>
+          <div class="field">
             <label for="deploy-post-id">WordPress post ID</label>
             <input id="deploy-post-id" type="number" placeholder="e.g. 5095" />
           </div>
+          <button type="button" id="deploy-pull-btn" class="btn-muted" style="width:100%;margin-bottom:10px">Re-import live page into this shot</button>
         </div>
         <div id="deploy-new-fields" class="hidden">
           <div class="field">
@@ -188,25 +342,46 @@
           <input id="deploy-canonical" type="text" placeholder="/contact-us/" />
         </div>
         <div class="field">
-          <label for="deploy-seo-title">SEO title</label>
-          <input id="deploy-seo-title" type="text" />
+          <label for="deploy-seo-title">SEO title <span id="seo-title-count" class="char-count"></span></label>
+          <input id="deploy-seo-title" type="text" maxlength="70" />
         </div>
         <div class="field">
           <label for="deploy-seo-keyword">Focus keyword</label>
           <input id="deploy-seo-keyword" type="text" />
         </div>
         <div class="field">
-          <label for="deploy-seo-desc">Meta description</label>
-          <textarea id="deploy-seo-desc" rows="2"></textarea>
+          <label for="deploy-seo-desc">Meta description <span id="seo-desc-count" class="char-count"></span></label>
+          <textarea id="deploy-seo-desc" rows="2" maxlength="170"></textarea>
         </div>
         <div class="field">
           <label for="deploy-review-note">Note for reviewer (optional)</label>
-          <textarea id="deploy-review-note" rows="2" placeholder="Ready for publish - contact page refresh"></textarea>
+          <textarea id="deploy-review-note" rows="2" placeholder="Ready for draft deploy - contact page refresh"></textarea>
         </div>
         <p id="deploy-live-link" class="muted" style="font-size:12px"></p>
+        <p id="deploy-readiness-hint" class="muted" style="font-size:12px;margin-bottom:10px;line-height:1.5"></p>
+        <button type="button" id="deploy-save-btn" class="btn-muted" style="width:100%;margin-bottom:8px">Save workflow</button>
         <button type="button" id="deploy-submit-btn" class="btn-save" style="width:100%;margin-bottom:8px">Submit for approval</button>
-        <button type="button" id="deploy-apply-btn" class="btn-save hidden" style="width:100%;margin-bottom:20px">Publish to WordPress</button>
-        <p id="deploy-admin-hint" class="muted" style="font-size:11px">Owner: unlock publish in the sidebar footer.</p>
+        <button type="button" id="deploy-reject-btn" class="btn-danger hidden" style="width:100%;margin-bottom:8px">Request changes</button>
+        <button type="button" id="deploy-apply-btn" class="btn-save hidden" style="width:100%;margin-bottom:20px">Publish changes live</button>
+        <p id="deploy-admin-hint" class="muted" style="font-size:11px">Owner: unlock deploy in the sidebar footer. New pages save as drafts. Existing published pages go live on deploy; existing drafts stay drafts.</p>
+        </div>
+        <div id="canvas-panel-seo" class="canvas-panel hidden">
+          <h3>SEO gate</h3>
+          <p class="muted" style="font-size:12px">Must pass before submit and draft deploy.</p>
+          <button type="button" id="seo-gate-run" class="btn-sm" style="margin-bottom:10px">Run SEO check</button>
+          <div id="seo-gate-score" class="seo-score"></div>
+          <ul id="seo-gate-checks" class="seo-checks"></ul>
+        </div>
+        <div id="canvas-panel-revisions" class="canvas-panel hidden">
+          <h3>Revision history</h3>
+          <ul id="revision-list" class="revision-list"></ul>
+        </div>
+        <div id="canvas-panel-elementor" class="canvas-panel hidden">
+          <h3>Elementor preview</h3>
+          <p class="muted" style="font-size:12px">Approximate JSON that will import to WordPress.</p>
+          <button type="button" id="elementor-preview-btn" class="btn-sm" style="margin-bottom:8px">Generate preview</button>
+          <pre id="elementor-preview-json" class="code-preview"></pre>
+        </div>
         <hr class="sidebar-divider" />
         <h3>Comments</h3>
         <select id="canvas-comment-section">
@@ -214,7 +389,7 @@
         </select>
         <ul id="canvas-comment-list"></ul>
         <form id="canvas-comment-form" class="comment-form">
-          <input id="canvas-comment-author" type="text" value="Pawel" />
+          <input id="canvas-comment-author" type="text" placeholder="Your name" />
           <textarea id="canvas-comment-text" rows="3" placeholder="Feedback on this viewport..."></textarea>
           <button type="submit">Post comment</button>
         </form>
@@ -222,6 +397,21 @@
     </div>
   </div>
 
+  <div id="studio-modal" class="studio-modal hidden" role="dialog" aria-modal="true" aria-labelledby="studio-modal-title">
+    <div class="studio-modal-backdrop" data-modal-dismiss></div>
+    <div class="studio-modal-card">
+      <h3 id="studio-modal-title">Confirm</h3>
+      <p id="studio-modal-body" class="studio-modal-body"></p>
+      <div class="studio-modal-actions">
+        <button type="button" class="btn-muted" id="studio-modal-cancel">Cancel</button>
+        <button type="button" class="btn-danger" id="studio-modal-confirm">Confirm</button>
+      </div>
+    </div>
+  </div>
+
   <script src="/assets/app.js"></script>
+  <script src="/assets/enterprise.js"></script>
+  <script src="/assets/clients.js"></script>
+  <script src="/assets/studio-agent.js"></script>
 </body>
 </html>

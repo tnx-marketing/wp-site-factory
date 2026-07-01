@@ -404,6 +404,75 @@ function thainexus_write_llms_txt( $content ) {
 	return true;
 }
 
+/**
+ * Parse mailbox plan rates from the live Thai Nexus app pricing bundle.
+ *
+ * @return array{source:string,bundle:string,fetched_at:string,currency:string,plans:array<int,array<string,mixed>>}|WP_Error
+ */
+function thainexus_fetch_app_pricing_catalog() {
+	$cached = get_transient( 'thainexus_app_pricing_plans' );
+	if ( is_array( $cached ) && ! empty( $cached['plans'] ) ) {
+		return $cached;
+	}
+
+	$pricing_url = 'https://app.thainexus.co.th/pricing';
+	$html        = wp_remote_retrieve_body( wp_remote_get( $pricing_url, array( 'timeout' => 20 ) ) );
+	if ( ! is_string( $html ) || '' === $html ) {
+		return new WP_Error( 'fetch_failed', 'Could not load app pricing page', array( 'status' => 502 ) );
+	}
+
+	if ( ! preg_match( '/src="(\\/assets\\/index-[^"]+\\.js)"/i', $html, $asset_match ) ) {
+		return new WP_Error( 'bundle_missing', 'App JS bundle not found on pricing page', array( 'status' => 502 ) );
+	}
+
+	$bundle_url = 'https://app.thainexus.co.th' . $asset_match[1];
+	$js         = wp_remote_retrieve_body( wp_remote_get( $bundle_url, array( 'timeout' => 30 ) ) );
+	if ( ! is_string( $js ) || '' === $js ) {
+		return new WP_Error( 'bundle_failed', 'Could not load app JS bundle', array( 'status' => 502 ) );
+	}
+
+	$plans = array();
+	if ( preg_match_all( '/pricing\.plans\.(basic|standard|premium)Name"\)\|\|"([^"]+)",monthlyPrice:(\d+),yearlyPrice:(12e3|\d+)/i', $js, $matches, PREG_SET_ORDER ) ) {
+		foreach ( $matches as $match ) {
+			$yearly = (int) round( (float) $match[4] );
+			$plans[] = array(
+				'id'                   => strtolower( $match[1] ),
+				'name'                 => $match[2],
+				'monthly'              => (int) $match[3],
+				'annual_yearly'        => $yearly,
+				'annual_monthly_equiv' => max( 1, (int) round( $yearly / 12 ) ),
+			);
+		}
+	}
+	if ( count( $plans ) < 3 && preg_match_all( '/(basic|standard|premium):\\{name:"([^"]+)",monthly:(\\d+),yearly:([^,}]+)/i', $js, $matches, PREG_SET_ORDER ) ) {
+		foreach ( $matches as $match ) {
+			$yearly = (int) round( (float) $match[4] );
+			$plans[] = array(
+				'id'                   => strtolower( $match[1] ),
+				'name'                 => $match[2],
+				'monthly'              => (int) $match[3],
+				'annual_yearly'        => $yearly,
+				'annual_monthly_equiv' => max( 1, (int) round( $yearly / 12 ) ),
+			);
+		}
+	}
+
+	if ( count( $plans ) < 3 ) {
+		return new WP_Error( 'plans_missing', 'Could not parse plan rates from app bundle', array( 'status' => 502 ) );
+	}
+
+	$catalog = array(
+		'source'     => $pricing_url,
+		'bundle'     => $bundle_url,
+		'fetched_at' => gmdate( 'c' ),
+		'currency'   => 'THB',
+		'plans'      => $plans,
+	);
+
+	set_transient( 'thainexus_app_pricing_plans', $catalog, HOUR_IN_SECONDS );
+	return $catalog;
+}
+
 add_action(
 	'rest_api_init',
 	static function () {
@@ -594,6 +663,22 @@ add_action(
 						'status'  => $post ? $post->post_status : '',
 						'link'    => $post ? get_permalink( $post ) : '',
 					);
+				},
+			)
+		);
+
+		register_rest_route(
+			'thainexus/v1',
+			'/pricing-plans',
+			array(
+				'methods'             => 'GET',
+				'permission_callback' => '__return_true',
+				'callback'            => static function () {
+					$catalog = thainexus_fetch_app_pricing_catalog();
+					if ( is_wp_error( $catalog ) ) {
+						return $catalog;
+					}
+					return $catalog;
 				},
 			)
 		);

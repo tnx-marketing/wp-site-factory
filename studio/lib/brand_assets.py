@@ -7,6 +7,7 @@ import json
 import mimetypes
 import re
 import secrets
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -75,23 +76,34 @@ def _ext_from_url(url: str, content_type: str | None = None) -> str:
     return ".png"
 
 
-def _download(url: str, dest: Path) -> None:
+def _download(url: str, dest: Path, *, retries: int = 2) -> None:
+    """Download image with retries (CDN / SSL flakes are common)."""
     dest.parent.mkdir(parents=True, exist_ok=True)
-    req = urllib.request.Request(
-        resolve_media_url(url),
-        headers={"User-Agent": "wp-site-factory/1.0", "Accept": "image/*,*/*;q=0.8"},
-    )
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        data = resp.read()
-        content_type = resp.headers.get("Content-Type", "")
-        if b"<!doctype html" in data[:200].lower() or b"<html" in data[:200].lower():
-            raise RuntimeError(f"URL returned HTML instead of image: {url}")
-        ext = _ext_from_url(url, content_type)
-        if dest.suffix.lower() != ext and not dest.exists():
-            dest = dest.with_suffix(ext)
-        dest.write_bytes(data)
-    if dest.stat().st_size < 32:
-        raise RuntimeError(f"Download too small for {url}")
+    resolved = resolve_media_url(url)
+    last_err: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(
+                resolved,
+                headers={"User-Agent": "wp-site-factory/1.0", "Accept": "image/*,*/*;q=0.8"},
+            )
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                data = resp.read()
+                content_type = resp.headers.get("Content-Type", "")
+                if b"<!doctype html" in data[:200].lower() or b"<html" in data[:200].lower():
+                    raise RuntimeError(f"URL returned HTML instead of image: {url}")
+                ext = _ext_from_url(url, content_type)
+                target = dest if dest.suffix.lower() == ext else dest.with_suffix(ext)
+                target.write_bytes(data)
+                if target.stat().st_size < 32:
+                    raise RuntimeError(f"Download too small for {url}")
+                return
+        except (urllib.error.URLError, TimeoutError, OSError, RuntimeError) as exc:
+            last_err = exc
+            if attempt < retries:
+                time.sleep(1.5 * (attempt + 1))
+    hint = " Check network or upload the logo manually in Site DNA."
+    raise RuntimeError(f"Could not download logo ({resolved}): {last_err}.{hint}") from last_err
 
 
 def _discover_extra_logos(site_id: str, site_url: str) -> dict[str, dict[str, str]]:
@@ -189,7 +201,7 @@ def sync_site_brand_assets(site_id: str, *, site_name: str | None = None, site_u
             manifest_assets[role] = {
                 "source_url": source,
                 "alt": meta.get("alt") or name,
-                "error": str(exc),
+                "error": _friendly_asset_error(exc),
             }
 
     trust = []
@@ -199,9 +211,12 @@ def sync_site_brand_assets(site_id: str, *, site_name: str | None = None, site_u
         trust.append(row)
 
     existing_variants: list[dict[str, Any]] = []
+    excluded_filenames: list[str] = []
     prev_path = manifest_path(site_id)
     if prev_path.exists():
-        existing_variants = json.loads(prev_path.read_text()).get("variants") or []
+        prev = json.loads(prev_path.read_text())
+        existing_variants = prev.get("variants") or []
+        excluded_filenames = prev.get("excluded_filenames") or []
 
     manifest = {
         "site_id": site_id,
@@ -211,10 +226,38 @@ def sync_site_brand_assets(site_id: str, *, site_name: str | None = None, site_u
         "assets": manifest_assets,
         "trust_labels": trust,
         "variants": existing_variants,
+        "excluded_filenames": excluded_filenames,
     }
     _sync_assets_to_variants(manifest, site_id)
     _save_manifest(site_id, manifest)
     return manifest
+
+
+def _friendly_asset_error(exc: Exception | str) -> str:
+    msg = str(exc)
+    lower = msg.lower()
+    if "handshake" in lower or "timed out" in lower or "ssl" in lower:
+        return "Could not reach the WordPress media server. Try again in a moment, or upload logos manually."
+    if "download failed" in lower:
+        return msg.split(": ", 1)[-1] if ": " in msg else msg
+    return msg
+
+
+def sync_summary(manifest: dict[str, Any]) -> dict[str, Any]:
+    assets = manifest.get("assets") or {}
+    downloaded = [role for role, asset in assets.items() if asset.get("filename")]
+    errors = [
+        {"role": role, "message": asset.get("error") or "Download failed"}
+        for role, asset in assets.items()
+        if asset.get("error")
+    ]
+    return {
+        "ok": not errors,
+        "partial": bool(downloaded) and bool(errors),
+        "downloaded": downloaded,
+        "errors": errors,
+        "variant_count": len(manifest.get("variants") or []),
+    }
 
 
 def _save_manifest(site_id: str, manifest: dict[str, Any]) -> dict[str, Any]:
@@ -319,11 +362,12 @@ def _sync_assets_to_variants(manifest: dict[str, Any], site_id: str) -> None:
     """Mirror synced primary/footer assets into variants without duplicating uploads."""
     variants = _ensure_variants(manifest)
     existing = {v.get("filename") for v in variants}
+    excluded = set(manifest.get("excluded_filenames") or [])
     for role, asset in (manifest.get("assets") or {}).items():
         if role == "favicon" or not asset.get("filename"):
             continue
         fn = asset["filename"]
-        if fn in existing:
+        if fn in existing or fn in excluded:
             continue
         path = brand_dir(site_id) / fn
         if not path.is_file():
@@ -433,13 +477,23 @@ def delete_logo_variant(site_id: str, variant_id: str) -> dict[str, Any]:
     for row in variants:
         if row.get("id") == variant_id:
             removed = row
-            path = brand_dir(site_id) / str(row.get("filename", ""))
-            if path.is_file() and str(row.get("source")) == "upload":
+            filename = str(row.get("filename") or "")
+            path = brand_dir(site_id) / filename
+            if path.is_file():
                 path.unlink()
+            for role, asset in list((manifest.get("assets") or {}).items()):
+                if asset.get("filename") == filename:
+                    del manifest["assets"][role]
         else:
             kept.append(row)
     if not removed:
         raise FileNotFoundError(variant_id)
+
+    filename = str(removed.get("filename") or "")
+    excluded = list(manifest.get("excluded_filenames") or [])
+    if filename and filename not in excluded:
+        excluded.append(filename)
+    manifest["excluded_filenames"] = excluded
 
     manifest["variants"] = kept
     _save_manifest(site_id, manifest)

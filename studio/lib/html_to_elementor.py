@@ -7,6 +7,8 @@ import secrets
 from html import unescape
 from typing import Any
 
+from lib.page_chrome import is_studio_content_section
+
 SECTION_BLOCK_RE = re.compile(
     r"<(nav|header|section|footer)\b([^>]*\bdata-section=\"([^\"]+)\"[^>]*)>(.*?)</\1>",
     re.DOTALL | re.IGNORECASE,
@@ -19,6 +21,12 @@ TAG_RE = {
     "a": re.compile(r'<a\b[^>]*class="[^"]*\bbtn[^"]*"[^>]*href="([^"]*)"[^>]*>(.*?)</a>', re.DOTALL | re.IGNORECASE),
 }
 CARD_RE = re.compile(r'<div\b[^>]*class="[^"]*\bcard\b[^"]*"[^>]*>(.*?)</div>', re.DOTALL | re.IGNORECASE)
+FAQ_ITEM_RE = re.compile(
+    r'<(?:details|div)\b[^>]*class="[^"]*\bfaq(?:-item|-q)?\b[^"]*"[^>]*>(.*?)</(?:details|div)>',
+    re.DOTALL | re.IGNORECASE,
+)
+IMG_RE = re.compile(r'<img\b([^>]*?)src=["\']([^"\']+)["\']([^>]*)>', re.DOTALL | re.IGNORECASE)
+NAV_LINK_RE = re.compile(r'<a\b[^>]*href=["\']([^"\']*)["\'][^>]*>(.*?)</a>', re.DOTALL | re.IGNORECASE)
 CSS_VAR_RE = re.compile(r"--([a-z0-9_-]+)\s*:\s*(#[0-9a-fA-F]{3,8})")
 
 
@@ -135,6 +143,58 @@ def _section(children: list[dict], *, bg: str = "#FFFFFF", pad: str = "80", alig
     }
 
 
+def _image(url: str, alt: str = "") -> dict[str, Any]:
+    return {
+        "id": eid(),
+        "elType": "widget",
+        "widgetType": "image",
+        "settings": {
+            "image": {"url": url, "id": "", "size": "", "alt": alt or "", "source": "library"},
+            "image_size": "full",
+        },
+        "elements": [],
+    }
+
+
+def _icon_list(items: list[tuple[str, str]]) -> dict[str, Any]:
+    rows = []
+    for text, url in items:
+        rows.append(
+            {
+                "_id": eid(),
+                "text": text,
+                "selected_icon": {"value": "fas fa-check", "library": "fa-solid"},
+                "link": {"url": url or "#", "is_external": "", "nofollow": "", "custom_attributes": ""},
+            }
+        )
+    return {
+        "id": eid(),
+        "elType": "widget",
+        "widgetType": "icon-list",
+        "settings": {"icon_list": rows, "space_between": {"unit": "px", "size": 8, "sizes": []}},
+        "elements": [],
+    }
+
+
+def _faq_accordion(items: list[tuple[str, str]]) -> dict[str, Any]:
+    tabs = []
+    for q, a in items:
+        tabs.append(
+            {
+                "_id": eid(),
+                "tab_title": q,
+                "tab_content": f"<p>{a}</p>",
+            }
+        )
+    return {
+        "id": eid(),
+        "elType": "widget",
+        "widgetType": "accordion",
+        "settings": {"tabs": tabs, "selected_icon": {"value": "fas fa-plus", "library": "fa-solid"}},
+        "elements": [],
+    }
+
+
 def _card(title: str, body: str, *, border: str = "#E5E7EB") -> dict[str, Any]:
     return {
         "id": eid(),
@@ -210,8 +270,58 @@ def _convert_section_block(section_name: str, block: str, *, css_vars: dict[str,
         variant = "secondary" if "outline" in label_raw.lower() or idx > 0 else "primary"
         widgets.append(_button(label, url, variant=variant, brand=brand))
 
-    if section_name in ("nav", "footer"):
-        return None
+    for match in IMG_RE.finditer(block):
+        attrs_before, src, attrs_after = match.group(1), match.group(2), match.group(3)
+        alt_m = re.search(r'alt=["\']([^"\']*)["\']', attrs_before + attrs_after, flags=re.I)
+        alt = alt_m.group(1) if alt_m else ""
+        if src and "logo" in (alt + src).lower():
+            widgets.insert(0, _image(src, alt))
+        elif src:
+            widgets.append(_image(src, alt))
+
+    if section_name == "nav":
+        nav_links = [
+            (_strip_html(label), href)
+            for href, label in NAV_LINK_RE.findall(block)
+            if _strip_html(label) and "btn" not in label.lower()
+        ]
+        if nav_links:
+            widgets.append(_icon_list(nav_links[:8]))
+        if not widgets:
+            return None
+        return _section(widgets, bg=_section_bg(section_name, css_vars, tokens), pad="16", align="left")
+
+    if section_name == "footer":
+        footer_links = [
+            (_strip_html(label), href)
+            for href, label in NAV_LINK_RE.findall(block)
+            if _strip_html(label)
+        ]
+        for raw in TAG_RE["p"].findall(block):
+            text = _strip_html(raw)
+            if text:
+                widgets.append(_text(f"<p>{text}</p>"))
+        if footer_links:
+            widgets.append(_icon_list(footer_links[:10]))
+        if not widgets:
+            return None
+        bg = css_vars.get("ink") or (tokens.get("color") or {}).get("ink") or "#272262"
+        return _section(widgets, bg=bg, pad="48", align="left")
+
+    if "faq" in section_name:
+        faq_items: list[tuple[str, str]] = []
+        for chunk in FAQ_ITEM_RE.findall(block):
+            qs = [_strip_html(t) for t in TAG_RE["h3"].findall(chunk) + TAG_RE["h2"].findall(chunk)]
+            ps = [_strip_html(t) for t in TAG_RE["p"].findall(chunk)]
+            if qs:
+                faq_items.append((qs[0], ps[0] if ps else ""))
+        if not faq_items:
+            details = re.findall(r"<summary[^>]*>(.*?)</summary>\s*(.*?)(?:</details>|$)", block, flags=re.I | re.S)
+            for q_raw, a_raw in details:
+                faq_items.append((_strip_html(q_raw), _strip_html(a_raw)))
+        if faq_items:
+            widgets.append(_faq_accordion(faq_items))
+
     if not widgets:
         return None
 
@@ -234,6 +344,8 @@ def html_shot_to_elementor(html: str, *, tokens: dict[str, Any] | None = None) -
     page: list[dict[str, Any]] = []
 
     for _tag, _attrs, section_name, block in SECTION_BLOCK_RE.findall(source):
+        if not is_studio_content_section(section_name):
+            continue
         converted = _convert_section_block(section_name, block, css_vars=css_vars, tokens=tokens)
         if converted:
             page.append(converted)
@@ -241,3 +353,94 @@ def html_shot_to_elementor(html: str, *, tokens: dict[str, Any] | None = None) -
     if not page:
         raise ValueError("No data-section blocks found in shot HTML")
     return page
+
+
+def _extract_page_styles(html: str) -> str:
+    """Collect embedded CSS and Google Fonts for HTML widget deploy."""
+    chunks: list[str] = []
+    for href in re.findall(r"""<link[^>]+href=["']([^"']*fonts\.googleapis\.com[^"']*)["']""", html, re.I):
+        url = href.replace("&amp;", "&")
+        chunks.append(f"@import url('{url}');")
+    for block in re.findall(r"<style[^>]*>(.*?)</style>", html, re.I | re.S):
+        text = block.strip()
+        if text:
+            chunks.append(text)
+    return "\n\n".join(chunks)
+
+
+def _html_widget(html_content: str) -> dict[str, Any]:
+    return {
+        "id": eid(),
+        "elType": "widget",
+        "widgetType": "html",
+        "settings": {"html": html_content},
+        "elements": [],
+    }
+
+
+def _fullwidth_html_section(widgets: list[dict[str, Any]]) -> dict[str, Any]:
+    """Full-bleed container so studio section CSS controls layout."""
+    return {
+        "id": eid(),
+        "elType": "container",
+        "settings": {
+            "content_width": "full",
+            "width": {"unit": "%", "size": 100},
+            "flex_direction": "column",
+            "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": True,
+            },
+            "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": True,
+            },
+        },
+        "elements": widgets,
+        "isInner": False,
+    }
+
+
+def html_shot_to_elementor_fidelity(
+    html: str,
+    *,
+    tokens: dict[str, Any] | None = None,
+    document_html: str | None = None,
+) -> list[dict[str, Any]]:
+    """Deploy studio/Opus HTML as one Elementor HTML widget (matches studio preview)."""
+    _ = tokens
+    doc = document_html or html
+    styles = _extract_page_styles(doc)
+    body = re.search(r"<body[^>]*>(.*)</body>", html, re.DOTALL | re.IGNORECASE)
+    source = body.group(1) if body else html
+
+    sections: list[str] = []
+    for tag, attrs, section_name, block in SECTION_BLOCK_RE.findall(source):
+        if not is_studio_content_section(section_name):
+            continue
+        attrs_clean = attrs if attrs.startswith((" ", ">")) or not attrs else f" {attrs}"
+        sections.append(f"<{tag}{attrs_clean}>{block}</{tag}>")
+
+    if not sections:
+        raise ValueError("No data-section blocks found in shot HTML")
+
+    inner = "\n".join(sections)
+    widget_html = (
+        f"<style>\n{styles}\n</style>\n"
+        f'<div class="tn-studio-page elementor-clearfix">\n{inner}\n</div>'
+    )
+    return [_fullwidth_html_section([_html_widget(widget_html)])]
+
+
+def is_studio_designed_html(html: str) -> bool:
+    """Heuristic: Opus/studio pages with custom layout CSS."""
+    markers = ("hero-card", "bento", "hero-grid", "hero-meta", "gcard", "hub-row", "data-section=")
+    return sum(1 for m in markers if m in html) >= 2

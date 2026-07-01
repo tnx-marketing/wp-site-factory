@@ -8,6 +8,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TEMPLATES_DIR = ROOT / "studio/templates"
 SITE_DNA_DIR = ROOT / "studio/site-dna"
+DESIGN_STYLES_DIR = ROOT / "studio/design-styles"
+REGISTRY_PATH = ROOT / "studio/registry.json"
+SITES_DIR = ROOT / "sites"
+
+_SYNC_MAP = (
+    (TEMPLATES_DIR, "templates"),
+    (SITE_DNA_DIR, "site-dna"),
+    (DESIGN_STYLES_DIR, "design-styles"),
+)
 
 
 def _r2_client():
@@ -67,23 +76,42 @@ def sync_from_r2() -> None:
     client, bucket = _r2_client()
     if not client:
         return
-    _download_tree(client, bucket, "templates", TEMPLATES_DIR)
-    _download_tree(client, bucket, "site-dna", SITE_DNA_DIR)
+    for local_dir, prefix in _SYNC_MAP:
+        _download_tree(client, bucket, prefix, local_dir)
+    try:
+        client.download_file(bucket, "registry.json", str(REGISTRY_PATH))
+    except Exception:
+        pass
+    paginator = client.get_paginator("list_objects_v2")
+    for page in paginator.paginate(Bucket=bucket, Prefix="sites/"):
+        for obj in page.get("Contents") or []:
+            key = obj.get("Key") or ""
+            if not key.startswith("sites/"):
+                continue
+            dest = ROOT / key
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            client.download_file(bucket, key, str(dest))
 
 
 def sync_to_r2() -> None:
     client, bucket = _r2_client()
     if not client:
         return
-    _upload_tree(client, bucket, "templates", TEMPLATES_DIR)
-    _upload_tree(client, bucket, "site-dna", SITE_DNA_DIR)
+    for local_dir, prefix in _SYNC_MAP:
+        _upload_tree(client, bucket, prefix, local_dir)
+    if REGISTRY_PATH.exists():
+        client.upload_file(str(REGISTRY_PATH), bucket, "registry.json")
+    for site_assets in SITES_DIR.glob("*/assets/brand/*"):
+        if site_assets.is_file():
+            key = site_assets.relative_to(ROOT).as_posix()
+            client.upload_file(str(site_assets), bucket, key)
 
 
 def sync_file_to_r2(local_path: Path) -> None:
     client, bucket = _r2_client()
     if not client or not local_path.is_file():
         return
-    for base, prefix in ((TEMPLATES_DIR, "templates"), (SITE_DNA_DIR, "site-dna")):
+    for base, prefix in _SYNC_MAP:
         try:
             rel = local_path.relative_to(base)
         except ValueError:
@@ -91,3 +119,12 @@ def sync_file_to_r2(local_path: Path) -> None:
         key = f"{prefix}/{rel.as_posix()}"
         client.upload_file(str(local_path), bucket, key)
         return
+    if local_path == REGISTRY_PATH:
+        client.upload_file(str(REGISTRY_PATH), bucket, "registry.json")
+        return
+    try:
+        rel = local_path.relative_to(ROOT)
+        if str(rel).startswith("sites/"):
+            client.upload_file(str(local_path), bucket, rel.as_posix())
+    except ValueError:
+        pass

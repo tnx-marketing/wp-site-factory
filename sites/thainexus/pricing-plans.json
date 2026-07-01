@@ -1,0 +1,30 @@
+{
+  "source": "https://app.thainexus.co.th/pricing",
+  "bundle": "https://app.thainexus.co.th/assets/index-D--Eurx1.js",
+  "fetched_at": "2026-07-01T07:49:48Z",
+  "currency": "THB",
+  "method": "app_js_bundle_parse",
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic",
+      "monthly": 350,
+      "annual_yearly": 3500,
+      "annual_monthly_equiv": 292
+    },
+    {
+      "id": "standard",
+      "name": "Standard",
+      "monthly": 750,
+      "annual_yearly": 7500,
+      "annual_monthly_equiv": 625
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "monthly": 1200,
+      "annual_yearly": 12000,
+      "annual_monthly_equiv": 1000
+    }
+  ]
+}
