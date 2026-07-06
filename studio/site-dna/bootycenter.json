@@ -1,6 +1,6 @@
 {
   "studio_notes": "Removed duplicate hex entries: 'Pink' (#FF0080) duplicated 'primary', 'Main Black' (#111827) duplicated 'secondary', and 'Gray' (#4B5563) duplicated 'text'. Consolidated into single canonical system color definitions. Note: card_surface (#FFFFFF) still matches 'white' by design intent; flag if a unique surface tone is preferred.",
-  "updated_at": "2026-06-27T18:32:26+00:00",
+  "updated_at": "2026-06-30T16:50:16+00:00",
   "system_colors": [
     {
       "id": "primary",

@@ -1,0 +1,54 @@
+{
+  "title": "create page that talks about our mailbox and address rental and links to all 3 p",
+  "site_id": "thainexus",
+  "status": "draft",
+  "created_at": "2026-07-01T09:54:20+00:00",
+  "updated_at": "2026-07-01T17:10:19+00:00",
+  "sections": [
+    "page-header",
+    "compare",
+    "how",
+    "faq",
+    "cta",
+    "intro",
+    "plans",
+    "included",
+    "locations",
+    "billing-explained",
+    "who-its-for"
+  ],
+  "notes": "Created by studio agent (opus). Style: thainexus-logistics-pro. Prompt: create page that talks about our mailbox and address rental and links to all 3 plans (monthly and annual) ensuring 100/100 seo score\nCreative page built with Claude Opus 4.8.",
+  "palette": {
+    "brand": "#272262",
+    "accent": "#BF1E2E",
+    "ink": "#272262",
+    "body": "#454545",
+    "muted": "#6B7280",
+    "bg": "#FFFFFF",
+    "surface": "#F1F4F8",
+    "surface_alt": "#F9F9F9",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "thainexus-create-page-that-talks-about-our-mailbox-and-address-rental-and-links-",
+  "style_id": "thainexus-logistics-pro",
+  "agent_engine": "opus",
+  "deploy": {
+    "page_mode": "new",
+    "page_type": "service",
+    "slug": "create-page-that-talks-about-our-mailbox-and-address-rental-and-links-to-all-3-p",
+    "canonical_path": "/en/create-page-that-talks-about-our-mailbox-and-address-rental-and-links-to-all-3-p/",
+    "seo": {
+      "title": "Mailbox And Address Rental In Thailand: Guide 2026 | Thai Ne",
+      "description": "Mailbox And Address Rental In Thailand. Rent your own Thai Nexus mailing address in Hua Hin or Bangkok and receive letters, parcels, and shop deliveries at.",
+      "focus_keyword": "mailbox and address rental in thailand"
+    },
+    "elementor_mode": "studio",
+    "new_page": {
+      "title": "create page that talks about our mailbox and address rental and links to all 3 p",
+      "slug": "create-page-that-talks-about-our-mailbox-and-address-rental-and-links-to-all-3-p"
+    },
+    "rankmath_preview_score": 58
+  }
+}

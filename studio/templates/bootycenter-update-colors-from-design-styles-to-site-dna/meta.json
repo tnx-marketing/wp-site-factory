@@ -1,0 +1,57 @@
+{
+  "title": "update colors from design styles to site dna",
+  "site_id": "bootycenter",
+  "status": "draft",
+  "created_at": "2026-06-30T16:31:07+00:00",
+  "updated_at": "2026-06-30T16:52:18+00:00",
+  "sections": [
+    "page-header",
+    "cta",
+    "intro",
+    "difference",
+    "tokens",
+    "mapping",
+    "steps",
+    "reasons",
+    "contrast",
+    "checklist",
+    "faq"
+  ],
+  "notes": "Created by studio agent (opus). Style: bootycenter-premium-flat. Prompt: update colors from design styles to site dna\nCreative page built with Claude Opus 4.8.\nOpus redesign: redesign not use site dna, only use design styles and its colors",
+  "palette": {
+    "brand": "#FF0080",
+    "ink": "#111827",
+    "body": "#4B5563",
+    "muted": "#9CA3AF",
+    "bg": "#FFFFFF",
+    "surface": "#F8F9FA",
+    "surface_alt": "#FFFFFF",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "bootycenter-update-colors-from-design-styles-to-site-dna",
+  "style_id": "bootycenter-premium-flat",
+  "agent_engine": "opus",
+  "deploy": {
+    "page_mode": "new",
+    "page_type": "standard",
+    "slug": "update-colors-from-design-styles-to-site-dna",
+    "canonical_path": "/en/update-colors-from-design-styles-to-site-dna/",
+    "seo": {
+      "title": "Redesign Not Use Site Dna, Only: Guide 2026 | Booty Center",
+      "description": "Redesign Not Use Site Dna, Only. When you redesign a Booty Center page, pull every color from the assigned design style and its tokens only. Do not source.",
+      "focus_keyword": "redesign not use site dna, only",
+      "featured_image_alt": "Redesign Not Use Site Dna, Only - Booty Center"
+    },
+    "elementor_mode": "studio",
+    "new_page": {
+      "title": "update colors from design styles to site dna",
+      "slug": "update-colors-from-design-styles-to-site-dna"
+    },
+    "rankmath_preview_score": 83,
+    "preview_mode": "studio",
+    "preview_dirty": true,
+    "redesigned_from_elementor": false
+  }
+}

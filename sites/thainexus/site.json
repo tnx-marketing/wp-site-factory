@@ -19,5 +19,19 @@
     "min_external_links": 1,
     "long_form_words": 2500,
     "standard_words": 600
+  },
+  "wordpress": {
+    "plugins_dir": "sites/thainexus/wordpress/plugins",
+    "mu_plugins_dir": "sites/thainexus/wordpress/mu-plugins",
+    "required_plugins": [
+      "elementor",
+      "seo-by-rank-math",
+      "elementor-mcp-server"
+    ],
+    "recommended_plugins": [
+      "elementor-pro"
+    ],
+    "theme": "hello-elementor",
+    "mu_plugin": "fix-rest-auth.php"
   }
 }

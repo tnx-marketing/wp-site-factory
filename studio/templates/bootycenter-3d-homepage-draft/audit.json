@@ -1,0 +1,22 @@
+[
+  {
+    "id": "722151f7fe33",
+    "action": "deploy_draft",
+    "actor": "Cursor Agent (Fable 3D Homepage)",
+    "detail": "post_id=6842 status=draft",
+    "at": "2026-07-03T04:54:37+00:00",
+    "meta": {
+      "draft_url": "https://bootycenter.com/?page_id=6842",
+      "wp_status": "draft",
+      "seo_score": 78
+    }
+  },
+  {
+    "id": "ab4268752e7e",
+    "action": "save_deploy",
+    "actor": "Staff",
+    "detail": "Deploy workflow saved",
+    "at": "2026-07-03T06:14:08+00:00",
+    "meta": {}
+  }
+]

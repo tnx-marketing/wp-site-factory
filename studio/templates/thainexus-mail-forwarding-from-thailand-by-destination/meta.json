@@ -1,0 +1,70 @@
+{
+  "title": "Mail Forwarding from Thailand by Destination",
+  "site_id": "thainexus",
+  "status": "approved",
+  "created_at": "2026-06-29T18:03:45+00:00",
+  "updated_at": "2026-06-30T13:02:00+00:00",
+  "sections": [
+    "hero",
+    "trust",
+    "offerings",
+    "process",
+    "guides",
+    "stats",
+    "features",
+    "faq",
+    "cta"
+  ],
+  "notes": "Imported from WordPress post 38936. Do not build nav, site header, or footer. Elementor theme templates provide those on the live site. Publish back to the same page when ready.\nSEO refine: redesign to match 100/100 seo score and make it look professional\nSEO refine: redesign to make it professional design and ensure 100/100 seo score\nDesign refine: redesign to make it professional design and ensure 100/100 seo score\nDesign refine: redesign to make it professional design and ensure 100/100 seo score\nDesign refine: redesign to make it professional design and ensure 100/100 seo score\nDesign refine: redesign to make it professional design and ensure 100/100 seo score\nDesign refine: redesign to make it professional design and ensure 100/100 seo score\nDesign refine: redesign to make it professional design and ensure 100/100 seo score\nOpus redesign: redesign to make it professional design and ensure 100/100 seo score\nOpus redesign: redesign ensuring 100/100 rank math seo",
+  "palette": {
+    "brand": "#272262",
+    "accent": "#BF1E2E",
+    "ink": "#272262",
+    "body": "#454545",
+    "muted": "#6B7280",
+    "bg": "#FFFFFF",
+    "surface": "#F1F4F8",
+    "surface_alt": "#F9F9F9",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "thainexus-mail-forwarding-from-thailand-by-destination",
+  "style_id": "thainexus-logistics-pro",
+  "deploy": {
+    "page_mode": "existing",
+    "post_id": 38936,
+    "slug": "mail-forwarding-from-thailand",
+    "canonical_path": "/en/mail-forwarding-from-thailand/",
+    "live_url": "https://thainexus.co.th/en/mail-forwarding-from-thailand/",
+    "wp_status": "publish",
+    "source": "wordpress_import",
+    "source_post_id": 38936,
+    "preview_mode": "studio",
+    "preview_dirty": false,
+    "elementor_export": "studio/templates/thainexus-mail-forwarding-from-thailand-by-destination/elementor-export.json",
+    "elementor_sections": 12,
+    "page_type": "standard",
+    "seo": {
+      "title": "Mail Forwarding From Thailand - 5-Step Guide | Thai Nexus",
+      "description": "Mail Forwarding From Thailand. Mail forwarding from Thailand runs far smoother when you plan around the destination country. This hub gathers practical, up.",
+      "focus_keyword": "mail forwarding from thailand",
+      "featured_image_alt": "Mail Forwarding From Thailand - Thai Nexus"
+    },
+    "design_polish_applied": true,
+    "design_css_sections": 24,
+    "redesigned_from_elementor": false,
+    "last_deployed_at": "2026-06-30T13:02:00+00:00",
+    "export_path": "sites/thainexus/builds/thainexus-mail-forwarding-from-thailand-by-destination-elementor.json",
+    "draft_url": "",
+    "deploy_engine": "studio_html",
+    "elementor_mode": "studio",
+    "rankmath_preview_score": 100,
+    "rankmath_live_score": 100
+  },
+  "agent_engine": "opus",
+  "approval": {
+    "published_at": "2026-06-30T13:02:00+00:00",
+    "published_by": "Owner"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Booty Center 3D Homepage (Draft)",
+  "site_id": "bootycenter",
+  "status": "approved",
+  "created_at": "2026-07-03T04:54:18+00:00",
+  "updated_at": "2026-07-03T06:14:08+00:00",
+  "sections": [
+    "hero",
+    "results",
+    "pains",
+    "blueprint",
+    "world-proof",
+    "pricing",
+    "ai-tools",
+    "included",
+    "why-us",
+    "approach",
+    "final-cta",
+    "faq"
+  ],
+  "notes": "3D scroll-driven homepage prototype. claude-fable-5 build.\n3D cinematic homepage v2 - Fable 5, NO studio design style.",
+  "palette": {},
+  "preview_file": "preview.html",
+  "id": "bootycenter-3d-homepage-draft",
+  "agent_engine": "fable-3d-homepage-v2",
+  "deploy": {
+    "page_mode": "new",
+    "page_type": "hub",
+    "slug": "home-3d-prototype",
+    "canonical_path": "https://bootycenter.com/",
+    "preview_mode": "studio",
+    "elementor_mode": "studio",
+    "new_page": {
+      "title": "Booty Center 3D Homepage Prototype",
+      "slug": "home-3d-prototype"
+    },
+    "seo": {
+      "title": "Personalized Glute Training: Proven 12-Week Programs",
+      "description": "Achieve your dream curves with guaranteed personalized glute training. Expert coaches, custom nutrition, no surgery. Start your 12-week plan today!",
+      "focus_keyword": "personalized glute training"
+    },
+    "rankmath_preview_score": 83,
+    "post_id": 6842,
+    "last_deployed_at": "2026-07-03T04:54:37+00:00",
+    "export_path": "sites/bootycenter/builds/bootycenter-3d-homepage-draft-elementor.json",
+    "wp_status": "draft",
+    "preview_dirty": false,
+    "rankmath_live_score": 78,
+    "deploy_engine": "studio_html",
+    "draft_url": "https://bootycenter.com/?page_id=6842"
+  },
+  "approval": {
+    "published_at": "2026-07-03T04:54:37+00:00",
+    "published_by": "Cursor Agent (Fable 3D Homepage)"
+  }
+}

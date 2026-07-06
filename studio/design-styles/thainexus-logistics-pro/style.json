@@ -2,7 +2,7 @@
   "name": "Thai Nexus Logistics Pro",
   "description": "Purple primary, red accent, blue-gray bands. B2B logistics and sourcing pages.",
   "created_at": "2026-06-25T12:00:00+00:00",
-  "updated_at": "2026-06-27T18:02:29+00:00",
+  "updated_at": "2026-06-29T07:32:31+00:00",
   "tokens": {
     "color": {
       "brand": "#272262",
@@ -38,6 +38,18 @@
       "h3": "22px",
       "body": "16px",
       "small": "14px"
+    },
+    "color_labels": {
+      "brand": "Primary Purple",
+      "accent": "Accent Red",
+      "ink": "Heading Ink",
+      "body": "Body Text",
+      "muted": "Muted Gray",
+      "bg": "Page Background",
+      "surface": "Surface Blue-Gray",
+      "surface_alt": "Alternate Surface",
+      "border": "Border Gray",
+      "on_brand": "Text on Purple"
     }
   }
 }

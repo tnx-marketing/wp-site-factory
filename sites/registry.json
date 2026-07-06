@@ -14,6 +14,20 @@
       "url": "https://bootycenter.com",
       "mcp_server": "elementor-mcp-bootycenter",
       "config": "sites/bootycenter/site.json"
+    },
+    {
+      "id": "printshopbangkok",
+      "name": "Print Shop Bangkok",
+      "url": "https://printshopbangkok.com",
+      "mcp_server": "elementor-mcp-printshopbangkok",
+      "config": "sites/printshopbangkok/site.json"
+    },
+    {
+      "id": "printshophuahin",
+      "name": "Print Shop Hua Hin",
+      "url": "https://printshophuahin.com",
+      "mcp_server": "elementor-mcp-printshophuahin",
+      "config": "sites/printshophuahin/site.json"
     }
   ]
 }

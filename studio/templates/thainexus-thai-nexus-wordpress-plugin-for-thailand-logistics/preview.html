@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thai Nexus WordPress Plugin for Thailand Logistics</title>
+<meta name="description" content="The Thai Nexus WordPress plugin connects your store to Thailand logistics: live shipping rates, mailbox addresses, mail forwarding, and tracked parcels.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="/en/thai-nexus-wordpress-plugin-for-thailand-logistics/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebPage",
+  "name":"Thai Nexus WordPress Plugin for Thailand Logistics",
+  "description":"The Thai Nexus WordPress plugin connects your WooCommerce or WordPress store to Thailand logistics, mailbox, mail forwarding, and international shipping.",
+  "url":"https://thainexus.co.th/en/wordpress-plugin-thailand-logistics/",
+  "publisher":{"@type":"Organization","name":"Thai Nexus"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Is the Thai Nexus WordPress plugin free to install?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Thai Nexus WordPress plugin is free to install and connect. You only pay for the logistics services you use, such as international shipping, mailbox rental, and mail forwarding from Hua Hin or Bangkok."}},
+    {"@type":"Question","name":"Does the plugin work with WooCommerce?","acceptedAnswer":{"@type":"Answer","text":"The plugin integrates directly with WooCommerce checkout to display live shipping rates from Thailand, print labels, and push tracking numbers back to your orders automatically."}},
+    {"@type":"Question","name":"Which Thai Nexus locations handle my parcels?","acceptedAnswer":{"@type":"Answer","text":"Parcels and mail are received at our Hua Hin flagship hub or our Bangkok hub. Express international freight departs from Bangkok for faster transit on many lanes."}},
+    {"@type":"Question","name":"Can I forward incoming mail through the plugin?","acceptedAnswer":{"@type":"Answer","text":"Yes. The plugin links to your Thai Nexus mailbox so you can view scanned items, request consolidation, and trigger mail forwarding worldwide from the WordPress dashboard."}},
+    {"@type":"Question","name":"Do I need coding skills to use it?","acceptedAnswer":{"@type":"Answer","text":"No coding is required. Install the plugin, paste your Thai Nexus API key, choose your default hub, and the connection is live in minutes."}}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#272262;--accent:#BF1E2E;--ink:#272262;--body:#454545;--muted:#6B7280;
+  --bg:#FFFFFF;--surface:#F1F4F8;--surface-alt:#F9F9F9;--border:#E5E7EB;--on-brand:#FFFFFF;
+  --rad-sm:4px;--rad-md:8px;--rad-lg:12px;--rad-pill:999px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Open Sans",system-ui,sans-serif;color:var(--body);background:var(--bg);font-size:16px;line-height:1.65}
+h1,h2,h3,h4{font-family:"Roboto Condensed",system-ui,sans-serif;color:var(--ink);line-height:1.15}
+h1{font-size:50px;font-weight:700}
+h2{font-size:38px;font-weight:700}
+h3{font-size:22px;font-weight:700}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1400px;margin:0 auto;padding:0 40px}
+.btn{display:inline-block;padding:14px 30px;border-radius:var(--rad-pill);font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:16px;cursor:pointer;border:2px solid transparent;transition:.2s;letter-spacing:.3px}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#a01825}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#1d1849}
+.btn-secondary{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn-secondary:hover{background:var(--brand);color:#fff}
+.btn-light{background:#fff;color:var(--accent)}
+.btn-light:hover{background:#f1f1f1}
+.eyebrow{font-family:"Roboto Condensed",sans-serif;text-transform:uppercase;letter-spacing:2px;font-weight:700;font-size:14px;color:var(--accent);display:block}
+section{padding:80px 0}
+.brand-logo{height:40px;width:auto}
+
+[data-section="nav"]{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--border)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav-links{display:flex;gap:34px;align-items:center}
+.nav-links a{font-family:"Roboto Condensed",sans-serif;font-weight:600;color:var(--ink);font-size:16px}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.menu-toggle{display:none;background:none;border:none;font-size:26px;color:var(--brand)}
+
+[data-section="hero"]{background:var(--brand);color:#fff;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero-grid h1{color:#fff;margin-top:18px}
+.hero-grid .eyebrow{color:#F1F4F8}
+.hero-grid p.lead{font-size:19px;color:#d4d6e8;margin:22px 0 34px;max-width:540px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.hero-points{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px}
+.hero-points div{font-family:"Roboto Condensed",sans-serif;font-weight:600;font-size:15px;color:#d4d6e8;display:flex;align-items:center;gap:8px}
+.hero-points i{width:8px;height:8px;background:var(--accent);border-radius:var(--rad-pill);display:inline-block}
+.hero-card{background:#fff;border-radius:var(--rad-lg);padding:34px;color:var(--body)}
+.hero-card .badge{display:inline-block;background:var(--surface);color:var(--brand);font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1px;padding:6px 14px;border-radius:var(--rad-pill);margin-bottom:20px}
+.hero-card h3{margin-bottom:18px}
+.hub-row{display:flex;flex-direction:column;gap:14px}
+.hub{display:flex;justify-content:space-between;align-items:flex-start;padding:16px 18px;border:1px solid var(--border);border-radius:var(--rad-md)}
+.hub strong{font-family:"Roboto Condensed",sans-serif;color:var(--brand);font-size:17px}
+.hub small{display:block;color:var(--muted);font-size:13px;margin-top:3px}
+.hub .h-tag{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:12px;color:var(--accent);text-align:right;white-space:nowrap}
+
+[data-section="trust"]{background:var(--surface-alt);padding:44px 0}
+.logo-strip{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:30px}
+.logo-strip .label{font-family:"Roboto Condensed",sans-serif;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-size:14px}
+.carrier{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:20px;color:var(--brand);opacity:.65}
+
+.sec-head{text-align:center;max-width:720px;margin:0 auto 56px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:17px}
+
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--rad-lg);padding:36px 30px}
+.card-icon{width:54px;height:54px;border-radius:var(--rad-md);background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:15px;margin-bottom:20px;color:var(--brand);font-family:"Roboto Condensed",sans-serif;font-weight:700;letter-spacing:1px}
+.card h3{margin-bottom:10px}
+.card p{font-size:15px;color:var(--body)}
+
+[data-section="offerings"]{background:var(--surface)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:206px;gap:20px}
+.bento-item{background:#fff;border:1px solid var(--border);border-radius:var(--rad-lg);padding:30px;display:flex;flex-direction:column;justify-content:flex-end}
+.bento-item .b-icon{margin-bottom:auto;color:var(--brand);font-family:"Roboto Condensed",sans-serif;font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px}
+.bento-item h3{margin-bottom:6px}
+.bento-item p{font-size:14px;color:var(--muted)}
+.bento-item.span2{grid-column:span 2}
+.bento-item.feature{background:var(--brand);color:#fff;border-color:var(--brand)}
+.bento-item.feature h3{color:#fff}
+.bento-item.feature p{color:#d4d6e8}
+.bento-item.feature .b-icon{color:#fff}
+.bento-item.dark{background:var(--accent);color:#fff;border-color:var(--accent)}
+.bento-item.dark h3{color:#fff}.bento-item.dark p{color:#ffd9dd}.bento-item.dark .b-icon{color:#fff}
+
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.step .num{width:48px;height:48px;border-radius:var(--rad-pill);background:var(--accent);color:#fff;font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.step h3{margin-bottom:8px}
+.step p{font-size:15px;color:var(--body)}
+
+[data-section="stats"]{background:var(--brand);color:#fff}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;text-align:center}
+.stat .num{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:52px;color:#fff}
+.stat .lbl{color:#b9bcd6;font-size:15px;margin-top:6px}
+
+[data-section="pricing"]{background:var(--surface-alt)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.price-card{background:#fff;border:1px solid var(--border);border-radius:var(--rad-lg);padding:36px 32px}
+.price-card.popular{border:2px solid var(--accent);position:relative}
+.tag{position:absolute;top:-14px;left:32px;background:var(--accent);color:#fff;font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:13px;padding:5px 14px;border-radius:var(--rad-pill)}
+.price-card h3{margin-bottom:6px}
+.price{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:42px;color:var(--brand);margin:14px 0}
+.price span{font-size:16px;color:var(--muted);font-weight:400}
+.price-card ul{list-style:none;margin:20px 0 26px}
+.price-card li{padding:9px 0;border-bottom:1px solid var(--border);font-size:15px}
+.price-card li::before{content:"\2713";color:var(--accent);font-weight:700;margin-right:10px}
+.price-card .btn{width:100%;text-align:center}
+
+.faq-wrap{max-width:820px;margin:0 auto}
+.faq-item{border:1px solid var(--border);border-radius:var(--rad-md);margin-bottom:14px;background:#fff;overflow:hidden}
+.faq-q{padding:22px 26px;font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:18px;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.faq-q::after{content:"+";font-size:24px;color:var(--accent)}
+.faq-item.open .faq-q::after{content:"-"}
+.faq-a{padding:0 26px;max-height:0;overflow:hidden;transition:.3s;color:var(--body)}
+.faq-item.open .faq-a{padding:0 26px 24px;max-height:340px}
+
+[data-section="cta"]{background:var(--accent);color:#fff}
+.cta-band{text-align:center;max-width:740px;margin:0 auto}
+.cta-band h2{color:#fff}
+.cta-band p{color:#ffd9dd;margin:16px 0 30px;font-size:18px}
+
+[data-section="footer"]{background:var(--ink);color:#c5c7dd;padding:64px 0 32px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px}
+.foot-grid h4{color:#fff;font-size:16px;text-transform:uppercase;letter-spacing:1px;margin-bottom:18px}
+.foot-grid a{display:block;color:#a8aacb;font-size:15px;margin-bottom:11px}
+.foot-grid a:hover{color:#fff}
+.foot-grid p{color:#a8aacb;font-size:15px;margin-bottom:11px}
+.foot-bottom{border-top:1px solid #3a3568;padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:14px;color:#8e90b5}
+.prose{max-width:900px;margin:0 auto}
+.prose p{margin-bottom:18px;font-size:17px}
+.prose h2{margin:36px 0 16px}
+
+@media(max-width:768px){
+  h1{font-size:36px}h2{font-size:29px}
+  .container{padding:0 22px}
+  section{padding:56px 0}
+  .nav-links{display:none}
+  .menu-toggle{display:block}
+  .hero-grid,.card-grid,.bento,.timeline,.stat-row,.price-grid,.foot-grid,.logo-strip{grid-template-columns:1fr;display:grid}
+  .bento-item.span2{grid-column:span 1}
+  .bento{grid-auto-rows:auto}
+  .bento-item{min-height:180px}
+  .foot-bottom{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<section data-section="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">WordPress + WooCommerce Integration</span>
+      <h1>Thai Nexus WordPress Plugin for Thailand Logistics</h1>
+      <p class="lead">Connect your WordPress or WooCommerce store directly to Thailand logistics. The Thai Nexus WordPress plugin shows live shipping rates, prints labels, manages your mailbox, and triggers mail forwarding from Hua Hin or Bangkok without leaving your dashboard.</p>
+      <div class="hero-actions">
+        <a href="#install" class="btn btn-accent">Get the Plugin</a>
+        <a href="/en/international-shipping/" class="btn btn-light">See Shipping Rates</a>
+      </div>
+      <div class="hero-points">
+        <div><i></i>Free install</div>
+        <div><i></i>Live carrier rates</div>
+        <div><i></i>Tracked worldwide</div>
+        <div><i></i>Two Thai hubs</div>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <span class="badge">Connect in Minutes</span>
+      <h3>Your logistics hubs</h3>
+      <div class="hub-row">
+        <div class="hub">
+          <div>
+            <strong>Hua Hin</strong>
+            <small>Flagship Logistics Hub - Soi 102</small>
+          </div>
+          <span class="h-tag">8 AM - 9 PM<br>Mon-Sun</span>
+        </div>
+        <div class="hub">
+          <div>
+            <strong>Bangkok</strong>
+            <small>Bangkok Logistics Hub - Inthamara 35</small>
+          </div>
+          <span class="h-tag">8 AM - 5 PM<br>Mon-Sat</span>
+        </div>
+        <div class="hub">
+          <div>
+            <strong>API Key Setup</strong>
+            <small>Paste your key and pick a default hub</small>
+          </div>
+          <span class="h-tag">Live<br>instantly</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section data-section="trust">
+  <div class="container logo-strip">
+    <span class="label">Carriers wired into the plugin</span>
+    <span class="carrier">DHL</span>
+    <span class="carrier">FedEx</span>
+    <span class="carrier">EMS</span>
+    <span class="carrier">Thailand Post</span>
+    <span class="carrier">UPS</span>
+    <span class="carrier">Aramex</span>
+  </div>
+</section>
+
+<section data-section="offerings" data-widget="bento">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">What the plugin does</span>
+      <h2>One plugin for the whole Thailand logistics lane</h2>
+      <p>From checkout to customs, the Thai Nexus WordPress plugin handles rates, labels, tracking, mailbox, and mail forwarding in a single connected workflow.</p>
+    </div>
+    <div class="bento">
+      <div class="bento-item feature span2">
+        <span class="b-icon">Live Rates</span>
+        <h3>Real-time shipping rates at checkout</h3>
+        <p>WooCommerce customers see accurate Thailand-to-worldwide pricing from real carriers before they pay, reducing abandoned carts and surprise costs.</p>
+      </div>
+      <div class="bento-item">
+        <span class="b-icon">Labels</span>
+        <h3>Print labels</h3>
+        <p>Generate commercial invoices and carrier labels from the order screen.</p>
+      </div>
+      <div class="bento-item">
+        <span class="b-icon">Tracking</span>
+        <h3>Auto tracking</h3>
+        <p>Tracking numbers sync back to each order automatically.</p>
+      </div>
+      <div class="bento-item">
+        <span class="b-icon">Mailbox</span>
+        <h3>Mailbox view</h3>
+        <p>See scanned mail received at your Hua Hin or Bangkok address.</p>
+      </div>
+      <div class="bento-item dark span2">
+        <span class="b-icon">Forwarding</span>
+        <h3>Trigger mail forwarding from WordPress</h3>
+        <p>Request consolidation and forward parcels worldwide directly from your dashboard with tracked couriers.</p>
+      </div>
+      <div class="bento-item">
+        <span class="b-icon">Customs</span>
+        <h3>Customs ready</h3>
+        <p>Declared values and HS hints built into every export.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-section="features" data-widget="card-grid">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Built for store owners</span>
+      <h2>Why teams connect their store to Thai Nexus</h2>
+      <p>The plugin removes the manual copy-paste between your store, your couriers, and your Thai Nexus mailbox so orders move faster and cleaner.</p>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">01</div>
+        <h3>No spreadsheets</h3>
+        <p>Orders, rates, labels, and tracking live inside WordPress. No exporting CSV files between systems or re-keying addresses by hand.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">02</div>
+        <h3>Two Thai hubs</h3>
+        <p>Receive at Hua Hin or Bangkok and let express air freight depart from Bangkok for faster transit on many international lanes.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">03</div>
+        <h3>Mailbox plus shipping</h3>
+        <p>Combine a Thai mailing address, parcel consolidation, and international shipping in one connected account and one dashboard.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">04</div>
+        <h3>Tracked end to end</h3>
+        <p>Every parcel ships with a tracked courier so you and your customers always know where the shipment is.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">05</div>
+        <h3>English-first support</h3>
+        <p>Setup guides, support, and the dashboard are English-first, built for expats and international sellers operating in Thailand.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">06</div>
+        <h3>Free to install</h3>
+        <p>Install and connect at no cost. You only pay for the logistics services you actually use through the plugin.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-section="process" data-widget="timeline">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Setup in four steps</span>
+      <h2>How to connect the plugin</h2>
+      <p>From download to live shipping rates, most stores are connected in well under fifteen minutes.</p>
+    </div>
+    <div class="timeline">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Install</h3>
+        <p>Upload the Thai Nexus plugin to your WordPress site and activate it from the plugins screen.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Connect</h3>
+        <p>Paste your Thai Nexus API key and choose your default hub: Hua Hin or Bangkok.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Configure</h3>
+        <p>Pick carriers, set packaging defaults, and enable live rates at WooCommerce checkout.</p>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <h3>Ship</h3>
+        <p>Print labels, push tracking to orders, and forward mail worldwide from your dashboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-section="stats" data-widget="stat-row">
+  <div class="container">
+    <div class="sec-head">
+      <h2 style="color:#fff">Logistics performance, in one plugin</h2>
+    </div>
+    <div class="stat-row">
+      <div class="stat"><div class="num">2</div><div class="lbl">Thai hubs - Hua Hin and Bangkok</div></div>
+      <div class="stat"><div class="num">5-8</div><div class="lbl">Days express air freight, many lanes</div></div>
+      <div class="stat"><div class="num">6+</div><div class="lbl">Carriers wired into checkout</div></div>
+      <div class="stat"><div class="num">15</div><div class="lbl">Minutes typical setup time</div></div>
+    </div>
+  </div>
+</section>
+
+<section data-section="pricing" id="install" data-widget="pricing">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">Plans</span>
+      <h2>Install free, scale as you grow</h2>
+      <p>The plugin is free. Choose the logistics plan that matches your shipping volume and mailbox needs.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <p style="color:var(--muted)">For occasional senders</p>
+        <div class="price">Free<span> plugin</span></div>
+        <ul>
+          <li>Live shipping rates</li>
+          <li>One mailing address</li>
+          <li>Tracked couriers</li>
+          <li>Email support</li>
+        </ul>
+        <a href="#" class="btn btn-secondary">Start free</a>
+      </div>
+      <div class="price-card popular">
+        <span class="tag">Most popular</span>
+        <h3>Business</h3>
+        <p style="color:var(--muted)">For active WooCommerce stores</p>
+        <div class="price">฿ Pay-as-you-go<span></span></div>
+        <ul>
+          <li>Everything in Starter</li>
+          <li>Parcel consolidation</li>
+          <li>Mail forwarding from dashboard</li>
+          <li>Hua Hin and Bangkok hubs</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="/en/international-shipping/" class="btn btn-accent">Get shipping rates</a>
+      </div>
+      <div class="price-card">
+        <h3>Fulfilment</h3>
+        <p style="color:var(--muted)">For high-volume sellers</p>
+        <div class="price">Custom<span></span></div>
+        <ul>
+          <li>Everything in Business</li>
+          <li>Dedicated warehousing</li>
+          <li>3PL fulfilment</li>
+          <li>Custom carrier rates</li>
+          <li>Account manager</li>
+        </ul>
+        <a href="/en/locations/" class="btn btn-secondary">Talk to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-widget="prose">
+  <div class="container prose">
+    <span class="eyebrow">The full picture</span>
+    <h2>A WordPress plugin built around real Thailand logistics</h2>
+    <p>Running an online store from Thailand should not mean juggling courier websites, spreadsheets, and a separate mailbox account. The Thai Nexus WordPress plugin solves that by connecting your WordPress or WooCommerce store directly to our logistics network. Mail and parcels are received at our Hua Hin flagship hub or our Bangkok hub, then forwarded worldwide with tracked couriers - all controlled from inside your WordPress dashboard.</p>
+    <p>At checkout, customers see accurate, real-time shipping rates pulled from carriers like DHL, FedEx, EMS, UPS, and Thailand Post. That transparency reduces abandoned carts and removes the guesswork of manual quotes. Once an order is placed, you print the carrier label and commercial invoice straight from the order screen, and the tracking number is pushed back to the order automatically so your customers can follow the parcel from Thailand to its destination.</p>
+    <h2>Mailbox and mail forwarding, connected</h2>
+    <p>The plugin also surfaces your Thai Nexus mailbox. Items received at your Hua Hin or Bangkok mailing address are scanned, and you can view them, request consolidation to combine multiple parcels into one shipment, and trigger mail forwarding worldwide without ever leaving WordPress. For sellers who buy from Thai suppliers, parcel consolidation in one of our two hubs can meaningfully reduce per-shipment freight costs. Express air freight departs from Bangkok and often reaches major destinations in roughly five to eight days, depending on the lane.</p>
+    <p>Explore the wider service set to plan your workflow: read about our <a href="/en/international-shipping/">international shipping from Thailand</a>, learn how <a href="/en/mail-forwarding/">mail forwarding from Thailand</a> works for incoming letters and parcels, and check both branch addresses and hours on our <a href="/en/locations/">Hua Hin and Bangkok locations</a> page. Together with the plugin, these services give expats and international sellers a single, predictable logistics lane out of Thailand.</p>
+    <h2>Customs, transparency, and compliance</h2>
+    <p>Every international shipment carries customs documentation. The plugin builds declared values and customs hints into each export so paperwork is consistent and complete. For prohibited and restricted items, always check the latest rules from <a href="https://www.customs.go.th/" rel="noopener" target="_blank">Thai Customs</a> before shipping, since regulations change and some goods cannot leave the country. Clear documentation up front means fewer holds, fewer delays, and a smoother delivery experience for your customers.</p>
+  </div>
+</section>
+
+<section data-section="faq" data-widget="faq-accordion">
+  <div class="container">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Plugin questions, answered</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item">
+        <div class="faq-q">Is the Thai Nexus WordPress plugin free to install?</div>
+        <div class="faq-a"><p>Yes. The Thai Nexus WordPress plugin is free to install and connect. You only pay for the logistics services you use, such as international shipping, mailbox rental, and mail forwarding from Hua Hin or Bangkok.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Does the plugin work with WooCommerce?</div>
+        <div class="faq-a"><p>The plugin integrates directly with WooCommerce checkout to display live shipping rates from Thailand, print labels, and push tracking numbers back to your orders automatically.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Which Thai Nexus locations handle my parcels?</div>
+        <div class="faq-a"><p>Parcels and mail are received at our Hua Hin flagship hub or our Bangkok hub. Express international freight departs from Bangkok for faster transit on many lanes.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I forward incoming mail through the plugin?</div>
+        <div class="faq-a"><p>Yes. The plugin links to your Thai Nexus mailbox so you can view scanned items, request consolidation, and trigger mail forwarding worldwide from the WordPress dashboard.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do I need coding skills to use it?</div>
+        <div class="faq-a"><p>No coding is required. Install the plugin, paste your Thai Nexus API key, choose your default hub, and the connection is live in minutes.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-section="cta" data-widget="cta-band">
+  <div class="container cta-band">
+    <h2>Connect your store to Thailand logistics today</h2>
+    <p>Install the free Thai Nexus WordPress plugin and ship from Hua Hin or Bangkok with live rates, tracked couriers, and connected mail forwarding.</p>
+    <a href="#install" class="btn btn-light">Install the plugin</a>
+  </div>
+</section>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    q.parentElement.classList.toggle('open');
+  });
+});
+</script>
+</body>
+</html>

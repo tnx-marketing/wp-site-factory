@@ -1,0 +1,219 @@
+{
+  "site": {
+    "id": "bootycenter",
+    "name": "Booty Center",
+    "url": "https://bootycenter.com",
+    "canonical_home": "https://bootycenter.com/",
+    "slogan": "Guaranteed Booty & Body Transformation",
+    "founding_date": "2009",
+    "area_served": "Worldwide",
+    "description": "Booty Center offers guaranteed, personalized glute and body transformation coaching programs trusted by 3,200+ women worldwide, with 15+ years of expert coaching experience.",
+    "logo": "https://media.bootycenter.com/wp-content/uploads/2025/12/Booty-Center-Favicon-300x300.png",
+    "gtm_container": "GTM-K2LS2BTR",
+    "whatsapp": "https://wa.me/573027091986",
+    "languages": ["English", "Spanish"],
+    "social": [
+      "https://www.instagram.com/bootycentre.official/",
+      "https://www.tiktok.com/@booty.centre"
+    ]
+  },
+  "brand_tokens": {
+    "brand_pink": "#FF0080",
+    "ink": "#111827",
+    "mint": "#F5FDEF",
+    "muted_text": "#4B5563",
+    "card_border": "#E5E7EB",
+    "light_border": "#E5E5E5",
+    "white": "#FFFFFF"
+  },
+  "h1": "Personalized Glute Training Programs: Real Coaches, Guaranteed Results",
+  "pricing": {
+    "currency_options": ["USD", "EUR"],
+    "kickstarter": {
+      "name": "The Kickstarter",
+      "subtitle": "6-Week Transformation",
+      "usd": { "total": 295, "per_week": 50, "per_day_line": "as low as $7 per day" },
+      "eur": { "total": 255, "per_week": 45, "per_day_line": "less than EUR 6 per day" },
+      "duration_weeks": 6,
+      "url": "/product/glutes-boost-starter/",
+      "absolute_url": "https://bootycenter.com/product/glutes-boost-starter/",
+      "positioning": "Perfect for those who want to jumpstart their journey and learn the basics.",
+      "features": [
+        "Initial Assessment: We talk about your goals and any worries you have right from the start.",
+        "6-Week Training Plan: Full-body exercises, glutes focus, and cardio.",
+        "Habit Coaching: Learn the basics of how to eat so you don't have to follow boring diets.",
+        "Check-ins: One-on-one updates at the end of Week 1 and Week 6.",
+        "Expert Help: Have a question? Get answers within 1-3 days through WhatsApp."
+      ],
+      "image": "https://bootycenter.com/wp-content/uploads/2026/03/Weeks-6-4.png"
+    },
+    "success_path": {
+      "name": "The Success Path",
+      "subtitle": "12-Week Full Rebuild",
+      "usd": { "total": 545, "per_week": 45, "per_day_line": "as low as $6.50 per day", "savings_line": "Save $45 compared to buying two 6-week blocks!" },
+      "eur": { "total": 475, "per_week": 40, "per_day_line": "less than EUR 5.65 per day", "savings_line": "Save EUR 40 compared to buying two 6-week blocks!" },
+      "duration_weeks": 12,
+      "url": "/product/ultimate-glutes-pro-12/",
+      "absolute_url": "https://bootycenter.com/product/ultimate-glutes-pro-12/",
+      "scarcity_line_template": "Only 12 spots left for {MONTH} intake.",
+      "badge": "Expert Choice",
+      "features": [
+        "Consultation & Assessment: A deep dive live chat with our expert to build your perfect roadmap.",
+        "12-Week Training Plan: Advanced full-body and glute programming designed for long-term growth.",
+        "The Anti-Diet Coaching: Specialized long-term habit coaching so you never have to diet again.",
+        "Posture Check: We use special technology to ensure a healthy back and a confident body shape.",
+        "Priority Support: Expert WhatsApp responses within 1-3 days.",
+        "Monthly Coaching Call: One 15-minute Zoom call every month to keep you motivated (Exclusive to this plan).",
+        "The Exit Strategy: Receive a Maintenance Guide at the end so you know exactly how to keep your results forever."
+      ],
+      "bonuses": [
+        "SAVE $45 (It is much cheaper than buying two 6-week blocks!)",
+        "15% Renewal Discount if you decide to continue after 12 weeks.",
+        "Special Access: Get 10% off all Booty Center workshops, certifications, and short courses."
+      ],
+      "image": "https://bootycenter.com/wp-content/uploads/2026/03/Weeks-12-9.png"
+    },
+    "gym_comparison": "6-12 weeks of personal training = $800-2000+. And they don't give you posture analysis, personalized nutrition, or WhatsApp support.",
+    "comparison_table_image": "https://bootycenter.com/wp-content/uploads/2026/03/6-Week-vs-12-Week-Fitness-Program-Comparison-Total-Body-Rebuild-Premium-Plan.jpeg"
+  },
+  "transformation_images": [
+    { "url": "https://media.base44.com/images/public/user_68f7b3527ddb18925700504b/fdde9d611_transform-1.png", "alt": "Before and after glute transformation comparison, client result 1" },
+    { "url": "https://media.bootycenter.com/wp-content/uploads/2026/03/Side-View-Body-Transformation-Comparison-new.webp", "alt": "Side-by-side side-view photos of a woman wearing a burgundy bikini at the beach and later indoors with a red top, highlighting changes in body contour and muscle tone." },
+    { "url": "https://media.base44.com/images/public/user_68f7b3527ddb18925700504b/98dbd6d09_transform-3.png", "alt": "Before and after glute transformation comparison, client result 3" },
+    { "url": "https://media.bootycenter.com/wp-content/uploads/2026/03/Side-View-Body-Transformation-Comparison-in-Bikini.webp", "alt": "Side-by-side side-view images of a woman wearing different bikinis, comparing earlier and later photos with visible changes in body contour and muscle tone." },
+    { "url": "https://media.base44.com/images/public/user_68f7b3527ddb18925700504b/7c1bde9ac_transform-5.png", "alt": "Before and after glute transformation comparison, client result 5" },
+    { "url": "https://media.bootycenter.com/wp-content/uploads/2026/03/Front-View-Bikini-Transformation-Comparison.webp", "alt": "Side-by-side front-facing photos of a woman wearing a black bikini, comparing earlier and later images with visible differences in waist definition and overall body contour." },
+    { "url": "https://media.base44.com/images/public/user_68f7b3527ddb18925700504b/289ef18f0_transform-7.png", "alt": "Before and after glute transformation comparison, client result 7" },
+    { "url": "https://media.bootycenter.com/wp-content/uploads/2026/03/Back-View-Lower-Body-Transformation-Comparison-booty.webp", "alt": "Side-by-side back-facing photos of a woman wearing a dark bikini, comparing earlier and later images with visible differences in waist contour and muscle tone." }
+  ],
+  "testimonials": [
+    { "quote": "Built 3 inches on my glutes in 12 weeks", "name": "Manuela C.", "image": "https://bootycenter.com/wp-content/uploads/2026/01/af4a8db4b_IMG_8434.png" },
+    { "quote": "Lost 22 pounds and feeling great", "name": "Dzhana S.", "image": "https://bootycenter.com/wp-content/uploads/2026/01/28733328b_IMG_5129.png" },
+    { "quote": "Reduced cellulite and gained confidence", "name": "Sara J.", "image": "https://bootycenter.com/wp-content/uploads/2026/01/e613499f5_IMG_7088.png" }
+  ],
+  "student_video_moments": [
+    { "image": "https://media.bootycenter.com/wp-content/uploads/2026/04/Navid-and-this-Glutes-Student-scaled.jpg", "video": "https://www.youtube.com/shorts/wEqLwHGUdDU" },
+    { "image": "https://media.bootycenter.com/wp-content/uploads/2026/04/Reviewer-and-Navid-Moravej.jpg", "video": "https://www.youtube.com/shorts/TaIgJdzH_NM" },
+    { "image": "https://media.bootycenter.com/wp-content/uploads/2026/04/Navid-Glute-Student-1-scaled.jpg", "video": "https://www.youtube.com/shorts/5TccG79ANt0" },
+    { "image": "https://media.bootycenter.com/wp-content/uploads/2026/03/unnamed-42.jpg", "video": "https://youtube.com/shorts/R3NOZkjYdlo?si=ySatNqX74IvHF6GY" },
+    { "image": "https://media.bootycenter.com/wp-content/uploads/2026/03/Student-with-Navid.jpg", "video": "https://youtube.com/shorts/4BkBk6b73ak?si=xsHXK6PIZVpt4094" },
+    { "image": "https://media.bootycenter.com/wp-content/uploads/2026/03/Student-and-Navid-2.jpg", "video": "https://youtube.com/watch?v=9cM8qeVYnuQ" },
+    { "image": "https://media.bootycenter.com/wp-content/uploads/2026/03/Isabella-and-Navid.jpg", "video": "https://youtube.com/shorts/0Ouns8Got1A?si=inelKXZfbrJyBfT-" }
+  ],
+  "blueprint": {
+    "name": "28-Day Booty Blueprint",
+    "cover_image": "https://media.bootycenter.com/wp-content/uploads/2026/06/Booty-Blueprint-pdf.png",
+    "spread_image": "https://media.bootycenter.com/wp-content/uploads/2026/06/Booty_Blueprint-Final-Version-9-scaled.png",
+    "whats_inside_image": "https://media.bootycenter.com/wp-content/uploads/2026/06/Whats-inside-in-pdf.png",
+    "pdf_url": "https://media.bootycenter.com/wp-content/uploads/2026/05/Booty-Blueprint-Final-Version.pdf",
+    "pillars": [
+      "Strength: Hip thrust at 1.5x bodyweight safely.",
+      "Shape: Build visible upper-glute fullness.",
+      "Skill: Develop real mind-muscle connection."
+    ],
+    "reassurance": "No credit card - instant download"
+  },
+  "app_tools": {
+    "body_scanner": {
+      "url": "https://app.bootycenter.com/scanner",
+      "description": "Take a quick photo. Our AI analyzes your body type, estimates body fat percentage, identifies posture issues, and spots muscle imbalances.",
+      "bullets": ["Privacy-first - photos deleted immediately", "Instant analysis - results in 30 seconds", "Track progress - see changes over time"],
+      "screenshot": "https://bootycenter.com/wp-content/uploads/2026/02/screenshot-app-bootycenter-com-2026-02-19-22-39-24.png"
+    },
+    "meal_tracker": {
+      "url": "https://app.bootycenter.com/meals",
+      "description": "Snap a photo of your food. AI calculates calories, protein, carbs, and fats automatically. No manual entry required.",
+      "bullets": ["Instant tracking - photo = logged meal", "Health scores - meals rated for muscle growth", "Calendar view - track nutrition over time"],
+      "screenshot": "https://bootycenter.com/wp-content/uploads/2026/02/screenshot-app-bootycenter-com-2026-02-19-22-41-45.png"
+    },
+    "lab_results": {
+      "url": "https://app.bootycenter.com/lab-results",
+      "description": "Upload your blood work. AI reads every biomarker, flags issues, and gives you personalized recommendations for muscle growth optimization.",
+      "bullets": ["Instant parsing - upload PDF or photo", "AI insights - diet, supplements, lifestyle", "Trend tracking - monitor changes over time"],
+      "screenshot": "https://bootycenter.com/wp-content/uploads/2026/02/screenshot-app-bootycenter-com-2026-02-19-22-40-53.png"
+    },
+    "value_line": "Body scanner, meal tracker, lab analyzer - worth $97/month alone.",
+    "access_line": "No credit card required - instant access - try all features"
+  },
+  "coaches": {
+    "navid": {
+      "name": "Navid",
+      "role": "CEO, Founder & Certified Glute Specialist",
+      "bio": "20+ years of expertise in fitness, wellness and sports science. Advanced studies at Stanford Medical School in Exercise Physiology and Harvard Medical School in Human Physiology. PhD-level research in Sports Science. Worked with Mr. & Ms. Olympia competitors and UFC fighters. Spartan Race World Qualifier.",
+      "photo": "https://bootycenter.com/wp-content/uploads/2025/12/Navid-Image.jpg",
+      "url": "/coach-panel/"
+    },
+    "alireza": {
+      "name": "Alireza",
+      "role": "Co-Founder & Managing Director",
+      "bio": "IFBB Pro with 17+ years in bodybuilding and sports science. Three-time overall NPC Colorado Champion, four-time North America runner-up, first-place Natural Worldwide Ben Weider Championship 2023.",
+      "photo": "https://bootycenter.com/wp-content/uploads/2025/12/Alireza-Image.jpg",
+      "url": "/coach-panel/"
+    },
+    "maryam": {
+      "name": "Maryam Bamdad",
+      "role": "IFBB Pro Coach",
+      "bio": "IFBB Pro, multiple Canadian National Championship titles, Arnold Classic and Olympia qualifier 2020.",
+      "photo": "https://bootycenter.com/wp-content/uploads/2025/12/Maryam-Bamdad-Image.jpg",
+      "url": "/coach-panel/"
+    },
+    "lida": {
+      "name": "Lida",
+      "role": "Medical & Sports Nutritionist",
+      "bio": "22+ years in bodybuilding. IFBB Pro League Australia competitor 2022. Certified medical and sports nutritionist.",
+      "photo": "https://bootycenter.com/wp-content/uploads/2025/12/Lida-Image.jpg",
+      "url": "/coach-panel/"
+    },
+    "ali": {
+      "name": "Ali",
+      "role": "Elite Program Design Coach & Hypertrophy Expert",
+      "bio": "ISSA certified PT and CSCS. 10+ years coaching 500+ athletes.",
+      "url": "/coach-panel/"
+    },
+    "credential_logos": ["Harvard Medical School (HMX)", "Stanford Center for Health Education"],
+    "external_links": {
+      "harvard_hmx": "https://onlinelearning.hms.harvard.edu/hmx/",
+      "stanford_health_education": "https://healtheducation.stanford.edu/"
+    }
+  },
+  "pain_points": [
+    { "title": "Why doesn't anything work for me?", "body": "You follow programs from Instagram influencers, but see zero results. You feel like your body is broken. Truth is, generic programs can't work - because YOUR body, YOUR metabolism, YOUR life is unique. You need a plan built for YOU." },
+    { "title": "I work so hard for nothing", "body": "You're grinding in the gym 5 days a week. You're sore, tired, and sacrificing time with family. But your glutes still look the same. You're frustrated, demotivated, and ready to give up. You deserve better than wasted effort." },
+    { "title": "I hate how I look in pictures", "body": "You avoid photos. You delete selfies. You wear oversized clothes to hide your body. The cellulite, the flatness - it kills your confidence. You dream of feeling sexy and proud of your body again." },
+    { "title": "I don't know what to eat", "body": "You're terrified of gaining fat. Or you're not eating enough to build muscle. Every meal is stressful. You need someone to just TELL you what to eat - someone who knows your body and your goals." }
+  ],
+  "whats_included": [
+    { "title": "Custom Workout Plans", "body": "Your training program is built specifically for you based on your body type, fitness level, available equipment, injuries, and schedule. Not a generic template - a plan designed to maximize YOUR glute growth.", "bullets": ["Progressive overload programming", "Exercise video demonstrations", "Weekly program adjustments"] },
+    { "title": "Personalized Nutrition", "body": "Get exact macros, meal timing strategies, and food choices tailored to your metabolism, activity level, and goals. Learn how to fuel muscle growth without gaining unwanted fat.", "bullets": ["Custom macro calculations", "Meal examples and templates", "Flexible diet approach (no restriction)"] },
+    { "title": "Form Check Videos", "body": "Send us your workout videos and get detailed feedback on your form. We'll help you activate the right muscles, prevent injuries, and maximize glute engagement on every exercise.", "bullets": ["Video analysis by experts", "Detailed correction cues", "Weekly or bi-weekly reviews"] },
+    { "title": "Ongoing Support", "body": "Get continuous support from your coach via email, chat, or calls (depending on your program). Ask questions, get motivation, and stay accountable throughout your journey.", "bullets": ["Direct access to your coach", "Regular progress check-ins", "Program adjustments as needed"] }
+  ],
+  "approach_steps": [
+    { "step": 1, "title": "Understand Your Body", "body": "We start by learning everything about you - your body type, metabolism, fitness history, injuries, lifestyle, and goals. This helps us create a plan that actually works for YOUR unique situation." },
+    { "step": 2, "title": "Coach Integration", "body": "Your coach uses your body scan to set starting loads and posture cues." },
+    { "step": 3, "title": "Build Your Custom Plan", "body": "Your coach designs a personalized training and nutrition program based on science and 15+ years of experience. Every exercise, set, rep, and macro is chosen specifically for you." },
+    { "step": 4, "title": "Execute with Support", "body": "Follow your program with continuous guidance from your coach. Get form checks, answer questions, adjust as needed, and stay motivated throughout your transformation." },
+    { "step": 5, "title": "See Real Results", "body": "Watch your glutes grow, cellulite reduce, and confidence soar. We track your progress and make adjustments to ensure you're always moving toward your goals." }
+  ],
+  "trust_pillars": [
+    { "title": "100% Personalized to YOU", "body": "No templates. Your body, your goals, your life - we build everything around YOU." },
+    { "title": "15+ Years Proven Success", "body": "We've transformed thousands of women. You're in expert hands." },
+    { "title": "AI Tools Included FREE", "body": "Body scanner, meal tracker, lab analyzer - worth $97/month alone." },
+    { "title": "Support When You Need It", "body": "Real coaches, real responses, real care. Never feel alone in this journey." }
+  ],
+  "internal_links": [
+    "/glute-training-for-women-over-40/",
+    "/6-week-booty-transformation-results-what-to-actually-expect/",
+    "/12-week-booty-transformation-results/",
+    "/product/glutes-boost-starter/",
+    "/product/ultimate-glutes-pro-12/",
+    "/coach-panel/",
+    "/how-to-use-bulgarian-split-squats-to-actually-build-your-glutes/"
+  ],
+  "misc_images": {
+    "founder_selfie": "https://media.bootycenter.com/wp-content/uploads/2026/04/Navid-and-this-Glutes-Student-scaled.jpg",
+    "welcome_banner": "https://media.bootycenter.com/wp-content/uploads/2026/06/welcome-to-the-booty-center.png",
+    "progress_report": "https://media.bootycenter.com/wp-content/uploads/2026/05/Fitness-progress-report-with-app-interface-and-meal-plan-visuals.png",
+    "coach_panel_hero": "https://bootycenter.com/wp-content/uploads/2025/12/BC-Coach-Panel-Hero-Image.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Thai Nexus WordPress Plugin for Thailand Logistics",
+  "site_id": "thainexus",
+  "status": "draft",
+  "created_at": "2026-06-29T18:31:20+00:00",
+  "updated_at": "2026-06-29T18:55:00+00:00",
+  "sections": [
+    "hero",
+    "trust",
+    "offerings",
+    "stats",
+    "pricing",
+    "cta",
+    "features",
+    "process",
+    "faq"
+  ],
+  "notes": "Created by studio agent (compose). Style: thainexus-logistics-pro. Prompt: create a page about  wordpress plugin for thai nexus logistics from thailand\nThis new page introduces the Thai Nexus WordPress plugin that lets WooCommerce and WordPress store owners connect directly to our Hua Hin and Bangkok logistics network. It walks visitors through what the plugin does, how to set it up, and why it speeds up forwarding and shipping from Thailand.\nRedesign: redesign to make it professional design and ensure 100/100 seo score\nRedesign: redesign to make it professional design and ensure 100/100 seo score\nOpus redesign: Redesign to make it professional design and ensure 100/100 seo score",
+  "palette": {
+    "brand": "#272262",
+    "accent": "#BF1E2E",
+    "ink": "#272262",
+    "body": "#454545",
+    "muted": "#6B7280",
+    "bg": "#FFFFFF",
+    "surface": "#F1F4F8",
+    "surface_alt": "#F9F9F9",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "thainexus-thai-nexus-wordpress-plugin-for-thailand-logistics",
+  "style_id": "thainexus-logistics-pro",
+  "agent_engine": "opus",
+  "deploy": {
+    "page_mode": "existing",
+    "page_type": "service",
+    "preview_mode": "studio",
+    "preview_dirty": true,
+    "redesigned_from_elementor": false,
+    "seo": {
+      "title": "Thai Nexus WordPress Plugin for Thailand Logistics",
+      "focus_keyword": "Thai Nexus WordPress Plugin for Thailand Logistics",
+      "description": "The Thai Nexus WordPress plugin connects your store to Thailand logistics: live shipping rates, mailbox addresses, mail forwarding, and tracked parcels."
+    },
+    "slug": "thai-nexus-wordpress-plugin-for-thailand-logistics",
+    "canonical_path": "/en/thai-nexus-wordpress-plugin-for-thailand-logistics/"
+  }
+}

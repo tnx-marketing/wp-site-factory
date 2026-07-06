@@ -1,0 +1,54 @@
+[
+  {
+    "id": "a64928637fd6",
+    "action": "save_deploy",
+    "actor": "Staff",
+    "detail": "Deploy workflow saved",
+    "at": "2026-07-03T02:20:28+00:00",
+    "meta": {}
+  },
+  {
+    "id": "bdfb53be4541",
+    "action": "save_deploy",
+    "actor": "Staff",
+    "detail": "Deploy workflow saved",
+    "at": "2026-07-03T02:20:58+00:00",
+    "meta": {}
+  },
+  {
+    "id": "1ea80e90f523",
+    "action": "save_deploy",
+    "actor": "Staff",
+    "detail": "Deploy workflow saved",
+    "at": "2026-07-03T03:15:03+00:00",
+    "meta": {}
+  },
+  {
+    "id": "5775fceaaa1e",
+    "action": "save_deploy",
+    "actor": "Staff",
+    "detail": "Deploy workflow saved",
+    "at": "2026-07-03T03:15:17+00:00",
+    "meta": {}
+  },
+  {
+    "id": "5b7f6f6ab51a",
+    "action": "save_deploy",
+    "actor": "Staff",
+    "detail": "Deploy workflow saved",
+    "at": "2026-07-03T03:15:26+00:00",
+    "meta": {}
+  },
+  {
+    "id": "95da7dc0c22b",
+    "action": "publish",
+    "actor": "Cursor Agent",
+    "detail": "post_id=5095 status=publish",
+    "at": "2026-07-03T03:20:02+00:00",
+    "meta": {
+      "draft_url": "https://bootycenter.com/contact-us/",
+      "wp_status": "publish",
+      "seo_score": 92
+    }
+  }
+]

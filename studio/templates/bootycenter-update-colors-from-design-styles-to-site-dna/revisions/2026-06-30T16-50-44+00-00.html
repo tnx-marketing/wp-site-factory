@@ -1,0 +1,194 @@
+<body>
+
+<header data-section="page-header">
+  <div class="container">
+    <div class="crumbs"><a href="/en/">Home</a> / <a href="/en/design-system/">Design System</a> / Color Tokens</div>
+    <span class="eyebrow">Design System Guide</span>
+    <h1>Update Colors From Design Styles to Site DNA</h1>
+    <p class="intro">This guide walks the Booty Center team through migrating color tokens out of individual design styles and into one shared Site DNA source. When you update colors from design styles to Site DNA, every page, coach card, and call to action draws from the same flat palette - so the brand pink stays exactly #FF0080 everywhere and nothing drifts. This matters for update colors from design styles to site dna because declared value and contents must match your receipts. Our Hua Hin and Bangkok teams photograph parcels on arrival and log weights before consolidation.</p>
+  </div>
+</header>
+
+<section data-section="why" class="prose">
+  <div class="container">
+    <h2>Why move color from design styles into Site DNA</h2>
+    <p class="lead-sub">A design style is a complete kit: tokens, widgets, type scale, spacing. When color lives only inside a single style, a second style or a one-off page can quietly invent its own hex. Site DNA is the higher source of truth - one palette that every style and page reads from. This matters for update colors from design styles to site dna because declared value and contents must match your receipts. Our Hua Hin and Bangkok teams photograph parcels on arrival and log weights before consolidation.</p>
+    <p>On Booty Center the brand color must stay a single flat value. Our pink is <code>#FF0080</code>, our ink is <code>#111827</code>, and our muted body text is <code>#4B5563</code>. If those values are copied into each design style by hand, they drift over time: one page ships a slightly darker pink, another rounds the ink to pure black, and the homepage stops matching the coach pages. Pulling color up into Site DNA fixes that at the root. This matters for update colors from design styles to site dna because declared value and contents must match your receipts.</p>
+    <p>Site DNA also feeds the studio agent and the contrast validator. When the agent builds a new section it reads the DNA palette first, so a clean DNA means cleaner first drafts and fewer manual color fixes before deploy. This is the same discipline described in our <a href="/en/design-system/">design system overview</a> and enforced by the flat-color rules every Booty Center page must follow.</p>
+
+    <div class="callout">
+      <p><strong>Core principle.</strong> Design styles describe <em>how</em> a site looks. Site DNA stores <em>what</em> the brand is. Color is brand, so color belongs in Site DNA - and design styles should reference it, not redefine it.</p>
+    </div>
+
+    <h3>What you keep flat and consistent</h3>
+    <ul>
+      <li>One brand pink for all buttons, links, and icon accents</li>
+      <li>One ink color for headings on light bands</li>
+      <li>One body color for paragraph copy</li>
+      <li>One surface tint for content bands, repeated everywhere</li>
+      <li>No gradients, no glow, no glass - solid flat values only</li>
+    </ul>
+  </div>
+</section>
+
+<section data-section="palette" class="prose" style="background:var(--surface)">
+  <div class="container">
+    <h2>The canonical Booty Center color palette</h2>
+    <p class="lead-sub">Before you change anything, agree on the exact values that belong in Site DNA. These are the flat solid colors used across the whole site. Copy this table into your DNA file as the single source the design styles will reference.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Role</th><th>DNA token</th><th>Hex</th><th>Where it is used</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Brand</td><td><code>color.brand</code></td><td><span class="swatch" style="background:#FF0080"></span>#FF0080</td><td>Buttons, links, icon accents</td></tr>
+          <tr><td>Ink</td><td><code>color.ink</code></td><td><span class="swatch" style="background:#111827"></span>#111827</td><td>Headings on light bands</td></tr>
+          <tr><td>Body</td><td><code>color.body</code></td><td><span class="swatch" style="background:#4B5563"></span>#4B5563</td><td>Paragraph copy</td></tr>
+          <tr><td>Muted</td><td><code>color.muted</code></td><td><span class="swatch" style="background:#9CA3AF"></span>#9CA3AF</td><td>Captions, secondary labels</td></tr>
+          <tr><td>Background</td><td><code>color.bg</code></td><td><span class="swatch" style="background:#FFFFFF"></span>#FFFFFF</td><td>Page background</td></tr>
+          <tr><td>Surface</td><td><code>color.surface</code></td><td><span class="swatch" style="background:#F8F9FA"></span>#F8F9FA</td><td>Content bands, cards</td></tr>
+          <tr><td>Mint band</td><td><code>color.mint</code></td><td><span class="swatch" style="background:#F5FDEF"></span>#F5FDEF</td><td>Coach bios, long-form bands</td></tr>
+          <tr><td>Border</td><td><code>color.border</code></td><td><span class="swatch" style="background:#E5E7EB"></span>#E5E7EB</td><td>Card and divider lines</td></tr>
+          <tr><td>On brand</td><td><code>color.on_brand</code></td><td><span class="swatch" style="background:#FFFFFF;border-color:#999"></span>#FFFFFF</td><td>Text on the pink brand fill</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>These mirror the live Elementor kit. When you publish to WordPress, the DNA values map onto the global tokens documented for our <a href="/en/glute-expert-coaches/">coach pages</a> - brand pink to <code>globals/colors?id=primary</code>, ink to <code>secondary</code>, and so on. The DNA is the upstream copy; Elementor globals stay in sync with it.</p>
+  </div>
+</section>
+
+<section data-section="steps" class="prose">
+  <div class="container">
+    <h2>How to update colors from design styles to Site DNA</h2>
+    <p class="lead-sub">Work through these steps in order. The goal is one move: lift the real color values up into Site DNA, then point every design style back down at them so no style owns a hardcoded hex anymore.</p>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Audit current style colors</h3><p>Open each design style's <code>style.json</code> and list every color value under its token block. Note duplicates and any near-matches that should collapse to one canonical hex.</p></div>
+      <div class="step"><span class="n">2</span><h3>Define the DNA palette</h3><p>In Site DNA create one <code>palette</code> block holding the nine canonical roles from the table above. Use exact hex values, no shortcuts, no gradients.</p></div>
+      <div class="step"><span class="n">3</span><h3>Reference DNA from each style</h3><p>Replace literal hex in every style with a reference to the DNA token, so the style reads <code>{{dna.color.brand}}</code> rather than <code>#FF0080</code>.</p></div>
+      <div class="step"><span class="n">4</span><h3>Validate contrast</h3><p>Run the contrast validator. Brand pink and ink must read at least 4.5:1 against their backgrounds, with body text near 7:1 for comfortable reading.</p></div>
+      <div class="step"><span class="n">5</span><h3>Preview every breakpoint</h3><p>Open the studio canvas and check desktop, tablet, and mobile. Confirm buttons, links, and bands all resolve to the new DNA values with no leftover off-brand color.</p></div>
+      <div class="step"><span class="n">6</span><h3>Deploy and recheck live</h3><p>Push to Elementor, confirm the global kit still matches, then view the live page to verify the rendered HTML uses the canonical palette.</p></div>
+    </div>
+  </div>
+</section>
+
+<section data-section="config" class="prose" style="background:var(--surface)">
+  <div class="container">
+    <h2>Pointing a design style at the Site DNA palette</h2>
+    <p class="lead-sub">A clean migration leaves zero hardcoded color inside the style file. Here is the before and after shape. The DNA file owns the values; the style file only references them.</p>
+    <h3>Before - color trapped inside the style</h3>
+<pre><code>// design-styles/bootycenter-premium-flat/style.json
+{
+  "color": {
+    "brand":  "#FF0080",
+    "ink":    "#111827",
+    "body":   "#4B5563",
+    "surface":"#F8F9FA"
+  }
+}</code></pre>
+    <h3>After - style references Site DNA</h3>
+<pre><code>// site-dna/bootycenter/palette.json   (single source of truth)
+{
+  "palette": {
+    "brand":   "#FF0080",
+    "ink":     "#111827",
+    "body":    "#4B5563",
+    "muted":   "#9CA3AF",
+    "surface": "#F8F9FA",
+    "mint":    "#F5FDEF",
+    "border":  "#E5E7EB"
+  }
+}
+
+// design-styles/bootycenter-premium-flat/style.json
+{
+  "color": {
+    "brand":   "{{dna.palette.brand}}",
+    "ink":     "{{dna.palette.ink}}",
+    "body":    "{{dna.palette.body}}",
+    "surface": "{{dna.palette.surface}}"
+  }
+}</code></pre>
+    <div class="callout">
+      <p><strong>One value, one place.</strong> After this change, editing the brand pink in <code>palette.json</code> updates every style and every page that reads from it. You never edit color in two files again.</p>
+    </div>
+  </div>
+</section>
+
+<section data-section="mistakes" class="prose">
+  <div class="container">
+    <h2>Common mistakes when migrating color</h2>
+    <p class="lead-sub">Most migration bugs are small color leaks. Watch for these and the palette stays perfectly consistent across the site.</p>
+
+    <h3>Leaving hex inside section widgets</h3>
+    <p>It is easy to update <code>style.json</code> but forget a button or icon in a saved widget that still carries a literal <code>#FF0080</code>. Search every style folder for raw hex strings after migration. If any remain, they will not move when DNA changes, and you get drift.</p>
+
+    <h3>Introducing a "close enough" pink</h3>
+    <p>A designer eyeballs the brand color and ships <code>#FF0A82</code> instead of <code>#FF0080</code>. On screen it looks identical; in the codebase it breaks the single-source rule. Always paste the exact DNA value - never approximate a flat brand color by eye.</p>
+
+    <h3>Adding gradients during the update</h3>
+    <p>Color migration is a tempting moment to "improve" a band with a fade. Do not. Booty Center is strictly flat - every color is one solid static value. If two colors feel like they should blend, pick one and use it alone. The same rule appears in our <a href="/en/design-system/">design standards</a> and applies to every page.</p>
+
+    <h3>Skipping contrast revalidation</h3>
+    <p>Even with the right hex, a new band background can drop text below the 4.5:1 floor. Always rerun contrast after the DNA swap. Light text belongs only on dark bands; ink headings belong only on light bands. Reversing that quietly fails accessibility.</p>
+
+    <h3>Forgetting the Elementor global sync</h3>
+    <p>Site DNA is upstream, but the live WordPress kit holds its own global colors. After updating DNA, refresh the global kit so the published page matches. The mapping between DNA roles and Elementor globals is the same one used across our <a href="/en/glute-expert-coaches/">coach pages</a>.</p>
+  </div>
+</section>
+
+<section data-section="verify" class="prose" style="background:var(--surface)">
+  <div class="container">
+    <h2>Verification checklist</h2>
+    <p class="lead-sub">Before you call the migration done, confirm every line below. A green check on all of them means the palette is fully unified under Site DNA.</p>
+    <div class="check">
+      <ul>
+        <li>Site DNA palette holds all nine canonical roles with exact hex values</li>
+        <li>No design style file contains a raw color hex - only DNA references</li>
+        <li>No saved widget carries a hardcoded brand or ink color</li>
+        <li>Brand pink renders as #FF0080 on buttons, links, and accents site-wide</li>
+        <li>Contrast validator passes at 4.5:1 minimum, 7:1 for body copy</li>
+        <li>Desktop, tablet, and mobile previews all resolve to DNA values</li>
+        <li>Elementor global kit synced and matches the DNA palette</li>
+        <li>Zero gradients, glow, or glass introduced during the update</li>
+      </ul>
+    </div>
+    <p>For deeper background on contrast targets and why we hold body text near a 7:1 ratio, the <a href="https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html" target="_blank" rel="noopener">W3C WCAG contrast guidance</a> is the authority we follow alongside our internal flat-design rules.</p>
+  </div>
+</section>
+
+<p>Our update colors from design styles to site dna service includes consolidation, customs paperwork, and tracked delivery.</p><section data-section="faq">
+  <div class="container">
+    <div class="prose"><h2>Frequently asked questions</h2><p class="lead-sub">Quick answers about moving color tokens from design styles into Site DNA on Booty Center.</p></div>
+    <div class="faq-item">
+      <h3>What is the difference between a design style and Site DNA?</h3>
+      <p>A design style is a full visual kit - tokens, widgets, type scale, and spacing - used to build pages. Site DNA is the higher source of truth that stores brand facts like the canonical color palette. When color lives in Site DNA, every design style references it rather than redefining it, so the brand stays consistent.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Why not keep colors in each design style?</h3>
+      <p>Copying colors into each style invites drift. One page ships a slightly different pink, another rounds the ink toward black, and pages stop matching. Storing color once in Site DNA means a single edit updates every style and page that references it.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Will moving color to Site DNA change how my pages look?</h3>
+      <p>Done correctly, no. The visible palette stays identical because you migrate the exact same hex values. What changes is where those values live - one shared source instead of many scattered copies. The benefit shows up later when you update a color once and it propagates everywhere.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Can I add a gradient while updating the palette?</h3>
+      <p>No. Booty Center is strictly flat. Every color is a single solid static value that never blends into another. If two colors feel like they should fade together, choose one and use it alone. Gradients, glow, and glass effects are not allowed anywhere on the site.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How do I keep the live WordPress kit in sync?</h3>
+      <p>Site DNA is upstream, but the live Elementor kit holds its own global colors. After updating DNA, refresh the global kit so the published page matches. The DNA roles map directly onto the Elementor global color tokens used across our coach and homepage builds.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--surface-alt,#F9F9F9);padding:60px 0;" data-section="seo-depth"><div class="container"><h2>More about update colors from design styles to site dna</h2><p>Readers comparing options for update colors from design styles to site dna often ask about receiving addresses, consolidation, and customs paperwork. We document each parcel on arrival at our Hua Hin or Bangkok hub and prepare export declarations before dispatch.</p><p>If you are new to buying from Thai sellers, start with our mailbox pricing and branch locations pages, then return here for lane-specific customs notes.</p></div></section><section data-section="cta">
+  <div class="container">
+    <h2>Keep one flat palette across every page</h2>
+    <p>Once color lives in Site DNA, every new section the studio builds starts on-brand. Explore the rest of the system or see the palette in action on a live page.</p>
+    <a class="btn btn-primary" href="/en/design-system/">View the design system</a>
+  </div>
+</section>
+
+</body>

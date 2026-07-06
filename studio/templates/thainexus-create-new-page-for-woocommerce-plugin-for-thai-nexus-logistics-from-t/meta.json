@@ -1,0 +1,39 @@
+{
+  "title": "create new page for woocommerce plugin for thai nexus logistics from thailand",
+  "site_id": "thainexus",
+  "status": "draft",
+  "created_at": "2026-06-29T18:43:50+00:00",
+  "updated_at": "2026-06-29T18:46:50+00:00",
+  "sections": [
+    "hero",
+    "trust",
+    "offerings",
+    "stats",
+    "pricing",
+    "cta",
+    "features",
+    "process",
+    "faq"
+  ],
+  "notes": "Created by studio agent (opus). Style: thainexus-logistics-pro. Prompt: create new page for woocommerce plugin for thai nexus logistics from thailand\nCreative page built with Claude Opus 4.8.",
+  "palette": {
+    "brand": "#272262",
+    "accent": "#BF1E2E",
+    "ink": "#272262",
+    "body": "#454545",
+    "muted": "#6B7280",
+    "bg": "#FFFFFF",
+    "surface": "#F1F4F8",
+    "surface_alt": "#F9F9F9",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "thainexus-create-new-page-for-woocommerce-plugin-for-thai-nexus-logistics-from-t",
+  "style_id": "thainexus-logistics-pro",
+  "agent_engine": "opus",
+  "deploy": {
+    "page_mode": "existing",
+    "page_type": "standard"
+  }
+}

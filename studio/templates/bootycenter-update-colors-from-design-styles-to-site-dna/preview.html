@@ -1,0 +1,277 @@
+<body>
+
+<header data-section="page-header">
+  <div class="wrap">
+    <span class="eyebrow">Design System Workflow</span>
+    <h1>Update Colors From Design Styles, Not Site DNA</h1>
+    <p class="lead">When you redesign a Booty Center page, pull every color from the assigned design style and its tokens only. Do not source palettes from Site DNA. This guide explains the difference, why it matters, and the exact steps to keep page colors consistent with the live design style. Redesign Not Use Site Dna, Only starts with a real Thai address in Hua Hin or Bangkok. This matters for redesign not use site dna, only because declared value and contents must match your receipts.</p>
+  </div>
+</header>
+
+<section data-section="intro">
+  <div class="wrap lead-block">
+    <h2>Why colors come from the design style, not Site DNA and Redesign Not Use Site Dna, Only</h2>
+    <p>A design style is the single source of truth for how a page looks. For Booty Center, the assigned style is <strong>Booty Center Premium Flat</strong>, and its <code>style.json</code> holds the only color values a build is allowed to use. Site DNA, by contrast, is a research artifact: it collects palettes, references, and inspiration scraped from saved sites. It is useful for early exploration, but it is not a token system and it is not bound to contrast rules or the Elementor kit.</p>
+    <p>The redesign request here is direct. Stop reading colors from Site DNA. Read them from the design style. Every band, button, heading, and border on the rebuilt page should map back to a token in the style, so the page stays flat, on-brand, and consistent with the rest of the site. If you ever feel tempted to grab a hex from a DNA palette because it "looks close", stop and use the matching style token instead. This matters for redesign not use site dna, only because declared value and contents must match your receipts.</p>
+    <div class="callout">
+      <strong>Rule of the redesign:</strong> The design style and its tokens define color. Site DNA defines nothing that ships. If a color is not in the style, it does not belong on the page.
+    </div>
+  </div>
+</section>
+
+<section data-section="difference" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Design style colors versus Site DNA colors</h2>
+      <p>Both contain colors, but only one is allowed to drive a production build.</p>
+    </div>
+    <div class="compare">
+      <div class="col bad">
+        <h3>Site DNA <span class="tag no">Do not ship</span></h3>
+        <ul>
+          <li>Collected palettes and references from saved sites</li>
+          <li>Inspiration for early exploration only</li>
+          <li>No token names, no semantic roles</li>
+          <li>Not validated for 7:1 contrast pairs</li>
+          <li>Not tied to the Elementor global kit</li>
+          <li>Changes freely as new references are added</li>
+        </ul>
+      </div>
+      <div class="col good">
+        <h3>Design Style <span class="tag yes">Use this</span></h3>
+        <ul>
+          <li>Single source of truth for the page look</li>
+          <li>Named tokens: brand, ink, body, surface, border</li>
+          <li>Each token has one fixed flat hex value</li>
+          <li>Contrast checked before any Elementor import</li>
+          <li>Maps cleanly to global kit colors</li>
+          <li>Stable, versioned, and assigned per site</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-section="tokens">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The design style color tokens to use</h2>
+      <p>These are the only colors the rebuilt page should apply. Every value below comes from the Booty Center Premium Flat style.</p>
+    </div>
+    <div class="swatches">
+      <div class="swatch">
+        <div class="chip" style="background:#FF0080"></div>
+        <div class="meta"><strong>brand</strong><code>#FF0080</code></div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#111827"></div>
+        <div class="meta"><strong>ink</strong><code>#111827</code></div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#4B5563"></div>
+        <div class="meta"><strong>body</strong><code>#4B5563</code></div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#9CA3AF"></div>
+        <div class="meta"><strong>muted</strong><code>#9CA3AF</code></div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#F8F9FA;border-bottom:1px solid var(--border)"></div>
+        <div class="meta"><strong>surface</strong><code>#F8F9FA</code></div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#FFFFFF;border-bottom:1px solid var(--border)"></div>
+        <div class="meta"><strong>bg</strong><code>#FFFFFF</code></div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#E5E7EB"></div>
+        <div class="meta"><strong>border</strong><code>#E5E7EB</code></div>
+      </div>
+      <div class="swatch">
+        <div class="chip" style="background:#FFFFFF;border-bottom:1px solid var(--border)"></div>
+        <div class="meta"><strong>on_brand</strong><code>#FFFFFF</code></div>
+      </div>
+    </div>
+    <div class="callout">
+      <strong>Flat only:</strong> Each token is one solid value. Never blend two tokens into a gradient, glow, or glass effect. Brand pink is for buttons and accents, ink is for headings on light bands, and white is reserved for text on dark bands only.
+    </div>
+  </div>
+</section>
+
+<section data-section="mapping" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How style tokens map onto a page</h2>
+      <p>Each token has a job. Use the role, not a raw hex you remembered.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Token</th><th>Value</th><th>Where it goes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>brand</code></td><td>#FF0080</td><td>Primary buttons, links, icon accents, active states</td></tr>
+          <tr><td><code>ink</code></td><td>#111827</td><td>Headings and titles on white or surface bands</td></tr>
+          <tr><td><code>body</code></td><td>#4B5563</td><td>Paragraph and list copy on light backgrounds</td></tr>
+          <tr><td><code>muted</code></td><td>#9CA3AF</td><td>Captions, helper text, secondary labels</td></tr>
+          <tr><td><code>surface</code></td><td>#F8F9FA</td><td>Alternating section bands and card fills</td></tr>
+          <tr><td><code>border</code></td><td>#E5E7EB</td><td>Card outlines, dividers, thin separators</td></tr>
+          <tr><td><code>on_brand</code></td><td>#FFFFFF</td><td>Text and icons sitting on brand pink or ink bands</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="subtle">When you build in Elementor, map these tokens to global kit colors through the <code>elementor_map</code> field so the page reuses the kit rather than hardcoding hex values.</p>
+  </div>
+</section>
+
+<section data-section="steps">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How to update colors from the design style</h2>
+      <p>Follow these steps to remove Site DNA colors and replace them with design style tokens.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Resolve the assigned design style</h3>
+          <p>Run <code>python3 scripts/resolve_site_style.py --site bootycenter --summary</code> or read <code>studio/registry.json</code> to confirm Booty Center is on <strong>bootycenter-premium-flat</strong>. Do not start coloring before this is confirmed.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Load the style tokens</h3>
+          <p>Open <code>studio/design-styles/bootycenter-premium-flat/style.json</code> and read the <code>color</code> block. These named tokens are the entire allowed palette. Ignore any DNA palette files for this build.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Replace DNA-sourced hex values</h3>
+          <p>Audit the current page for any color taken from Site DNA. Swap each one for the matching style token by role: brand for accents, ink for headings, body for copy, surface for bands.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Validate contrast</h3>
+          <p>Run <code>validate_contrast()</code> in <code>scripts/bootycenter_design_system.py</code> before any import. Light text belongs only on dark bands, ink only on light bands. Aim for 7:1 and never drop below 4.5:1.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num"></div>
+        <div>
+          <h3>Preview, then deploy</h3>
+          <p>Check the desktop, tablet, and mobile canvas in the studio. Once approved, deploy to Elementor using the <code>elementor_map</code> hints so colors resolve to the live global kit.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-section="reasons" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What can go wrong with Site DNA colors</h2>
+      <p>Sourcing color from DNA instead of the style breaks consistency in ways that are hard to undo later.</p>
+    </div>
+    <div class="lead-block">
+      <p><strong>Contrast failures.</strong> DNA palettes are scraped references with no contrast guarantee. Drop one onto a mint or surface band and body text can fall well under 4.5:1. The design style runs every pair through a contrast check first, which is exactly why it should drive color.</p>
+      <p><strong>Brand drift.</strong> A reference palette may carry a pink that is close to but not equal to <code>#FF0080</code>. Ship a few of those and the site slowly loses a single, recognizable brand color. Tokens keep one fixed value everywhere.</p>
+      <p><strong>Kit disconnection.</strong> Style tokens map to the Elementor global kit, so a kit-level color edit updates every page at once. DNA hex values are hardcoded and orphaned, so a brand refresh means hunting down stray colors page by page.</p>
+      <p><strong>Unstable references.</strong> Site DNA grows as new sites and inspiration are added. Building production color on a moving research target means the page can quietly disagree with the rest of the site whenever the DNA set changes. The assigned style is versioned and stable, so it stays the dependable source. You can review how the wider system fits together on the <a href="/en/design-system/">Booty Center design system overview</a>, and see the brand applied in practice on the <a href="/en/glute-expert-coaches/">glute expert coaches page</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section data-section="contrast">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Contrast pairings that pass</h2>
+      <p>Use these safe combinations. Each keeps text comfortably readable against its band.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Background</th><th>Text token</th><th>Use for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>White <code>#FFFFFF</code></td><td>ink / body</td><td>Default content sections</td></tr>
+          <tr><td>Surface <code>#F8F9FA</code></td><td>ink / body</td><td>Alternating bands and cards</td></tr>
+          <tr><td>Brand <code>#FF0080</code></td><td>on_brand white</td><td>Primary buttons and pink CTA bands</td></tr>
+          <tr><td>Ink <code>#111827</code></td><td>on_brand white</td><td>Dark CTA and footer-style bands</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <strong>Never do this:</strong> on_brand white on surface or white, muted gray as body copy on surface, or ink headings on a brand pink band. Each fails the contrast gate and will be rejected before import.
+    </div>
+  </div>
+</section>
+
+<section data-section="checklist" style="background:var(--surface)">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Color update checklist</h2>
+      <p>Run through this before you call a recolor done.</p>
+    </div>
+    <div class="checklist">
+      <ul>
+        <li>Confirmed the assigned design style for Booty Center</li>
+        <li>Loaded color tokens from <code>style.json</code></li>
+        <li>Removed every hex sourced from Site DNA</li>
+        <li>Mapped each remaining color to a named style token</li>
+        <li>Brand pink reserved for buttons, links, and accents</li>
+        <li>Ink used only for headings on light bands</li>
+        <li>White text only on brand or ink dark bands</li>
+        <li>Ran <code>validate_contrast()</code> and passed 7:1 where possible</li>
+        <li>No gradients, glows, or glass effects anywhere</li>
+        <li>Previewed desktop, tablet, and mobile before deploy</li>
+        <li>Mapped tokens to the Elementor global kit on import</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section data-section="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Frequently asked questions</h2>
+      <p>Common questions about updating colors from the design style.</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Why not use Site DNA colors at all?</summary>
+        <div class="answer">Site DNA is research, not a production palette. Its colors are scraped references with no token names, no contrast validation, and no link to the Elementor kit. The assigned design style provides fixed, contrast-checked tokens, so it is the only correct source for color on a live page.</div>
+      </details>
+      <details>
+        <summary>Where exactly do I find the design style colors?</summary>
+        <div class="answer">Open <code>studio/design-styles/bootycenter-premium-flat/style.json</code> and read the <code>color</code> block. It lists brand, ink, body, muted, surface, border, and on_brand. Resolve the assigned style first with <code>resolve_site_style.py</code> so you are reading the correct one.</div>
+      </details>
+      <details>
+        <summary>Can I add a new color if the style is missing one?</summary>
+        <div class="answer">No. If a color is not in the style, do not invent one or borrow from DNA. The flat palette is intentionally small. Reuse an existing token by role instead. If a genuine gap exists, update the design style itself and re-version it, then rebuild from the updated tokens.</div>
+      </details>
+      <details>
+        <summary>How do these tokens reach the live page in Elementor?</summary>
+        <div class="answer">Map each token to a global kit color through the <code>elementor_map</code> field when deploying. This way the page reuses kit colors instead of hardcoding hex, so a future brand edit at the kit level updates every page at once.</div>
+      </details>
+      <details>
+        <summary>What if a DNA color and a style token look almost identical?</summary>
+        <div class="answer">Always use the style token. A near match still introduces a second value that drifts from the brand and bypasses contrast checks. One fixed value per role keeps the whole site recognizable and consistent.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--surface-alt,#F9F9F9);padding:60px 0;" data-section="seo-depth"><div class="container"><h2>More about update colors from design styles to site dna</h2><p>Readers comparing options for redesign not use site dna, only often ask about receiving addresses, consolidation, and customs paperwork. We document each parcel on arrival at our Hua Hin or Bangkok hub and prepare export declarations before dispatch.</p><p>If you are new to buying from Thai sellers, start with our mailbox pricing and branch locations pages, then return here for lane-specific customs notes.</p></div></section><section data-section="cta">
+  <div class="container">
+    <h2>Keep every page on the same flat palette</h2>
+    <p>Source color from the design style, validate contrast, and ship pages that stay consistent with the rest of Booty Center. Start from the homepage to see the tokens applied across the site.</p>
+    <a class="btn btn-primary" href="/en/">Visit the Booty Center homepage</a>
+    <p class="subtle">More on flat design rules and contrast from the <a href="https://www.w3.org/WAI/WCAG21/quickref/#contrast-minimum" target="_blank" rel="noopener">W3C WCAG contrast guidelines</a>.</p>
+  </div>
+</section>
+
+</body>

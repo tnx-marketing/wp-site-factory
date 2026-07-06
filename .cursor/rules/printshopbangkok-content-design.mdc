@@ -1,0 +1,14 @@
+---
+description: Print Shop Bangkok content and design standards for Elementor pages
+globs: sites/printshopbangkok/**
+alwaysApply: false
+---
+
+# Print Shop Bangkok - Content and Design
+
+- Lead with the visitor problem, then how Print Shop Bangkok solves it.
+- One H1 per page; section titles H2; card titles H3.
+- Use brand colors and typography from Site DNA in Design Studio.
+- Minimum 3 internal links and 1 authority external link on long-form pages.
+- Run SEO gate before publish. Focus keyword in title, meta, and first paragraph.
+- Never use em dashes; use regular hyphens only.

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mail Forwarding from Thailand by Destination | Thai Nexus</title>
+<meta name="description" content="Mail forwarding from Thailand by destination. Thai Nexus receives post in Hua Hin and Bangkok and ships worldwide with country customs, duty, and delivery guides.">
+<link rel="canonical" href="/en/mail-forwarding-from-thailand/">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand:#272262;--accent:#BF1E2E;--ink:#272262;--body:#454545;--muted:#6B7280;
+  --bg:#FFFFFF;--surface:#F1F4F8;--surface-alt:#F9F9F9;--border:#E5E7EB;--on-brand:#FFFFFF;
+  --r-sm:4px;--r-md:8px;--r-lg:12px;--pill:999px;
+  --fh:"Roboto Condensed",system-ui,sans-serif;--fb:"Open Sans",system-ui,sans-serif;
+  --container:1400px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--body);background:var(--bg);font-size:16px;line-height:1.7}
+.wrap{max-width:var(--container);margin:0 auto;padding:0 40px}
+h1,h2,h3,h4{font-family:var(--fh);color:var(--ink);line-height:1.15;font-weight:700}
+h1{font-size:50px}h2{font-size:38px}h3{font-size:22px}
+a{color:var(--accent);text-decoration:none}
+p{margin-bottom:16px}
+section{padding:80px 0}
+.eyebrow{font-family:var(--fh);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:14px;color:var(--accent);margin-bottom:14px;display:block}
+.eyebrow.on-dark{color:#C9C5E8}
+.btn{display:inline-block;font-family:var(--fh);font-weight:600;font-size:16px;padding:15px 30px;border-radius:var(--r-md);text-align:center;cursor:pointer;border:2px solid transparent;transition:background .15s,color .15s}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#9a1825}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#19153f}
+.btn-ghost{background:transparent;color:#fff;border-color:#C9C5E8}
+.btn-ghost:hover{background:#fff;color:var(--brand)}
+.lead{font-size:19px;color:var(--body)}
+
+/* NAV */
+[data-section="nav"]{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--border)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{color:var(--body);font-family:var(--fh);font-weight:600;font-size:16px}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{display:flex;align-items:center;gap:16px}
+.menu-btn{display:none;background:none;border:none;font-size:26px;color:var(--brand)}
+
+/* HERO */
+[data-section="hero"]{background:var(--brand);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+[data-section="hero"] h1{color:#fff;margin-bottom:20px}
+[data-section="hero"] .lead{color:#D7D4EC;max-width:560px}
+.hero-cta{display:flex;gap:16px;margin-top:32px;flex-wrap:wrap}
+.hero-card{background:#fff;border-radius:var(--r-lg);padding:32px;color:var(--body)}
+.hero-card h3{margin-bottom:18px}
+.hero-card ul{list-style:none}
+.hero-card li{padding:12px 0;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;font-size:15px}
+.hero-card li:last-child{border-bottom:none}
+.hero-card li strong{font-family:var(--fh);color:var(--brand)}
+
+/* TRUST */
+[data-section="trust"]{background:var(--surface-alt);padding:46px 0}
+.trust-in{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap;text-align:center}
+.trust-item{font-family:var(--fh);font-weight:600;color:var(--brand);font-size:17px}
+.trust-item span{display:block;font-family:var(--fb);font-weight:400;color:var(--muted);font-size:14px}
+
+/* SECTION HEADER */
+.sec-head{max-width:760px;margin-bottom:50px}
+.sec-head.center{margin:0 auto 50px;text-align:center}
+.sec-head h2{margin-bottom:16px}
+
+/* OFFERINGS / BENTO destination grid */
+[data-section="offerings"]{background:var(--surface)}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.tile{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:28px;transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column}
+.tile:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(39,34,98,.1)}
+.tile .flag{font-family:var(--fh);font-weight:700;color:var(--accent);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.tile h3{margin-bottom:10px}
+.tile p{font-size:15px;color:var(--muted);margin-bottom:18px;flex-grow:1}
+.tile a.go{font-family:var(--fh);font-weight:600;color:var(--brand);font-size:15px}
+.tile a.go:hover{color:var(--accent)}
+.span-2{grid-column:span 2}
+.tile.feature{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tile.feature h3,.tile.feature .flag{color:#fff}
+.tile.feature .flag{color:#C9C5E8}
+.tile.feature p{color:#D7D4EC}
+.tile.feature a.go{color:#fff}
+
+/* FEATURES who is it for */
+[data-section="features"] .who-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.who-card{background:var(--surface-alt);border-left:4px solid var(--accent);border-radius:var(--r-md);padding:24px}
+.who-card h3{font-size:18px;margin-bottom:8px}
+.who-card p{font-size:15px;color:var(--muted);margin:0}
+
+/* PROCESS */
+[data-section="process"]{background:var(--surface)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.step{background:#fff;border-radius:var(--r-lg);padding:30px;border:1px solid var(--border)}
+.step .num{width:48px;height:48px;border-radius:var(--pill);background:var(--brand);color:#fff;font-family:var(--fh);font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.step h3{font-size:19px;margin-bottom:10px}
+.step p{font-size:15px;color:var(--muted);margin:0}
+.process-cta{text-align:center;margin-top:48px;background:var(--surface-alt);border:1px solid var(--border);border-radius:var(--r-lg);padding:40px}
+.process-cta h3{font-size:24px;margin-bottom:16px}
+
+/* PLAN checkpoints */
+.plan-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+.plan-card{background:#fff;border:1px solid var(--border);border-radius:var(--r-lg);padding:32px}
+.plan-card .ck{font-family:var(--fh);font-weight:700;color:var(--accent);font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.plan-card h3{margin-bottom:14px}
+.plan-card p{font-size:15px;color:var(--body)}
+.plan-note{margin-top:36px;background:var(--surface);border-radius:var(--r-lg);padding:28px 32px;text-align:center}
+.plan-note p{margin:0;font-size:16px;color:var(--brand);font-family:var(--fh);font-weight:500}
+
+/* STATS */
+[data-section="stats"]{background:var(--brand);color:#fff}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;text-align:center}
+.stat .n{font-family:var(--fh);font-weight:700;font-size:46px;color:#fff;line-height:1}
+.stat .l{color:#C9C5E8;font-size:15px;margin-top:10px}
+
+/* FAQ */
+[data-section="faq"]{background:var(--surface-alt)}
+.faq-list{max-width:880px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--border);border-radius:var(--r-md);margin-bottom:14px;overflow:hidden}
+.faq-item summary{list-style:none;cursor:pointer;padding:22px 26px;font-family:var(--fh);font-weight:600;font-size:18px;color:var(--brand);display:flex;justify-content:space-between;align-items:center}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .ico{font-size:26px;color:var(--accent);transition:transform .2s}
+.faq-item[open] summary .ico{transform:rotate(45deg)}
+.faq-item .ans{padding:0 26px 24px;font-size:15px;color:var(--body)}
+
+/* CTA band */
+[data-section="cta"]{background:var(--accent);color:#fff;text-align:center}
+[data-section="cta"] h2{color:#fff;margin-bottom:16px}
+[data-section="cta"] p{color:#F6DADD;max-width:640px;margin:0 auto 28px}
+
+/* FOOTER */
+[data-section="footer"]{background:#1A1640;color:#C9C5E8;padding:64px 0 30px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:44px}
+.foot-grid img{height:42px;margin-bottom:18px}
+.foot-col h4{color:#fff;font-size:16px;margin-bottom:16px;text-transform:uppercase;letter-spacing:.08em}
+.foot-col a{display:block;color:#C9C5E8;font-size:15px;margin-bottom:10px}
+.foot-col a:hover{color:#fff}
+.foot-col p{font-size:14px;color:#A8A4CC}
+.foot-bottom{border-top:1px solid #2E2860;padding-top:24px;font-size:13px;color:#A8A4CC;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media(max-width:900px){
+  .bento,.steps,.stat-row{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .wrap{padding:0 22px}
+  section{padding:56px 0}
+  h1{font-size:34px}h2{font-size:28px}
+  .nav-links{display:none}
+  .menu-btn{display:block}
+  .hero-grid,.bento,.who-grid,.steps,.plan-grid,.stat-row,.foot-grid{grid-template-columns:1fr}
+  .span-2{grid-column:span 1}
+  .trust-in{gap:26px}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section data-section="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow on-dark">Destination Guides Updated for 2026</span>
+      <h1>Mail Forwarding from Thailand by Destination</h1>
+      <p class="lead">Mail forwarding from Thailand runs far smoother when you plan around the destination country. This hub gathers practical, up to date how-to guides for the markets our customers ship to most. Every letter, document, and parcel is received at our Hua Hin or Bangkok hubs and forwarded worldwide on fully tracked couriers.</p>
+      <div class="hero-cta">
+        <a href="/en/thailand-mail-forwarding-service/" class="btn btn-accent">Get Your Thai Mailing Address</a>
+        <a href="#destinations" class="btn btn-ghost">View Destination Guides</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>Two logistics hubs, worldwide reach</h3>
+      <ul>
+        <li><span>Hua Hin Hub</span><strong>Mon-Sun 8AM-9PM</strong></li>
+        <li><span>Bangkok Hub</span><strong>Mon-Sat 8AM-5PM</strong></li>
+        <li><span>Express transit</span><strong>5 to 8 days</strong></li>
+        <li><span>Tracking</span><strong>Fully tracked</strong></li>
+        <li><span>Destination guides</span><strong>9 countries</strong></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section data-section="trust">
+  <div class="wrap trust-in">
+    <div class="trust-item">Hua Hin <span>Flagship Logistics Hub</span></div>
+    <div class="trust-item">Bangkok <span>Express Air Freight Departs Here</span></div>
+    <div class="trust-item">Tracked Couriers <span>Dispatch to delivery in the app</span></div>
+    <div class="trust-item">Customs Guidance <span>Pre-shipment checks every day</span></div>
+  </div>
+</section>
+
+<!-- WHAT IS IT + FEATURES -->
+<section data-section="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What Is Mail Forwarding from Thailand?</span>
+      <h2>A genuine Thai address and a reliable route overseas</h2>
+      <p class="lead">Mail forwarding from Thailand gives you a real Thai mailing address and a dependable way to send letters, documents, and parcels abroad. Thai Nexus receives your items at our Hua Hin or Bangkok hubs, checks them in, then forwards them worldwide on tracked couriers. Below you will find nine country guides ranked by export volume.</p>
+      <p>For mailbox rental, storage limits, and rates, visit our <a href="/en/thailand-mail-forwarding-service/">Thailand mail forwarding service</a> page or review our <a href="/en/locations/">branch locations</a> in Hua Hin and Bangkok. This hub is built for customers who need destination-specific guidance rather than general pricing. For deliveries into the United States, start with our <a href="/en/mail-forwarding-thailand-to-usa/">mail forwarding Thailand to USA</a> guide. For cross-border postal standards, the <a href="https://www.upu.int/en/Universal-Postal-Union" rel="nofollow noopener" target="_blank">Universal Postal Union</a> publishes reference resources on international letter-post and parcels.</p>
+    </div>
+    <h3 style="margin-bottom:26px;">Who uses mail forwarding from Thailand</h3>
+    <div class="who-grid">
+      <div class="who-card"><h3>Expats abroad</h3><p>Expats who keep Thai bank or government correspondence while living overseas need a stable address to receive and forward official post.</p></div>
+      <div class="who-card"><h3>Cross-border shoppers</h3><p>Shoppers buying from Lazada, Shopee, or Thai brands that ship domestically only use our address to collect and consolidate orders.</p></div>
+      <div class="who-card"><h3>Families sending gifts</h3><p>Families sending gifts to the US, UK, Australia, Japan, and other destinations rely on tracked, customs-ready forwarding.</p></div>
+      <div class="who-card"><h3>Small businesses and dropshippers</h3><p>Small businesses sourcing products from Thailand before scaling imports, plus dropshippers who need a trusted Thai address for suppliers and returns.</p></div>
+    </div>
+    <div style="margin-top:38px;"><a href="/en/thailand-mail-forwarding-service/" class="btn btn-primary">View Mail Forwarding Service</a></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section data-section="process">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">How Mail Forwarding from Thailand Works</span>
+      <h2>Four simple steps from sign up to delivery</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Rent a Thai Nexus mailbox</h3><p>Open your own Thai Nexus mailing address at our Hua Hin or Bangkok hub and start using it the same day you sign up.</p></div>
+      <div class="step"><div class="num">2</div><h3>Receive mail or packages</h3><p>We log every letter and parcel on arrival and notify you straight away, so you always know exactly what is waiting at your Thai address.</p></div>
+      <div class="step"><div class="num">3</div><h3>Choose what to do next</h3><p>Hold an item in secure storage, request a scan, or forward it abroad. You decide what happens to every piece of mail.</p></div>
+      <div class="step"><div class="num">4</div><h3>We ship it to you</h3><p>We dispatch worldwide with trusted courier partners. Express international freight departs from Bangkok for fast, fully tracked transit.</p></div>
+    </div>
+    <div class="process-cta">
+      <h3>Ready to start mail forwarding from Thailand?</h3>
+      <p>Pick your destination guide below, or rent a Thai Nexus mailbox in Hua Hin or Bangkok to get started today.</p>
+      <a href="/en/thailand-mail-forwarding-service/" class="btn btn-accent">Get Your Thai Mailing Address</a>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS BENTO -->
+<section data-section="offerings" id="destinations">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How-To Guides by Country</span>
+      <h2>Mail forwarding from Thailand looks different for every destination</h2>
+      <p class="lead">Customs rules, prohibited items, carrier choices, and delivery times all change by country. Choose your destination below for step-by-step guidance built around Thailand's busiest export corridors, with parcels received in Hua Hin or Bangkok and forwarded worldwide.</p>
+    </div>
+    <div class="bento">
+      <div class="tile feature span-2">
+        <span class="flag">Most popular lane</span>
+        <h3>United States</h3>
+        <p>De minimis thresholds, commercial invoices, and the fastest express corridor from Bangkok. The complete how-to for shipping documents and parcels into the US.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-usa/">Open USA guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">EU postal rules</span>
+        <h3>United Kingdom</h3>
+        <p>VAT after Brexit, declared value, and tracked courier options for letters and parcels into the UK.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-uk/">Open UK guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">Biosecurity</span>
+        <h3>Australia</h3>
+        <p>Strict biosecurity checks on food and organic items, plus duty thresholds for forwarded parcels.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-australia/">Open Australia guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">Fast regional</span>
+        <h3>Japan</h3>
+        <p>Careful documentation for food and supplements, with quick regional transit from Bangkok.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-japan/">Open Japan guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">CBSA rules</span>
+        <h3>Canada</h3>
+        <p>CBSA processes that decide whether your recipient pays duties on arrival in Canada.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-canada/">Open Canada guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">EU customs</span>
+        <h3>Germany</h3>
+        <p>Standard EU customs processes and import handling for parcels forwarded from Thailand.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-germany/">Open Germany guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">Fastest transit</span>
+        <h3>Singapore</h3>
+        <p>Restricted-goods lists and the quickest regional lane for fast forwarding from Bangkok.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-singapore/">Open Singapore guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">Restricted goods</span>
+        <h3>United Arab Emirates</h3>
+        <p>UAE customs and its own restricted-goods list, with express air freight from Bangkok.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-uae/">Open UAE guide &rarr;</a>
+      </div>
+      <div class="tile">
+        <span class="flag">Import VAT</span>
+        <h3>France</h3>
+        <p>Import VAT on most consumer parcels and documentation tips for clean French customs clearance.</p>
+        <a class="go" href="/en/mail-forwarding-thailand-to-france/">Open France guide &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLAN CHECKPOINTS -->
+<section data-section="planning">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Plan Mail Forwarding from Thailand by Destination</span>
+      <h2>Four planning checkpoints before you open your lane guide</h2>
+      <p class="lead">Every destination sets its own customs thresholds, prohibited items, carrier choices, and delivery windows. Work through these four checkpoints, and your mail forwarding from Thailand will move faster, clear customs cleaner, and cost less.</p>
+    </div>
+    <div class="plan-grid">
+      <div class="plan-card">
+        <div class="ck">Checkpoint 1</div>
+        <h3>Customs rules by country</h3>
+        <p>Mail forwarding from Thailand only runs smoothly when you understand the import rules at the delivery country. US de minimis thresholds differ sharply from UK VAT after Brexit, Australia applies strict biosecurity checks, and Japan requires careful documentation for food and supplements. Canada uses CBSA rules, Germany follows standard EU customs processes, and France applies import VAT on most consumer parcels. Singapore and the UAE keep their own restricted-goods lists. Read the destination guide for your lane before you buy, and let our Hua Hin and Bangkok teams flag common mistakes first.</p>
+      </div>
+      <div class="plan-card">
+        <div class="ck">Checkpoint 2</div>
+        <h3>Consolidation savings</h3>
+        <p>Ordering from several Thai sellers? We can hold packages at your Thai Nexus mailbox in Hua Hin or Bangkok, repack them into a single box, and send one international shipment. Consolidation lowers per-parcel handling and air freight costs, though it does not change import duties at the destination, where declared value and product type still determine taxes. You save the most when you plan consolidation before the first domestic delivery arrives, then request it in the app once all items reach your Thai address.</p>
+      </div>
+      <div class="plan-card">
+        <div class="ck">Checkpoint 3</div>
+        <h3>Documents versus parcels</h3>
+        <p>Bank letters, visa paperwork, and contracts usually need tracked courier service with accurate recipient details. E-commerce orders need commercial invoices and honest declared values. Batteries, liquids, certain foods, and medical products are restricted on many lanes, so contact Thai Nexus before you buy if you are unsure. We run pre-shipment checks with customers every day so mail forwarding from Thailand does not stall at foreign customs. Document-only shipments may qualify for faster postal lanes, while mixed boxes need courier labels.</p>
+      </div>
+      <div class="plan-card">
+        <div class="ck">Checkpoint 4</div>
+        <h3>Delivery times and insurance</h3>
+        <p>Express air freight from Bangkok typically reaches major destinations in roughly five to eight days, depending on the lane. Regional routes such as Singapore or Japan can be faster, while economy options cost less but take longer, and peak seasons add buffer time you should plan for. Insurance and declared value must match the contents, since under-declaring creates real customs risk. Thai Nexus helps you choose cover that fits each shipment, and you can track every outbound parcel in the app from dispatch in Hua Hin or Bangkok to delivery abroad.</p>
+      </div>
+    </div>
+    <div class="plan-note">
+      <p>Confirm recipient address formats, postal codes, and ID requirements before you forward. Accurate labels reduce customs holds and returned parcels on every lane.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section data-section="stats">
+  <div class="wrap">
+    <div class="stat-row">
+      <div class="stat"><div class="n">9</div><div class="l">Destination country guides</div></div>
+      <div class="stat"><div class="n">2</div><div class="l">Logistics hubs: Hua Hin and Bangkok</div></div>
+      <div class="stat"><div class="n">5-8</div><div class="l">Days express transit from Bangkok</div></div>
+      <div class="stat"><div class="n">100%</div><div class="l">Tracked courier forwarding</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section data-section="faq">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Questions and Answers</span>
+      <h2>Mail forwarding from Thailand FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>What is mail forwarding from Thailand?<span class="ico">+</span></summary>
+        <div class="ans">Mail forwarding from Thailand gives you a genuine Thai mailing address. Thai Nexus receives your letters, documents, and parcels at our Hua Hin or Bangkok hubs, checks them in, and forwards them worldwide on fully tracked couriers. You choose whether to hold, scan, or forward each item from the app.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Where does Thai Nexus receive my mail?<span class="ico">+</span></summary>
+        <div class="ans">We receive your items at our Hua Hin or Bangkok logistics hubs. Hua Hin is open Mon to Sun, 8 AM to 9 PM, and Bangkok is open Mon to Sat, 8 AM to 5 PM. Express international air freight departs from Bangkok. See our <a href="/en/locations/">branch locations</a> for full addresses and hours.</div>
+      </details>
+      <details class="faq-item">
+        <summary>How long does international forwarding take?<span class="ico">+</span></summary>
+        <div class="ans">Express air freight from Bangkok typically reaches major destinations in roughly five to eight days, depending on the lane. Regional routes such as Singapore or Japan can be faster, while economy options cost less but take longer. Peak seasons add buffer time you should plan for.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I combine several Thai orders into one shipment?<span class="ico">+</span></summary>
+        <div class="ans">Yes. We hold packages at your Thai Nexus mailbox in Hua Hin or Bangkok, repack them into a single box, and send one international shipment. Consolidation lowers per-parcel handling and air freight costs, though it does not change destination import duties, which still depend on declared value and product type.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Which destination guide should I read first?<span class="ico">+</span></summary>
+        <div class="ans">Start with the guide for your lane. For the US, read our <a href="/en/mail-forwarding-thailand-to-usa/">mail forwarding Thailand to USA</a> guide. We also publish guides for the <a href="/en/mail-forwarding-thailand-to-uk/">UK</a>, <a href="/en/mail-forwarding-thailand-to-australia/">Australia</a>, <a href="/en/mail-forwarding-thailand-to-japan/">Japan</a>, <a href="/en/mail-forwarding-thailand-to-canada/">Canada</a>, <a href="/en/mail-forwarding-thailand-to-germany/">Germany</a>, <a href="/en/mail-forwarding-thailand-to-singapore/">Singapore</a>, <a href="/en/mail-forwarding-thailand-to-uae/">UAE</a>, and <a href="/en/mail-forwarding-thailand-to-france/">France</a>.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Are documents handled differently from parcels?<span class="ico">+</span></summary>
+        <div class="ans">Yes. Bank letters, visa paperwork, and contracts usually need tracked courier service with accurate recipient details, and document-only shipments may qualify for faster postal lanes. E-commerce orders need commercial invoices and honest declared values. Batteries, liquids, certain foods, and medical products are restricted on many lanes, so contact us before you buy if you are unsure.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section data-section="cta">
+  <div class="wrap">
+    <h2>Start mail forwarding from Thailand today</h2>
+    <p>Pick your destination guide above, or rent a Thai Nexus mailbox in Hua Hin or Bangkok and get your own Thai address the same day you sign up.</p>
+    <a href="/en/thailand-mail-forwarding-service/" class="btn" style="background:#fff;color:var(--accent)">Get Your Thai Mailing Address</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+</body>
+</html>

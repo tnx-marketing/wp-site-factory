@@ -1,0 +1,13 @@
+---
+description: Print Shop Bangkok crawlability, Rank Math, and schema
+globs: sites/printshopbangkok/**
+alwaysApply: false
+---
+
+# Print Shop Bangkok - SEO and Crawlability
+
+- Publish pages (not drafts) before linking from navigation.
+- Rank Math: focus keyword, title 30-60 chars, meta under 160 chars, index,follow.
+- FAQ text must be visible in accordion HTML, not schema-only.
+- Assign featured image with descriptive alt text.
+- Confirm new URLs appear in sitemap after publish.

@@ -1,0 +1,2878 @@
+{
+  "json": [
+    {
+      "id": "892ccaa",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#111827",
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "ffb4b32",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "a1a3323",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center; letter-spacing: 0.12em; text-transform: uppercase; margin: 0;\">Client support</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=4f59518"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "52a46b2",
+              "elType": "widget",
+              "settings": {
+                "title": "Contact Us",
+                "header_size": "h1",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 32,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=4f59518"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "af51a6e",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\">When you contact us, you reach real Booty Center glute coaches and support staff - not a ticket queue. Email or WhatsApp for program questions, coaching help, or shop orders. Most messages get a reply within one business day.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=4f59518"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "e2d4f6b",
+              "elType": "container",
+              "settings": {
+                "flex_direction": "row",
+                "flex_justify_content": "center",
+                "flex_wrap": "wrap",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 16,
+                  "column": "16",
+                  "row": "16",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "44a89fa",
+                  "elType": "widget",
+                  "settings": {
+                    "text": "Email team@bootycenter.com",
+                    "link": {
+                      "url": "mailto:team@bootycenter.com",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "center",
+                    "typography_typography": "custom",
+                    "typography_font_family": "ABeeZee",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "32",
+                      "bottom": "16",
+                      "left": "32",
+                      "isLinked": false
+                    },
+                    "background_color": "#FF0080",
+                    "button_text_color": "#FFFFFF",
+                    "hover_color": "#FFFFFF",
+                    "button_background_hover_color": "#C40062",
+                    "__globals__": {
+                      "background_color": "globals/colors?id=primary"
+                    },
+                    "_animation": "fadeInLeft"
+                  },
+                  "elements": [],
+                  "widgetType": "button"
+                },
+                {
+                  "id": "97d36c4",
+                  "elType": "widget",
+                  "settings": {
+                    "text": "WhatsApp us",
+                    "link": {
+                      "url": "https://wa.me/573027091986",
+                      "is_external": "on",
+                      "nofollow": ""
+                    },
+                    "align": "center",
+                    "typography_typography": "custom",
+                    "typography_font_family": "ABeeZee",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "600",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "32",
+                      "bottom": "16",
+                      "left": "32",
+                      "isLinked": false
+                    },
+                    "button_text_color": "#FFFFFF",
+                    "hover_color": "#111827",
+                    "button_background_hover_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#FFFFFF",
+                    "button_hover_border_color": "#FFFFFF",
+                    "_animation": "fadeInRight"
+                  },
+                  "elements": [],
+                  "widgetType": "button"
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "ffd4516",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\"><a style=\"color: #ffffff;\" href=\"/\">Home</a>\u00a0\u00b7<a style=\"color: #ffffff;\" href=\"/articles/\">Articles</a> \u00b7 <a style=\"color: #ffffff;\" href=\"/glute-expert-coaches/\">Coaches</a> \u00b7 <a style=\"color: #ffffff;\" href=\"/\">Programs</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=4f59518"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "3cd3a9f",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "a4774b1",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "fb7f124",
+              "elType": "widget",
+              "settings": {
+                "title": "Contact Us for Booty Center Glute Coaching",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=a44eedb"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "b6cdd69",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Booty Center helps women worldwide with personalized glute training, expert coach matching, and clear support when plans change. This page is the fastest way to ask about programs, billing, or training-week questions before or after you enroll.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "7751ace",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Whether you are comparing coaching options on our <a href=\"/\">personalized glute training homepage</a>, reading <a href=\"/articles/\">glute training articles</a>, or meeting <a href=\"/glute-expert-coaches/\">glute expert coaches</a>, you can reach our team here for a direct answer. Tell us your goal, time zone, and whether you train at home or in a gym so we route your message to the right specialist.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "8bea3a1",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "24",
+          "bottom": "80",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "04d9f0c",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "dade2a0",
+              "elType": "widget",
+              "settings": {
+                "title": "How we can help when you contact us",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=a44eedb"
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "5947dc7",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\">Choose the topic that matches your question. A real Booty Center coach or support specialist replies to every message.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                }
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "8defd66",
+              "elType": "container",
+              "settings": {
+                "container_type": "grid",
+                "grid_columns_grid": {
+                  "unit": "fr",
+                  "size": 2,
+                  "sizes": []
+                },
+                "grid_gaps": {
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "d7513f2",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInLeft"
+                  },
+                  "elements": [
+                    {
+                      "id": "618a108",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Program questions",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "b66ceee",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Learn how personalized glute training works, what equipment you need, and how coach matching fits your schedule. New clients often write before enrolling to confirm Booty Center is the right fit for hip thrust progress, glute growth, and sustainable strength blocks.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "74566a9",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInRight"
+                  },
+                  "elements": [
+                    {
+                      "id": "74921d4",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Coaching support",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "d85a526",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Existing clients get form reviews, schedule changes, and training-week help from glute experts who know your program block and goals. For mid-block form checks, include exercise names and a short video link so coaches can reply with precise cues.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "8e815ac",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInLeft"
+                  },
+                  "elements": [
+                    {
+                      "id": "a860c19",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Shop and billing",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "6fd9095",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Order updates, refunds, and apparel questions for Booty Center shop purchases. Include your order number when you ask about shipping, sizing, or delivery timing so support can pull your record quickly.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "19e10a4",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInRight"
+                  },
+                  "elements": [
+                    {
+                      "id": "758cc6c",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Press and partnerships",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "9805708",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Media, affiliate, and collaboration inquiries are welcome. Share your publication, audience size, and proposed timeline. Our team reviews partnership requests weekly and replies with clear next steps.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "2e68cb4",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "24",
+          "bottom": "80",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "1eaaa5d",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "30ed1fc",
+              "elType": "widget",
+              "settings": {
+                "title": "What happens when you contact us",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=a44eedb"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "00cb551",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\">Every message follows the same simple path so you always know what to expect from Booty Center support.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "dcfad3e",
+              "elType": "container",
+              "settings": {
+                "container_type": "grid",
+                "grid_columns_grid": {
+                  "unit": "fr",
+                  "size": 2,
+                  "sizes": []
+                },
+                "grid_gaps": {
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true,
+                  "unit": "px"
+                }
+              },
+              "elements": [
+                {
+                  "id": "4d87200",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInLeft"
+                  },
+                  "elements": [
+                    {
+                      "id": "4f5a134",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Send your message",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "6fd7b47",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Email team@bootycenter.com or WhatsApp +57 302 7091986. Include your name, time zone, and whether you are a new or current client.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "d4d56ba",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInRight"
+                  },
+                  "elements": [
+                    {
+                      "id": "d0cc287",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "We route to the right coach",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "ae4fb80",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>A Booty Center team member reads your note. Program and form questions go to coaching staff. Shop and billing requests go to operations support.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "68dfd88",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInLeft"
+                  },
+                  "elements": [
+                    {
+                      "id": "7ebe4e8",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "You get a clear reply",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "d30f3a6",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Most messages receive a reply within one business day. Complex program reviews may take slightly longer if a senior glute expert needs to review your training history.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "1bf28c9",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInRight"
+                  },
+                  "elements": [
+                    {
+                      "id": "b2b9fdb",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Follow-up if needed",
+                        "header_size": "h3",
+                        "align": "left",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "9f6657e",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>If your question needs more detail, we ask once and keep the thread on the same channel. You never have to repeat your story across multiple support tickets.</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "cf727d0",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "24",
+          "bottom": "80",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "9dfe17f",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "edddbf1",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center; letter-spacing: 0.12em; text-transform: uppercase; margin: 0;\">Reach us directly</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "b68099c",
+              "elType": "widget",
+              "settings": {
+                "title": "Contact us by email, WhatsApp, or social",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=a44eedb"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "4829196",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\">Pick the channel that fits your question. Every message is read by our team, not a bot. For urgent training-week clarifications, WhatsApp is usually fastest.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "1dda302",
+              "elType": "container",
+              "settings": {
+                "container_type": "grid",
+                "grid_gaps": {
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "grid_rows_grid": {
+                  "unit": "fr",
+                  "size": 1,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "004e6d4",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInLeft"
+                  },
+                  "elements": [
+                    {
+                      "id": "b86c40b",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Email",
+                        "header_size": "h3",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "1f6cfcd",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center;\"><a style=\"color: #ff0080;\" href=\"mailto:team@bootycenter.com\">team@bootycenter.com</a></p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Open Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "11aed80",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "19e5fc6",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "WhatsApp",
+                        "header_size": "h3",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "d447bb8",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p style=\"text-align:center;\"><a href=\"https://wa.me/573027091986\" style=\"color:#FF0080;\" target=\"_blank\" rel=\"noopener\">+57 302 7091986</a></p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Open Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "ccafbb6",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInRight"
+                  },
+                  "elements": [
+                    {
+                      "id": "96de641",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Follow us",
+                        "header_size": "h3",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "1aca0e5",
+                      "elType": "widget",
+                      "settings": {
+                        "social_icon_list": [
+                          {
+                            "social_icon": {
+                              "value": "fab fa-facebook",
+                              "library": "fa-brands"
+                            },
+                            "_id": "4e602f6",
+                            "link": {
+                              "url": "https://www.facebook.com/bootycenter.glutespecialists",
+                              "is_external": "true",
+                              "nofollow": ""
+                            },
+                            "__globals__": {
+                              "item_icon_primary_color": "globals/colors?id=primary"
+                            }
+                          },
+                          {
+                            "social_icon": {
+                              "value": "fab fa-instagram",
+                              "library": "fa-brands"
+                            },
+                            "_id": "2e11c0c",
+                            "link": {
+                              "url": "https://www.instagram.com/bootycenter.official/",
+                              "is_external": "true",
+                              "nofollow": ""
+                            },
+                            "__globals__": {
+                              "item_icon_primary_color": "globals/colors?id=primary"
+                            }
+                          }
+                        ],
+                        "icon_color": "#FF0080",
+                        "icon_size": {
+                          "unit": "px",
+                          "size": 22,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "social-icons"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "835b1da",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#F5FDEF",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "24",
+          "bottom": "80",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "d4dfa10",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "a7545f2",
+              "elType": "widget",
+              "settings": {
+                "title": "Why clients contact us",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=a44eedb"
+                }
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "c15c593",
+              "elType": "container",
+              "settings": {
+                "container_type": "grid",
+                "grid_gaps": {
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true,
+                  "unit": "px"
+                },
+                "grid_rows_grid": {
+                  "unit": "fr",
+                  "size": 1,
+                  "sizes": []
+                }
+              },
+              "elements": [
+                {
+                  "id": "4d948cb",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInLeft"
+                  },
+                  "elements": [
+                    {
+                      "id": "ef8c9ee",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "1 day",
+                        "header_size": "h3",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "9036029",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center;\">Typical reply time</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "a580347",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "cc50e75",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "3,200+",
+                        "header_size": "h3",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "30aa120",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center;\">Women coached worldwide</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "281cb77",
+                  "elType": "container",
+                  "settings": {
+                    "flex_direction": "column",
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "padding": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E5E7EB",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    },
+                    "animation": "fadeInRight"
+                  },
+                  "elements": [
+                    {
+                      "id": "38fe108",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Real coaches",
+                        "header_size": "h3",
+                        "align": "center",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18,
+                          "sizes": []
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 17,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25,
+                          "sizes": []
+                        },
+                        "__globals__": {
+                          "title_color": "globals/colors?id=a44eedb"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "ba84279",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p style=\"text-align: center;\">No generic ticket queue</p>",
+                        "typography_typography": "custom",
+                        "typography_font_family": "ABeeZee",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14,
+                          "sizes": []
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.6,
+                          "sizes": []
+                        },
+                        "align": "center",
+                        "__globals__": {
+                          "text_color": "globals/colors?id=3b17505"
+                        }
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "41e8d65",
+              "elType": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E5E7EB",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "animation": "fadeInUp"
+              },
+              "elements": [
+                {
+                  "id": "10c3fed",
+                  "elType": "widget",
+                  "settings": {
+                    "editor": "<p style=\"text-align: center;\">\"I had a form question mid-block and got a clear answer the same day. It felt like talking to my coach, not a help desk.\"</p>",
+                    "typography_typography": "custom",
+                    "typography_font_family": "ABeeZee",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    },
+                    "align": "center",
+                    "__globals__": {
+                      "text_color": "globals/colors?id=3b17505"
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "text-editor"
+                },
+                {
+                  "id": "cbe6f08",
+                  "elType": "widget",
+                  "settings": {
+                    "editor": "<p style=\"text-align: center;\"><em>Booty Center client</em></p>",
+                    "typography_typography": "custom",
+                    "typography_font_family": "ABeeZee",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14,
+                      "sizes": []
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    },
+                    "align": "center",
+                    "__globals__": {
+                      "text_color": "globals/colors?id=3b17505"
+                    },
+                    "_animation": "fadeInUp"
+                  },
+                  "elements": [],
+                  "widgetType": "text-editor"
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "c1a2791",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\">Booty Center provides fitness coaching, not medical treatment. For general physical activity guidance, see the ACSM physical activity guidelines. Do not send medical emergencies through this page - use local emergency services.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "9786449",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\"><a href=\"https://www.acsm.org/education-resources/trending-topics-resources/physical-activity-guidelines\" target=\"_blank\" rel=\"noopener\">ACSM physical activity guidelines</a> \u00b7 <a href=\"https://www.issaonline.com/\" target=\"_blank\" rel=\"noopener\">ISSA fitness education</a></p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=3b17505"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "0a372a8",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "a7a783b",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "6550ee0",
+              "elType": "widget",
+              "settings": {
+                "title": "Contact us FAQs",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=a44eedb"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "8f87f4b",
+              "elType": "container",
+              "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": true
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "#E5E7EB",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "0f70a05",
+                  "elType": "widget",
+                  "settings": {
+                    "tabs": [
+                      {
+                        "tab_title": "How fast does Booty Center reply to contact us messages?",
+                        "tab_content": "<p>Most emails and WhatsApp messages receive a reply within one business day. Complex program questions may take slightly longer if a senior glute expert needs to review your details.</p>",
+                        "_id": "057019b"
+                      },
+                      {
+                        "tab_title": "Can I contact Booty Center before enrolling in a program?",
+                        "tab_content": "<p>Yes. Ask about coaching options, pricing, and whether Booty Center fits your goals before you start on the <a href=\"/\">homepage</a>.</p>",
+                        "_id": "c27dfc3"
+                      },
+                      {
+                        "tab_title": "Which contact method is best for coaching questions?",
+                        "tab_content": "<p>WhatsApp is best for quick clarifications during a training week. Email works well for longer program history, photos, and onboarding documents.</p>",
+                        "_id": "1eddd64"
+                      },
+                      {
+                        "tab_title": "What should I include in my message?",
+                        "tab_content": "<p>Your goal, training experience, equipment, time zone, and whether you are a current client. Video links help coaches give better form feedback.</p>",
+                        "_id": "8bd59cf"
+                      },
+                      {
+                        "tab_title": "Do you offer phone support?",
+                        "tab_content": "<p>We primarily support clients through email and WhatsApp so coaches can review messages carefully and respond with accurate program guidance.</p>",
+                        "_id": "4dad34d"
+                      },
+                      {
+                        "tab_title": "Can I ask about shop orders and refunds?",
+                        "tab_content": "<p>Yes. Include your order number and the product name. Shop requests are handled by our operations team separately from coaching messages.</p>",
+                        "_id": "fbf4530"
+                      },
+                      {
+                        "tab_title": "Is Booty Center support available worldwide?",
+                        "tab_content": "<p>Yes. We coach clients across time zones online and support in-person options where available. Share your location and schedule so we suggest the best coaching path.</p>",
+                        "_id": "4a303f8"
+                      },
+                      {
+                        "tab_title": "Where can I learn more while I wait for a reply?",
+                        "tab_content": "<p>Browse <a href=\"/articles/\">glute training articles</a>, meet <a href=\"/glute-expert-coaches/\">glute expert coaches</a>, shop <a href=\"/shop/\">Booty Center apparel</a>, or read our <a href=\"/privacy-policy/\">privacy</a> and <a href=\"/terms-and-conditions/\">terms</a>.</p>",
+                        "_id": "834bdd9"
+                      }
+                    ],
+                    "title_html_tag": "h3",
+                    "border_color": "#E5E7EB",
+                    "title_color": "#111827",
+                    "tab_active_color": "#FF0080",
+                    "content_color": "#4B5563",
+                    "icon": "fa fa-plus",
+                    "icon_active": "fa fa-minus",
+                    "icon_align": "right",
+                    "icon_color": "#FF0080",
+                    "icon_active_color": "#FF0080",
+                    "title_typography_typography": "custom",
+                    "title_typography_font_family": "ABeeZee",
+                    "title_typography_font_size": {
+                      "unit": "px",
+                      "size": 18,
+                      "sizes": []
+                    },
+                    "title_typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 17,
+                      "sizes": []
+                    },
+                    "title_typography_font_weight": "400",
+                    "title_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.35,
+                      "sizes": []
+                    },
+                    "content_typography_typography": "custom",
+                    "content_typography_font_family": "Open Sans",
+                    "content_typography_font_size": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "content_typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 16,
+                      "sizes": []
+                    },
+                    "content_typography_font_weight": "400",
+                    "content_typography_line_height": {
+                      "unit": "em",
+                      "size": 1.6,
+                      "sizes": []
+                    },
+                    "_animation": "fadeInUp",
+                    "__fa4_migrated": {
+                      "selected_icon": true,
+                      "selected_active_icon": true
+                    }
+                  },
+                  "elements": [],
+                  "widgetType": "accordion"
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "d9824fb",
+      "elType": "container",
+      "settings": {
+        "flex_direction": "row",
+        "flex_justify_content": "center",
+        "background_background": "classic",
+        "background_color": "#111827",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "48",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "dda6655",
+          "elType": "container",
+          "settings": {
+            "flex_direction": "column",
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 960,
+              "sizes": []
+            },
+            "width_mobile_extra": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20"
+            }
+          },
+          "elements": [
+            {
+              "id": "047805b",
+              "elType": "widget",
+              "settings": {
+                "title": "Ready to contact us or explore first?",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28,
+                  "sizes": []
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 24,
+                  "sizes": []
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25,
+                  "sizes": []
+                },
+                "__globals__": {
+                  "title_color": "globals/colors?id=4f59518"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "fb1beb4",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p style=\"text-align: center;\">Meet our coaches, compare programs, or read articles before you send a message. When you are ready, email or WhatsApp our team.</p>",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6,
+                  "sizes": []
+                },
+                "align": "center",
+                "__globals__": {
+                  "text_color": "globals/colors?id=4f59518"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "f380bd6",
+              "elType": "widget",
+              "settings": {
+                "text": "Meet our coaches",
+                "link": {
+                  "url": "/glute-expert-coaches/",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "ABeeZee",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16,
+                  "sizes": []
+                },
+                "typography_font_weight": "600",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "32",
+                  "bottom": "16",
+                  "left": "32",
+                  "isLinked": false
+                },
+                "background_color": "#FF0080",
+                "button_text_color": "#FFFFFF",
+                "hover_color": "#FFFFFF",
+                "button_background_hover_color": "#C40062",
+                "__globals__": {
+                  "background_color": "globals/colors?id=primary"
+                },
+                "_animation": "fadeInUp"
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": true
+        }
+      ],
+      "isInner": false
+    }
+  ]
+}

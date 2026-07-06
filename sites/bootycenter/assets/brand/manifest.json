@@ -2,7 +2,7 @@
   "site_id": "bootycenter",
   "site_name": "Booty Center",
   "site_url": "https://bootycenter.com",
-  "synced_at": "2026-06-27T18:57:20+00:00",
+  "synced_at": "2026-06-30T16:49:58+00:00",
   "assets": {
     "primary": {
       "filename": "primary.png",
@@ -45,5 +45,34 @@
       "alt": "Stanford Center for Health Education",
       "type": "text"
     }
-  ]
+  ],
+  "variants": [
+    {
+      "id": "primary",
+      "filename": "primary.png",
+      "label": "Primary logo",
+      "source": "sync",
+      "studio_path": "/assets/sites/bootycenter/primary.png",
+      "bytes": 185170,
+      "uploaded_at": "2026-06-30T16:49:58+00:00",
+      "avg_luminance": 0.576,
+      "best_on": "both",
+      "contrast_on_white": 1.68,
+      "contrast_on_dark": 10.65
+    },
+    {
+      "id": "footer",
+      "filename": "footer.webp",
+      "label": "Footer logo",
+      "source": "sync",
+      "studio_path": "/assets/sites/bootycenter/footer.webp",
+      "bytes": 165782,
+      "uploaded_at": "2026-06-30T16:49:58+00:00",
+      "avg_luminance": 0.207,
+      "best_on": "light",
+      "contrast_on_white": 4.08,
+      "contrast_on_dark": 4.38
+    }
+  ],
+  "excluded_filenames": []
 }

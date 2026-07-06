@@ -1,0 +1,34 @@
+{
+  "id": "printshopbangkok",
+  "name": "Print Shop Bangkok",
+  "url": "https://printshopbangkok.com",
+  "mcp_server": "elementor-mcp-printshopbangkok",
+  "mu_plugin_namespace": "thainexus/v1",
+  "language": "en",
+  "brand_voice": "Print Shop Bangkok - describe brand voice in site.json",
+  "design_reference": "sites/printshopbangkok/design-reference-pages.json",
+  "exports_dir": "sites/printshopbangkok/exports",
+  "builds_dir": "sites/printshopbangkok/builds",
+  "seo_min_score": 90,
+  "seo_target_score": 100,
+  "seo_gate": {
+    "min_internal_links": 3,
+    "min_external_links": 1,
+    "long_form_words": 2500,
+    "standard_words": 600
+  },
+  "wordpress": {
+    "plugins_dir": "sites/printshopbangkok/wordpress/plugins",
+    "mu_plugins_dir": "sites/printshopbangkok/wordpress/mu-plugins",
+    "required_plugins": [
+      "elementor",
+      "seo-by-rank-math",
+      "elementor-mcp-server"
+    ],
+    "recommended_plugins": [
+      "elementor-pro"
+    ],
+    "theme": "hello-elementor",
+    "mu_plugin": "fix-rest-auth.php"
+  }
+}

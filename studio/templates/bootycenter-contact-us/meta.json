@@ -1,0 +1,57 @@
+{
+  "title": "Contact Us",
+  "site_id": "bootycenter",
+  "status": "review",
+  "created_at": "2026-06-30T15:41:14+00:00",
+  "updated_at": "2026-07-01T05:00:26+00:00",
+  "sections": [
+    "page-header",
+    "form-band",
+    "faq",
+    "cta",
+    "contact-methods",
+    "response-stats",
+    "before-you-contact",
+    "explore"
+  ],
+  "notes": "Imported from WordPress post 5095. Do not build nav, site header, or footer. Elementor theme templates provide those on the live site. Publish back to the same page when ready.\nOpus redesign: redesign to meet design expectations and look professional and ensure 100/100 seo\nOpus redesign: redesign from scratch to make it a stunning contact page, ensure 100/100 seo score and design based on page content\nOpus redesign: redesign not use site dna, only use design styles and its colors\nOpus redesign: FAIL \u00b7 keyword_in_slug - slug=contact-us (6pt)\nPASS \u00b7 keyword_in_intro - first 10% of body (8pt)\nPASS \u00b7 keyword_occurrences - count=8, min=3 (8pt)\nFAIL \u00b7 word_count_2500 - words=1385 (10pt)",
+  "palette": {
+    "brand": "#FF0080",
+    "ink": "#111827",
+    "body": "#4B5563",
+    "muted": "#9CA3AF",
+    "bg": "#FFFFFF",
+    "surface": "#F8F9FA",
+    "surface_alt": "#FFFFFF",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "bootycenter-contact-us",
+  "style_id": "bootycenter-premium-flat",
+  "deploy": {
+    "page_mode": "existing",
+    "post_id": 5095,
+    "slug": "contact-us",
+    "canonical_path": "/contact-us/",
+    "live_url": "https://bootycenter.com/contact-us/",
+    "wp_status": "publish",
+    "source": "wordpress_import",
+    "source_post_id": 5095,
+    "preview_mode": "studio",
+    "preview_dirty": true,
+    "elementor_export": "studio/templates/bootycenter-contact-us/elementor-export.json",
+    "elementor_sections": 8,
+    "elementor_mode": "studio",
+    "page_type": "contact",
+    "seo": {
+      "title": "Contact Booty Center | Glute Expert Coaches",
+      "description": "Contact Booty Center. Use this Contact Us page to reach a Booty Center glute expert about personalized glute training, program questions, online coaching,.",
+      "focus_keyword": "contact booty center",
+      "featured_image_alt": "Contact Booty Center - Booty Center"
+    },
+    "rankmath_preview_score": 92,
+    "redesigned_from_elementor": false
+  },
+  "agent_engine": "opus"
+}

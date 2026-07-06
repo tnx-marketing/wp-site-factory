@@ -1,5 +1,5 @@
 {
-  "updated": "2026-06-27",
+  "updated": "2026-06-30",
   "site": "bootycenter.com",
   "mcp_server": "elementor-mcp-bootycenter",
   "workflow": "Before building any Booty Center page, export 2-4 reference pages with elementor-mcp-export-page. Save to sites/bootycenter/exports/. Build with scripts/bootycenter_design_system.py (contrast validation + cloned Home sections). Never invent layouts from scratch. Refresh Elementor globals with: python3 scripts/fetch-elementor-globals.py --site bootycenter",

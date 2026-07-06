@@ -1,0 +1,60 @@
+{
+  "title": "Mail Forwarding from Thailand to the USA",
+  "site_id": "thainexus",
+  "status": "review",
+  "created_at": "2026-06-30T13:03:57+00:00",
+  "updated_at": "2026-06-30T13:14:39+00:00",
+  "sections": [
+    "hero",
+    "trust",
+    "offerings",
+    "stats",
+    "pricing",
+    "cta",
+    "overview",
+    "process",
+    "related",
+    "faq"
+  ],
+  "notes": "Imported from WordPress post 38978. Do not build nav, site header, or footer. Elementor theme templates provide those on the live site. Publish back to the same page when ready.\nOpus redesign: redesign to meet 100/100 seo and look professional\nOpus redesign: redesign to make it look professional and ensure 100/100 seo score",
+  "palette": {
+    "brand": "#272262",
+    "accent": "#BF1E2E",
+    "ink": "#272262",
+    "body": "#454545",
+    "muted": "#6B7280",
+    "bg": "#FFFFFF",
+    "surface": "#F1F4F8",
+    "surface_alt": "#F9F9F9",
+    "border": "#E5E7EB",
+    "on_brand": "#FFFFFF"
+  },
+  "preview_file": "preview.html",
+  "id": "thainexus-mail-forwarding-from-thailand-to-the-usa",
+  "style_id": "thainexus-logistics-pro",
+  "deploy": {
+    "page_mode": "existing",
+    "post_id": 38978,
+    "slug": "mail-forwarding-thailand-to-usa",
+    "canonical_path": "/en/mail-forwarding-thailand-to-usa/",
+    "live_url": "https://thainexus.co.th/en/mail-forwarding-thailand-to-usa/",
+    "wp_status": "publish",
+    "source": "wordpress_import",
+    "source_post_id": 38978,
+    "preview_mode": "studio",
+    "preview_dirty": true,
+    "elementor_export": "studio/templates/thainexus-mail-forwarding-from-thailand-to-the-usa/elementor-export.json",
+    "elementor_sections": 9,
+    "elementor_mode": "studio",
+    "page_type": "service",
+    "seo": {
+      "title": "Mail Forwarding Thailand To Usa - 5-Step Guide | Thai Nexus",
+      "description": "Mail Forwarding Thailand To Usa. Mail forwarding Thailand to USA connects Thai sellers to American doorsteps. Rent a real street address in Hua Hin or.",
+      "focus_keyword": "mail forwarding thailand to usa",
+      "featured_image_alt": "Mail Forwarding Thailand To Usa - Thai Nexus"
+    },
+    "rankmath_preview_score": 100,
+    "redesigned_from_elementor": false
+  },
+  "agent_engine": "opus"
+}
